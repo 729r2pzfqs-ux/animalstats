@@ -1,0 +1,140 @@
+{
+ "slug": "eurasian-lynx",
+ "commonName": "Eurasian Lynx",
+ "scientificName": "Lynx lynx",
+ "alternateNames": [
+  "Lynx",
+  "European lynx"
+ ],
+ "nameSingular": "lynx",
+ "namePlural": "lynxes",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "genus": "Lynx",
+  "species": "L. lynx"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 17,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "10–17 years"
+  },
+  "lifespanCaptivity": {
+   "min": 20,
+   "max": 24,
+   "unit": "years",
+   "context": "in human care",
+   "display": "20–24 years"
+  },
+  "weight": {
+   "min": 18,
+   "max": 30,
+   "unit": "kg",
+   "context": "adults; males are heavier",
+   "display": "18–30 kg (40–66 lb)"
+  },
+  "height": {
+   "min": 60,
+   "max": 75,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "60–75 cm (24–30 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 67,
+   "max": 74,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 70 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Mainly roe deer, chamois and other small hoofed animals in Europe; hares, rabbits, birds, foxes and, in the north, reindeer and musk deer.",
+  "habitat": [
+   "Forest",
+   "Mountains",
+   "Taiga"
+  ],
+  "range": "Forests from Scandinavia and central Europe across Russia and Central Asia to the Tibetan Plateau and the Pacific coast.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The Eurasian lynx is the largest of the four lynx species, a powerful forest cat with tufted ears, a short black-tipped tail and large furry paws that work like snowshoes. It is Europe's third-largest predator after the brown bear and wolf. Lynx hunt by stalking and ambush, usually killing roe deer with a bite to the throat. Hunted out of much of western and central Europe by the 1900s, it has been reintroduced to Switzerland, Germany, France and other countries and is slowly returning.",
+ "answers": {
+  "lifespan": "Eurasian lynx live 10–17 years in the wild and up to 20–24 years in human care. Young lynx face high mortality after leaving their mothers, and road traffic and illegal killing are major causes of death in Europe.",
+  "weight": "Adult Eurasian lynx weigh 18–30 kg (40–66 lb). Males are heavier than females, and lynx in Siberia are the largest. They are two to three times the weight of a North American bobcat or Canada lynx.",
+  "size": "A Eurasian lynx stands 60–75 cm (24–30 in) at the shoulder, with a head-and-body length of about 80–130 cm and a tail only 10–25 cm long. Its long legs and broad paws help it move through deep snow.",
+  "speed": null,
+  "gestation": "A Eurasian lynx is pregnant for about 70 days. Females give birth in May or June to one to four kittens in a sheltered den such as a rock crevice or under fallen trees; the kittens stay with their mother for about ten months.",
+  "diet": "Eurasian lynx are carnivores that specialize in small hoofed mammals, especially roe deer and chamois. An adult kills roughly one deer a week. Where deer are scarce they eat hares, rabbits, grouse, foxes and young reindeer.",
+  "habitat": "Eurasian lynx live in large forests with dense undergrowth and rocky areas, from lowland woods to mountains above the tree line. In the far north they live in taiga, and in Central Asia in open woodland and rocky steppe.",
+  "conservation": "The Eurasian lynx is Least Concern globally on the IUCN Red List, with large populations in Russia and Scandinavia. Several small reintroduced populations in central and western Europe remain threatened by inbreeding, roads and poaching."
+ },
+ "funFacts": [
+  "A Eurasian lynx can see a mouse at about 75 meters.",
+  "The black ear tufts may help lynx hear better or signal to other lynx; scientists are not sure.",
+  "Lynx were reintroduced to Switzerland in 1971 and to the Harz Mountains of Germany in 2000.",
+  "A lynx's territory can cover more than 1,000 square kilometers in poor habitat.",
+  "Lynx rarely chase prey more than about 20 meters; they rely on a surprise rush from cover."
+ ],
+ "relatedAnimals": [
+  "bobcat",
+  "snow-leopard",
+  "cougar",
+  "red-fox",
+  "gray-wolf"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a lynx and a bobcat?",
+   "answer": "Bobcats are smaller, weigh 6–14 kg, have shorter ear tufts and smaller paws, and live in North America. The Eurasian lynx is two to three times heavier, with long ear tufts, big snowshoe paws and a range across Europe and Asia."
+  },
+  {
+   "question": "Are lynx dangerous to humans?",
+   "answer": "No healthy wild Eurasian lynx is known to have killed a person. Lynx are secretive and avoid people. They do occasionally kill sheep and domestic reindeer, which causes conflict with farmers."
+  },
+  {
+   "question": "Are there lynx in Britain?",
+   "answer": "Lynx lived in Britain until roughly 1,300 years ago. There are proposals to reintroduce them to Scotland and northern England, but as of 2026 no official release has taken place."
+  },
+  {
+   "question": "How many Eurasian lynx are there?",
+   "answer": "Estimates suggest roughly 9,000–10,000 Eurasian lynx in Europe outside Russia, with a much larger population across Russia and Asia. Exact numbers are uncertain because the cats are so elusive."
+  }
+ ],
+ "meta": {
+  "title": "Eurasian Lynx Facts: Size, Weight, Lifespan & Diet",
+  "description": "Eurasian lynx live 10–17 years in the wild, weigh 18–30 kg and stand 60–75 cm tall. Diet, habitat, kittens and reintroduction facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eurasian_lynx"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Lynx%20lynx&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Lynx_lynx/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Lynx_lynx"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

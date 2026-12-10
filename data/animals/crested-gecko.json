@@ -1,0 +1,124 @@
+{
+ "slug": "crested-gecko",
+ "commonName": "Crested Gecko",
+ "scientificName": "Correlophus ciliatus",
+ "alternateNames": [
+  "Eyelash gecko"
+ ],
+ "nameSingular": "crested gecko",
+ "namePlural": "crested geckos",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Reptilia",
+  "classSlug": "reptiles",
+  "order": "Squamata",
+  "family": "Diplodactylidae",
+  "genus": "Correlophus",
+  "species": "C. ciliatus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "in human care",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 35,
+   "max": 55,
+   "unit": "g",
+   "context": "adults",
+   "display": "35–55 g (1.2–1.9 oz)"
+  },
+  "height": {
+   "min": 15,
+   "max": 20,
+   "unit": "cm",
+   "label": "Length",
+   "display": "15–20 cm (6–8 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 60,
+   "max": 120,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "60–120 days, depending on temperature"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Wild crested geckos eat soft fruit, nectar, pollen and small insects. Pets are fed a complete powdered fruit diet mixed with water, plus occasional crickets or roaches.",
+  "habitat": [
+   "Rainforest",
+   "Forest canopy"
+  ],
+  "range": "Only the southern part of New Caledonia, mainly the Isle of Pines and the Blue River area of Grande Terre.",
+  "conservationStatus": "Vulnerable",
+  "iucnCategory": "VU",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The crested gecko is a tree-dwelling lizard from New Caledonia, named for the spiky crests that run from its eyes down its neck. It was thought to be extinct until it was rediscovered in 1994, and within a few years captive breeding had made it one of the most popular pet reptiles. Crested geckos have sticky toe pads and a prehensile tail tip that help them climb, can jump between branches, and eat fruit as well as insects. Unlike most pet reptiles, they do well at ordinary room temperature.",
+ "answers": {
+  "lifespan": "Crested geckos live 15–20 years in human care, and some exceed 20. Their wild lifespan is not well known. Because they live so long, buying one is a long commitment, similar to a cat or dog.",
+  "weight": "Adult crested geckos weigh 35–55 g (1.2–1.9 oz). Most reach adult weight at 18–24 months. Females that are breeding often weigh more, and a healthy adult should have a full but not bulging tail base.",
+  "size": "Crested geckos grow 15–20 cm (6–8 in) long including the tail. Most adults that have dropped their tail stay shorter, because unlike many geckos a crested gecko's tail does not grow back.",
+  "speed": null,
+  "gestation": "Crested gecko eggs take 60–120 days to hatch, depending on temperature; warmer eggs hatch faster. Females lay two eggs at a time, every four to six weeks through the breeding season.",
+  "diet": "Crested geckos are omnivores. In the wild they lick soft fruit, nectar and pollen and catch small insects. Pet crested geckos thrive on commercial powdered fruit diets, with live insects as a supplement.",
+  "habitat": "Crested geckos live in the canopy of humid forests in southern New Caledonia, rarely coming to the ground. Pets need a tall, planted enclosure with branches, high humidity and temperatures of roughly 22–26 °C.",
+  "conservation": "Yes. The crested gecko is Vulnerable on the IUCN Red List because its tiny range is threatened by introduced fire ants and rats and by habitat loss. Exporting wild animals from New Caledonia is banned, so pets are captive bred."
+ },
+ "funFacts": [
+  "The crested gecko was believed extinct until it was rediscovered in New Caledonia in 1994.",
+  "Crested geckos drop their tails when grabbed, and unlike most geckos they cannot regrow them.",
+  "Their hair-like crests give them the nickname eyelash gecko.",
+  "Crested geckos lick their own eyes to clean them, because they have no eyelids.",
+  "Sticky toe pads let crested geckos climb glass, and the tail tip can grip branches."
+ ],
+ "relatedAnimals": [
+  "leopard-gecko",
+  "bearded-dragon",
+  "veiled-chameleon",
+  "green-iguana",
+  "corn-snake"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do crested geckos make good pets?",
+   "answer": "Crested geckos are among the easiest pet reptiles. They need no special heat lamp in most homes, eat a powdered diet, are calm when handled gently and live 15–20 years. They are mostly active at night."
+  },
+  {
+   "question": "Do crested geckos need a heat lamp?",
+   "answer": "Usually not. Crested geckos are comfortable at about 22–26 °C, which is normal room temperature in many homes. Temperatures above about 28 °C are dangerous for them, so overheating is a bigger risk than cold."
+  },
+  {
+   "question": "Can crested geckos regrow their tail?",
+   "answer": "No. Once a crested gecko drops its tail, it does not grow back. Most wild adults are tailless. A tailless gecko can live a normal life, but owners should never grab one by the tail."
+  },
+  {
+   "question": "Why is it called a crested gecko?",
+   "answer": "It is named for the fringed crests of skin that run from above each eye along the sides of the head and down the back. The crests over the eyes look like eyelashes, which gives the species its other name, eyelash gecko."
+  }
+ ],
+ "meta": {
+  "title": "Crested Gecko Facts: Lifespan, Size, Diet & Habitat",
+  "description": "Crested geckos live 15–20 years in human care, grow 15–20 cm long and weigh 35–55 g. Diet, eggs, habitat and why wild ones are Vulnerable.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Crested_gecko"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Correlophus%20ciliatus&searchType=species"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

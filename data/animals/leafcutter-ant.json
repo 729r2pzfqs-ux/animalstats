@@ -1,0 +1,114 @@
+{
+ "slug": "leafcutter-ant",
+ "commonName": "Leafcutter Ant",
+ "scientificName": "Atta cephalotes",
+ "alternateNames": [
+  "Leaf-cutter ant",
+  "Leaf-cutting ant"
+ ],
+ "nameSingular": "leafcutter ant",
+ "namePlural": "leafcutter ants",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Hymenoptera",
+  "family": "Formicidae",
+  "genus": "Atta",
+  "species": "A. cephalotes"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 20,
+   "unit": "years",
+   "context": "queens; workers live a few months",
+   "display": "10–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 2,
+   "max": 22,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "2–22 mm (0.1–0.9 in)"
+  },
+  "speed": null,
+  "gestationPeriod": null
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "The ants do not eat leaves; they feed cut leaves to a fungus they farm underground and eat the fungus, plus some plant sap.",
+  "habitat": [
+   "Rainforest",
+   "Dry forest",
+   "Plantations"
+  ],
+  "range": "Tropical forests of Central and South America, from southern Mexico to Bolivia and Brazil, and some Caribbean islands.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "Leafcutter ants of the genus Atta are farmers: workers cut pieces of leaves, carry them home in long columns and use them to grow a fungus garden that feeds the whole colony. Atta cephalotes builds underground nests that can house several million ants in hundreds of chambers. Workers come in several sizes with different jobs, from tiny gardeners to large soldiers with powerful jaws. A worker can carry a leaf fragment many times its own weight. Leafcutter ants are major plant consumers in tropical America and serious crop pests.",
+ "answers": {
+  "lifespan": "A leafcutter ant queen can live 10–20 years or more, and the colony lives as long as she does. Workers are short-lived, typically surviving a few months; large foragers that work outside the nest have the shortest lives because of predators and wear.",
+  "weight": null,
+  "size": "Leafcutter ant workers range from about 2 mm (0.08 in) long for the smallest gardeners to around 15 mm for soldiers, while the queen measures about 22 mm (0.9 in). This wide range of sizes within one colony is called polymorphism.",
+  "speed": null,
+  "gestation": null,
+  "diet": "Leafcutter ants feed on a fungus they cultivate. Workers chew cut leaves into pulp, fertilize it and spread it in fungus gardens, then eat the fungus. Adults also drink plant sap. The fungus cannot survive without the ants, and the ants cannot survive without it.",
+  "habitat": "Leafcutter ants live in tropical rainforest, dry forest, savanna edges and plantations. Atta cephalotes builds huge underground nests marked by bare mounds of excavated soil, with ventilation tunnels and waste chambers.",
+  "conservation": "Leafcutter ants have not been evaluated by the IUCN and are abundant across tropical America. They are often treated as pests because a single colony can strip fruit trees, cassava or citrus crops overnight."
+ },
+ "funFacts": [
+  "Leafcutter ants were farming fungus tens of millions of years before humans invented agriculture.",
+  "A worker can carry a leaf fragment about 50 times its own body weight.",
+  "Leafcutter colonies keep bacteria on their bodies that produce antibiotics to protect the fungus garden.",
+  "A mature Atta nest can contain millions of ants and cover more than 30 square meters.",
+  "Tiny workers ride on leaf fragments to guard carriers against parasitic flies."
+ ],
+ "relatedAnimals": [
+  "black-garden-ant",
+  "honey-bee",
+  "praying-mantis",
+  "ladybug",
+  "common-wasp"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do leafcutter ants eat leaves?",
+   "answer": "No. Leafcutter ants cannot digest leaves. They use them as compost to grow a fungus, which is their main food. The ants and the fungus depend completely on each other."
+  },
+  {
+   "question": "How strong are leafcutter ants?",
+   "answer": "Leafcutter workers can carry leaf pieces around 50 times their own weight and cut through tough leaves with vibrating jaws. Together a colony can move tons of soil and leaves, making them among the strongest animals for their size."
+  },
+  {
+   "question": "Do leafcutter ants bite?",
+   "answer": "Yes. Large soldier leafcutter ants have powerful jaws that can cut human skin and draw blood. Their bite is painful but not venomous; they do not sting."
+  },
+  {
+   "question": "How big is a leafcutter ant colony?",
+   "answer": "A mature Atta cephalotes colony can contain several million workers living in hundreds of underground chambers. Colonies grow from a single queen over several years."
+  }
+ ],
+ "meta": {
+  "title": "Leafcutter Ant Facts: Size, Strength & Fungus Farming",
+  "description": "Leafcutter ant queens live 10–20 years, workers 2–15 mm long carry 50 times their weight and colonies farm fungus underground. Diet and habitat.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Atta_cephalotes"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1945635"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

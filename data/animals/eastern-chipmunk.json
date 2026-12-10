@@ -1,0 +1,140 @@
+{
+ "slug": "eastern-chipmunk",
+ "commonName": "Eastern Chipmunk",
+ "scientificName": "Tamias striatus",
+ "alternateNames": [
+  "Chipmunk"
+ ],
+ "nameSingular": "chipmunk",
+ "namePlural": "chipmunks",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "genus": "Tamias",
+  "species": "T. striatus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 3,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "2–3 years"
+  },
+  "lifespanCaptivity": {
+   "min": 5,
+   "max": 8,
+   "unit": "years",
+   "context": "in human care",
+   "display": "5–8 years"
+  },
+  "weight": {
+   "min": 66,
+   "max": 150,
+   "unit": "g",
+   "context": "adults",
+   "display": "66–150 g (2.3–5.3 oz)"
+  },
+  "height": {
+   "min": 14,
+   "max": 19,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "14–19 cm (6–7 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 31,
+   "max": 31,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 31 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Nuts, acorns, seeds, berries, fungi and buds, plus insects, worms, snails, bird eggs and occasionally small frogs and snakes.",
+  "habitat": [
+   "Deciduous forest",
+   "Woodland edge",
+   "Suburbs",
+   "Rocky areas"
+  ],
+  "range": "Eastern North America, from southern Canada to the southeastern United States and west to the Great Plains.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The eastern chipmunk is a small, striped ground squirrel of the forests and gardens of eastern North America. It has five dark stripes down its back and two pale stripes on each side of its face. Chipmunks carry food in expandable cheek pouches and store large caches of nuts and seeds in their burrows to last the winter. Rather than hibernating continuously, they sleep for days at a time and wake to eat from their stores. Their loud chip call gives them their common name.",
+ "answers": {
+  "lifespan": "Eastern chipmunks usually live 2–3 years in the wild, and many die in their first year to hawks, snakes, foxes and cats. In human care they can live 5–8 years. Chipmunks that survive their first winter have a much better chance of reaching old age.",
+  "weight": "Adult eastern chipmunks weigh 66–150 g (2.3–5.3 oz), about as much as a large hamster. They gain weight in autumn while filling their winter food stores and lose it slowly over the winter.",
+  "size": "An eastern chipmunk's head and body are 14–19 cm (6–7 in) long, with a furry tail of 8–11 cm. They are the largest of the North American chipmunks, roughly twice the weight of the western least chipmunk.",
+  "speed": null,
+  "gestation": "An eastern chipmunk is pregnant for about 31 days. Females have one or two litters a year, in spring and sometimes late summer, of three to five young that stay in the burrow for about six weeks.",
+  "diet": "Chipmunks are omnivores. They eat nuts, acorns, seeds, berries and mushrooms, and also insects, worms, snails and birds' eggs. A single chipmunk may store several thousand nuts and seeds in its burrow for winter.",
+  "habitat": "Eastern chipmunks live in deciduous forests, woodland edges, rocky areas, parks and gardens with plenty of cover such as logs, stone walls and shrubs. They dig burrows up to 3.5 m long with hidden entrances.",
+  "conservation": "No. The eastern chipmunk is Least Concern on the IUCN Red List. It is common throughout its range and adapts well to suburbs and parks, where bird feeders often provide extra food."
+ },
+ "funFacts": [
+  "A chipmunk can fit several large nuts in its stretchy cheek pouches at once.",
+  "Chipmunks do not hibernate continuously; they wake every few days in winter to eat from their stores.",
+  "The chip call of an eastern chipmunk can be repeated more than 100 times a minute.",
+  "Chipmunk burrow entrances have no piles of dirt; the soil is carried away in the cheek pouches.",
+  "Chipmunks spread the spores of forest fungi that help trees take up nutrients."
+ ],
+ "relatedAnimals": [
+  "gray-squirrel",
+  "groundhog",
+  "house-mouse",
+  "hamster",
+  "red-fox"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a chipmunk and a squirrel?",
+   "answer": "Chipmunks are a kind of ground squirrel. They are smaller than tree squirrels, have stripes on their face as well as their back, live mostly on the ground in burrows, and store food in their cheek pouches."
+  },
+  {
+   "question": "Do chipmunks hibernate?",
+   "answer": "Chipmunks enter a light, intermittent hibernation. From late autumn they stay in their burrow, sleeping in torpor for several days at a time and waking to eat from their food store, and they may come out on warm winter days."
+  },
+  {
+   "question": "Are chipmunks harmful to gardens?",
+   "answer": "Chipmunks dig up bulbs, eat seeds, fruit and seedlings, and can burrow under patios and walls. Damage is usually minor, and removing food sources such as spilled birdseed is the most effective way to discourage them."
+  },
+  {
+   "question": "Can you keep a chipmunk as a pet?",
+   "answer": "Wild eastern chipmunks should not be kept as pets, and doing so is illegal in many places. The chipmunks sold as pets in some countries are usually Siberian chipmunks, a different species that is itself banned in the EU as invasive."
+  }
+ ],
+ "meta": {
+  "title": "Chipmunk Facts: Lifespan, Size, Diet & Habitat",
+  "description": "Eastern chipmunks live 2–3 years in the wild, weigh 66–150 g and are pregnant for about 31 days. Diet, burrows and winter food storage facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eastern_chipmunk"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Tamias%20striatus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Tamias_striatus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Tamias_striatus"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

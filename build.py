@@ -136,11 +136,27 @@ def build_lists(defs, animals, classes):
     for d in defs:
         flt = d.get("filter", {})
         rows = []
-        for a in animals.values():
+        if d["metric"] == "curated":
+            # Editorial ranking: order, figure and note come from lists.json; every slug must exist.
+            for rank, e in enumerate(d["entries"]):
+                if e["slug"] not in animals:
+                    sys.exit(f"lists.json {d['slug']}: unknown animal {e['slug']!r}")
+                rows.append((rank, animals[e["slug"]], e["display"], e.get("note", ""), e.get("detail")))
+        for a in animals.values() if d["metric"] != "curated" else ():
             f = a["facts"]
             if flt.get("class") and a["taxonomy"]["classSlug"] != flt["class"]:
                 continue
             if flt.get("verb") and (f.get("speed") or {}).get("verb") != flt["verb"]:
+                continue
+            if flt.get("excludeVerbs") and (f.get("speed") or {}).get("verb") in flt["excludeVerbs"]:
+                continue
+            if flt.get("excludeClasses") and a["taxonomy"]["classSlug"] in flt["excludeClasses"]:
+                continue
+            if flt.get("families") and a["taxonomy"]["family"] not in flt["families"]:
+                continue
+            if flt.get("slugs") and a["slug"] not in flt["slugs"]:
+                continue
+            if a["slug"] in flt.get("excludeSlugs", ()):
                 continue
             if d["metric"] == "endangered":
                 cat = a["ecology"]["iucnCategory"]
@@ -167,11 +183,13 @@ def build_lists(defs, animals, classes):
             if value is None:
                 continue
             rows.append((value, a, display, note))
-        rows.sort(key=lambda r: (-r[0] if d["order"] == "desc" else r[0], r[1]["commonName"]))
-        rows = rows[:25]
+        if d["metric"] != "curated":
+            rows.sort(key=lambda r: (-r[0] if d["order"] == "desc" else r[0], r[1]["commonName"]))
+        rows = rows[:d.get("limit", 25)]
         if len(rows) < 5:
             continue
-        item = dict(d, url=f"/lists/{d['slug']}/", rows=[{"rank": i + 1, "animal": r[1], "display": r[2], "note": r[3]}
+        item = dict(d, url=f"/lists/{d['slug']}/", rows=[{"rank": i + 1, "animal": r[1], "display": r[2], "note": r[3],
+                                                         "detail": r[4] if len(r) > 4 else None}
                                                         for i, r in enumerate(rows)])
         out.append(item)
         for r in item["rows"]:
@@ -305,10 +323,11 @@ def main():
         desc = f"{l['title']}: {lead}. Full ranking of {len(l['rows'])} animals with figures and sources."
         if len(desc) > 158:
             desc = f"{l['title']}: {lead}. Ranked list of {len(l['rows'])} animals."
+        desc = l.get("metaDescription", desc)
         render("list.html", l["url"], "lists", 0.7, lst=l, crumbs=crumbs,
                schema=[crumbs_schema(crumbs), itemlist(l["title"], [r["animal"] for r in l["rows"]]),
                        article(l["title"], desc[:158], l["url"])],
-               title=f"{l['title']} — Top {len(l['rows'])} Ranked"[:60] if len(l["title"]) < 42 else l["title"][:60],
+               title=l.get("metaTitle") or (f"{l['title']} — Top {len(l['rows'])} Ranked"[:60] if len(l["title"]) < 42 else l["title"][:60]),
                description=desc[:158])
     crumbs = [("Home", "/"), ("Lists", "/lists/")]
     render("list_index.html", "/lists/", "lists", 0.6, crumbs=crumbs, schema=[crumbs_schema(crumbs)],

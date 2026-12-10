@@ -1,0 +1,140 @@
+{
+ "slug": "fin-whale",
+ "commonName": "Fin Whale",
+ "scientificName": "Balaenoptera physalus",
+ "alternateNames": [
+  "Finback whale",
+  "Razorback"
+ ],
+ "nameSingular": "fin whale",
+ "namePlural": "fin whales",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Artiodactyla",
+  "family": "Balaenopteridae",
+  "genus": "Balaenoptera",
+  "species": "B. physalus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 80,
+   "max": 90,
+   "unit": "years",
+   "context": "estimated from ear plugs",
+   "display": "80–90 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 36000,
+   "max": 80000,
+   "unit": "kg",
+   "context": "adults average 36–45 t; the largest reach 65–80 t",
+   "display": "36,000–80,000 kg (79,000–176,000 lb)"
+  },
+  "height": {
+   "min": 18,
+   "max": 25,
+   "unit": "m",
+   "label": "Length",
+   "display": "18–25 m (59–82 ft)"
+  },
+  "speed": {
+   "min": 37,
+   "max": 41,
+   "unit": "km/h",
+   "verb": "swim",
+   "context": "short bursts; cruises at about 10 km/h",
+   "display": "37–41 km/h (23–25 mph)"
+  },
+  "gestationPeriod": {
+   "min": 330,
+   "max": 365,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "11–12 months"
+  }
+ },
+ "ecology": {
+  "diet": "Filter feeder",
+  "dietDetails": "Krill and other small crustaceans, plus schooling fish such as herring, capelin and sand lance, filtered from huge gulps of water through baleen plates.",
+  "habitat": [
+   "Ocean",
+   "Continental shelf"
+  ],
+  "range": "All the world's oceans, from the tropics to polar waters, with separate populations in the North Atlantic, North Pacific and Southern Hemisphere.",
+  "conservationStatus": "Vulnerable",
+  "iucnCategory": "VU",
+  "populationTrend": "Increasing"
+ },
+ "description": "The fin whale is the second-largest animal on Earth after the blue whale, a long, slender baleen whale nicknamed the greyhound of the sea for its speed. Its coloring is uniquely asymmetrical: the right lower jaw is white and the left is dark grey. Fin whales feed by lunging into dense swarms of krill or fish and engulfing huge mouthfuls of water. Industrial whaling killed around 725,000 fin whales in the Southern Hemisphere in the 20th century, and the species is still recovering.",
+ "answers": {
+  "lifespan": "Fin whales are thought to live 80–90 years, based on counting growth layers in their waxy ear plugs. The oldest individual on record, in the AnAge database, was estimated at about 114 years. They reach sexual maturity at roughly 6–10 years old and can breed every two to three years.",
+  "weight": "Adult fin whales usually weigh 36–45 metric tons (36,000–45,000 kg), and the largest reach 65–80 tons (up to 176,000 lb). Southern Hemisphere fin whales are larger than those in the North Atlantic and North Pacific, and females are larger than males.",
+  "size": "Fin whales are usually 18–25 m (59–82 ft) long, and the largest recorded animals in the Southern Ocean exceeded 26 m. Only the blue whale is longer. The body is slim and streamlined, with a ridge along the back behind the small fin.",
+  "speed": "Fin whales can swim at 37–41 km/h (23–25 mph) in short bursts, making them among the fastest of the great whales. They usually cruise at about 10 km/h. Their speed helped them escape whalers until steam-powered catcher boats arrived.",
+  "gestation": "A fin whale is pregnant for 11–12 months. A single calf about 6 m long is born in winter in warmer waters, and nurses for six to seven months before being weaned on the feeding grounds.",
+  "diet": "Fin whales are filter feeders. They lunge at high speed into swarms of krill or schools of small fish, expand their pleated throats to take in a huge volume of water, then push it out through their baleen plates, keeping the food.",
+  "habitat": "Fin whales live in deep offshore waters of all oceans, often along the edge of the continental shelf. Most populations migrate between cold, productive feeding areas in summer and warmer waters in winter, though some stay year-round.",
+  "conservation": "Yes. The fin whale is Vulnerable on the IUCN Red List. Numbers are increasing after commercial whaling was banned in 1986, but the population remains well below pre-whaling levels. Ship strikes and entanglement in fishing gear are current threats."
+ },
+ "funFacts": [
+  "Fin whales have asymmetrical coloring: the right lower jaw is white and the left is dark.",
+  "Their low-frequency calls, around 20 hertz, can travel hundreds of kilometers underwater.",
+  "Fin whales may turn on their right side when lunging, possibly so the white jaw startles fish into tighter schools.",
+  "Around 725,000 fin whales were killed in the Southern Hemisphere during the 20th century.",
+  "Fin whales and blue whales sometimes interbreed, producing hybrid calves."
+ ],
+ "relatedAnimals": [
+  "blue-whale",
+  "humpback-whale",
+  "sperm-whale",
+  "bowhead-whale",
+  "orca"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Is the fin whale the second-largest animal?",
+   "answer": "Yes. The fin whale is the second-largest animal living today, after the blue whale. Some large fin whales exceed 25 m in length, and adults commonly weigh 36–45 metric tons, with the largest near 80."
+  },
+  {
+   "question": "How fast can a fin whale swim?",
+   "answer": "Fin whales can reach about 37–41 km/h in short bursts, which is why they are called the greyhound of the sea. Their normal cruising speed is closer to 10 km/h."
+  },
+  {
+   "question": "How many fin whales are left?",
+   "answer": "Estimates suggest roughly 100,000 or more fin whales worldwide, with numbers rising since whaling stopped. The population is still a fraction of its size before industrial whaling."
+  },
+  {
+   "question": "Are fin whales still hunted?",
+   "answer": "Commercial whaling of fin whales is banned under the 1986 International Whaling Commission moratorium, but Iceland has continued to hunt small numbers in some years under its own rules."
+  }
+ ],
+ "meta": {
+  "title": "Fin Whale Facts: Size, Weight, Speed & Lifespan",
+  "description": "Fin whales grow 18–25 m long, weigh 36–80 tons, swim at up to 41 km/h and live 80–90 years. Diet, habitat and conservation facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fin_whale"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Balaenoptera%20physalus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Balaenoptera_physalus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Balaenoptera_physalus"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

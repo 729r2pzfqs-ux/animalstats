@@ -1,0 +1,130 @@
+{
+ "slug": "domestic-canary",
+ "commonName": "Canary",
+ "scientificName": "Serinus canaria",
+ "alternateNames": [
+  "Domestic canary",
+  "Atlantic canary"
+ ],
+ "nameSingular": "canary",
+ "namePlural": "canaries",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Passeriformes",
+  "family": "Fringillidae",
+  "genus": "Serinus",
+  "species": "S. canaria"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 15,
+   "unit": "years",
+   "context": "as pets",
+   "display": "10–15 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 15,
+   "max": 20,
+   "unit": "g",
+   "context": "adults",
+   "display": "15–20 g (0.5–0.7 oz)"
+  },
+  "height": {
+   "min": 12,
+   "max": 15,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "12–15 cm (5–6 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 13,
+   "max": 14,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "13–14 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Canaries eat mainly small seeds such as canary grass seed and rapeseed, plus greens, buds and occasional insects. Pets need a seed mix or pellets with fresh vegetables.",
+  "habitat": [
+   "Domestic",
+   "Woodland",
+   "Scrub"
+  ],
+  "range": "Wild canaries live in the Canary Islands, Madeira and the Azores; the domestic form is kept worldwide.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The canary is a small finch that has been kept for its song since the 1600s. Wild Atlantic canaries are greenish-yellow birds from the Canary Islands, Madeira and the Azores; centuries of breeding produced the bright yellow, orange, red and white pet canaries known today, divided into song, color and type breeds. Only males sing the full song. Canaries were famously carried into coal mines until the 1980s to warn miners of carbon monoxide, because the birds were affected before people.",
+ "answers": {
+  "lifespan": "Pet canaries usually live 10–15 years, and some reach 20. Wild canaries live much shorter lives, often only a few years, because of predators. A roomy cage, a varied diet and a stable, draft-free room help pet canaries live longer.",
+  "weight": "An adult canary weighs only 15–20 g (0.5–0.7 oz), about as much as three or four coins. Type breeds such as the Norwich canary are bulkier, while song canaries are slim.",
+  "size": "Canaries measure about 12–15 cm (5–6 in) from beak to tail, with a wingspan of about 20–23 cm. Some type canaries bred for posture or feathering, such as the Lancashire, are noticeably larger.",
+  "speed": null,
+  "gestation": "Canary eggs take 13–14 days to hatch. Females lay three to five pale blue, speckled eggs, one per day, and incubate them alone. Chicks fledge at about 16–21 days old.",
+  "diet": "Canaries are seed eaters. Wild birds pick small seeds, buds, fruit and some insects. Pets need a canary seed mix or pellets plus daily greens such as broccoli, kale and spinach, and a cuttlebone for calcium.",
+  "habitat": "Wild canaries live in open woodland, orchards, gardens and scrub on Atlantic islands from sea level to about 1,500 m. Domestic canaries live in homes and aviaries worldwide and do best in a quiet, well-lit room.",
+  "conservation": "No. The wild Atlantic canary is Least Concern on the IUCN Red List and common on its home islands. Domestic canaries are bred in huge numbers and are not a conservation concern."
+ },
+ "funFacts": [
+  "Canaries were used in coal mines until 1986 in the UK to detect carbon monoxide.",
+  "The Canary Islands were not named after the birds; the name comes from the Latin for dogs, and the birds were named after the islands.",
+  "Only male canaries sing the full song, and they learn new songs each year.",
+  "Red canaries were created in the 1900s by crossing canaries with the red siskin of Venezuela.",
+  "Canaries were among the first birds whose brains showed adults growing new neurons, a discovery made studying their song."
+ ],
+ "relatedAnimals": [
+  "budgerigar",
+  "cockatiel",
+  "northern-cardinal",
+  "american-robin",
+  "hummingbird"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do canaries make good pets?",
+   "answer": "Canaries are good pets for people who enjoy watching and listening rather than handling a bird. They are quiet compared with parrots, happy alone, and need little interaction, but they do not like being held and need a large flight cage."
+  },
+  {
+   "question": "Do female canaries sing?",
+   "answer": "Female canaries chirp and call, and a few sing short phrases, but only males sing the long, complex song canaries are known for. Males sing most in spring, when the song attracts females."
+  },
+  {
+   "question": "Why were canaries used in coal mines?",
+   "answer": "Canaries are far more sensitive than people to carbon monoxide and other gases. Miners carried them underground, and if a canary showed distress or died, the miners knew to get out before the gas affected them."
+  },
+  {
+   "question": "Should canaries be kept in pairs?",
+   "answer": "Canaries are fine kept alone, and a single male often sings more. They can live in pairs or groups in a large aviary, but two males in a small cage may fight. They rarely bond with people the way parrots do."
+  }
+ ],
+ "meta": {
+  "title": "Canary Facts: Lifespan, Size, Song & Diet",
+  "description": "Pet canaries live 10–15 years, weigh 15–20 g and measure 12–15 cm. Eggs hatch in 13–14 days. Diet, song, history and more canary facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Domestic_canary"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Serinus%20canaria&searchType=species"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Serinus_canaria"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

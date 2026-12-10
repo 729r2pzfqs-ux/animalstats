@@ -1,0 +1,140 @@
+{
+ "slug": "king-penguin",
+ "commonName": "King Penguin",
+ "scientificName": "Aptenodytes patagonicus",
+ "alternateNames": [],
+ "nameSingular": "king penguin",
+ "namePlural": "king penguins",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Sphenisciformes",
+  "family": "Spheniscidae",
+  "genus": "Aptenodytes",
+  "species": "A. patagonicus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": {
+   "min": 25,
+   "max": 30,
+   "unit": "years",
+   "context": "in human care; records exceed 40",
+   "display": "25–30 years"
+  },
+  "weight": {
+   "min": 9.3,
+   "max": 18,
+   "unit": "kg",
+   "context": "adults; heaviest before molting and breeding",
+   "display": "9.3–18 kg (21–40 lb)"
+  },
+  "height": {
+   "min": 70,
+   "max": 100,
+   "unit": "cm",
+   "label": "Height",
+   "display": "70–100 cm (28–39 in)"
+  },
+  "speed": {
+   "min": 6,
+   "max": 10,
+   "unit": "km/h",
+   "verb": "swim",
+   "context": "typical foraging speed",
+   "display": "6–10 km/h (4–6 mph)"
+  },
+  "gestationPeriod": {
+   "min": 53,
+   "max": 56,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "about 54 days"
+  }
+ },
+ "ecology": {
+  "diet": "Piscivore",
+  "dietDetails": "Mainly small lanternfish, plus squid, caught on dives that commonly reach 100–300 m deep.",
+  "habitat": [
+   "Ocean",
+   "Sub-Antarctic islands",
+   "Beaches"
+  ],
+  "range": "Sub-Antarctic islands of the Southern Ocean, including South Georgia, the Crozet and Kerguelen islands, Macquarie Island and the Falklands.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Increasing"
+ },
+ "description": "The king penguin is the second-largest penguin after the emperor penguin, with bright orange patches on its head and chest. It breeds on sub-Antarctic islands in huge colonies, some with hundreds of thousands of birds. King penguins have the longest breeding cycle of any penguin: raising one chick takes 14 to 16 months, so a pair can successfully raise at most two chicks every three years. They do not build nests; the single egg is held on the parent's feet under a fold of skin.",
+ "answers": {
+  "lifespan": "King penguins live about 15–20 years in the wild and 25–30 years in human care, with some zoo birds passing 40. Chicks face a harsh first winter, when parents may be away at sea for weeks and many chicks starve or are taken by skuas and giant petrels.",
+  "weight": "Adult king penguins weigh 9.3–18 kg (21–40 lb), around a third less than an emperor penguin. Their weight swings widely through the year, because they fast for weeks while molting and incubating, losing a large share of their body mass.",
+  "size": "King penguins stand 70–100 cm (28–39 in) tall, making them the second-tallest penguin after the emperor. They have long, slightly down-curved bills and a sleek, upright posture when standing. Chicks in their brown down look larger than their parents before they molt.",
+  "speed": "King penguins typically swim at about 6–10 km/h (4–6 mph) while foraging, and faster in short bursts. They dive regularly to 100–300 m and occasionally deeper than 400 m, holding their breath for several minutes.",
+  "gestation": "A king penguin egg takes about 54 days to hatch. Parents take turns holding it on their feet under a brood pouch, swapping every couple of weeks. The chick then takes over a year to fledge, much longer than any other penguin.",
+  "diet": "King penguins are fish eaters that feed mainly on lanternfish, small glowing fish that rise toward the surface at night, plus some squid. They travel hundreds of kilometers to the edge of the Antarctic polar front to feed.",
+  "habitat": "King penguins breed on flat beaches and valleys of sub-Antarctic islands free of ice, and feed in the open Southern Ocean. Colonies are occupied year-round because chicks stay through the winter.",
+  "conservation": "No. The king penguin is Least Concern on the IUCN Red List, with more than a million breeding pairs, and numbers have grown since hunting for oil ended. Scientists warn that warming may push their food supply further from the colonies."
+ },
+ "funFacts": [
+  "King penguins take 14–16 months to raise a chick, the longest breeding cycle of any penguin.",
+  "Chicks are covered in thick brown down and were once thought to be a different species, the woolly penguin.",
+  "The largest king penguin colony, on Île aux Cochons in the Crozet Islands, once held about 500,000 breeding pairs.",
+  "In the 19th century king penguins were boiled down for their oil in vast numbers.",
+  "King penguins recognize their partner and chick by voice alone among thousands of calling birds."
+ ],
+ "relatedAnimals": [
+  "emperor-penguin",
+  "atlantic-puffin",
+  "wandering-albatross",
+  "harbor-seal",
+  "walrus"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a king penguin and an emperor penguin?",
+   "answer": "Emperor penguins are larger, at 22–45 kg and up to 1.2 m tall, and breed on Antarctic sea ice in winter. King penguins weigh 9.3–18 kg, stand up to about 1 m and breed on sub-Antarctic islands. Kings also have brighter orange patches."
+  },
+  {
+   "question": "Do king penguins live in Antarctica?",
+   "answer": "Not on the Antarctic continent. King penguins live on sub-Antarctic islands farther north, such as South Georgia and the Crozet and Kerguelen islands, where the beaches are free of ice."
+  },
+  {
+   "question": "Do king penguins build nests?",
+   "answer": "No. A king penguin incubates its single egg on top of its feet, covered by a warm fold of skin called the brood pouch. Each pair defends a small spot within the crowded colony."
+  },
+  {
+   "question": "How deep can king penguins dive?",
+   "answer": "King penguins usually dive to 100–300 m and have been recorded deeper than 400 m. Only the emperor penguin regularly dives deeper among birds."
+  }
+ ],
+ "meta": {
+  "title": "King Penguin Facts: Size, Lifespan, Diet & Breeding",
+  "description": "King penguins stand 70–100 cm tall, weigh 9.3–18 kg and live 15–20 years in the wild. Eggs hatch in about 54 days. Diet, dives and colonies.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/King_penguin"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Aptenodytes%20patagonicus&searchType=species"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Aptenodytes_patagonicus"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

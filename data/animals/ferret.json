@@ -1,0 +1,130 @@
+{
+ "slug": "ferret",
+ "commonName": "Ferret",
+ "scientificName": "Mustela furo",
+ "alternateNames": [
+  "Domestic ferret"
+ ],
+ "nameSingular": "ferret",
+ "namePlural": "ferrets",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "genus": "Mustela",
+  "species": "M. furo"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 7,
+   "max": 10,
+   "unit": "years",
+   "context": "as pets",
+   "display": "7–10 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 0.7,
+   "max": 2.0,
+   "unit": "kg",
+   "context": "adults; males (hobs) are about twice the weight of females (jills)",
+   "display": "0.7–2 kg (1.5–4.4 lb)"
+  },
+  "height": {
+   "min": 33,
+   "max": 46,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "33–46 cm (13–18 in)"
+  },
+  "speed": {
+   "min": 24,
+   "max": 24,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "estimated short bursts",
+   "display": "24 km/h (15 mph)"
+  },
+  "gestationPeriod": {
+   "min": 41,
+   "max": 42,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 42 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Pet ferrets need a high-protein, meat-based diet such as quality ferret kibble or raw meat and whole prey; they cannot digest fiber, fruit or vegetables well.",
+  "habitat": [
+   "Domestic"
+  ],
+  "range": "Kept as pets worldwide; feral populations live in New Zealand and a few islands where ferrets were released to control rabbits.",
+  "conservationStatus": "Domesticated",
+  "iucnCategory": "DOM",
+  "populationTrend": "Stable"
+ },
+ "description": "The ferret is the domesticated form of the European polecat, kept for at least 2,000 years to flush rabbits from burrows and now a popular pet. Ferrets are small, long-bodied carnivores in the weasel family with a playful, curious temperament and a habit of sleeping 14 to 18 hours a day. Males are called hobs, females jills and babies kits. They need a meat-only diet, daily time out of the cage and vaccination against canine distemper, which is almost always fatal to them.",
+ "answers": {
+  "lifespan": "Pet ferrets usually live 7–10 years, though many die younger. Adrenal disease, insulinoma and lymphoma are common in older ferrets and are the main reasons lifespans fall short. Good diet, regular vet checks and distemper vaccination give a ferret the best chance of a long life.",
+  "weight": "Adult ferrets weigh 0.7–2 kg (1.5–4.4 lb). Males are much heavier than females, often 1.2–2 kg against 0.7–1.2 kg for jills. Ferrets also gain weight in autumn and lose it in spring, so a seasonal change of up to 40 percent is normal.",
+  "size": "A ferret's head and body measure 33–46 cm (13–18 in), with a tail of another 8–13 cm. Their long, flexible spine and short legs let them follow prey into tunnels, which is exactly what they were bred for.",
+  "speed": "Ferrets can run at about 24 km/h (15 mph) in short bursts, though no careful measurement exists. They are built for turning and squeezing through tunnels rather than straight-line speed, and in play they bounce sideways in the so-called weasel war dance.",
+  "gestation": "A ferret is pregnant for about 42 days, six weeks. Jills give birth to litters of about 6–10 kits, which are born deaf and blind and open their eyes at around five weeks old.",
+  "diet": "Ferrets are obligate carnivores that need meat, organs and bone, or a high-protein ferret food. Their short gut passes food in three to four hours, so they eat many small meals and cannot get nutrition from sugary treats, fruit or plant fiber.",
+  "habitat": "Ferrets are domestic animals and live in homes, not in any wild habitat. Feral ferrets, and hybrids with wild polecats, live in grassland and farmland in New Zealand, where they were introduced in the 1880s to control rabbits.",
+  "conservation": "Ferrets are not endangered: they are domesticated and not assessed by the IUCN. They should not be confused with the black-footed ferret of North America, a separate wild species that is Endangered after nearly going extinct in the 1980s."
+ },
+ "funFacts": [
+  "Ferrets were domesticated from the European polecat at least 2,000 years ago, mainly to hunt rabbits.",
+  "A group of ferrets is called a business.",
+  "Ferrets sleep 14 to 18 hours a day, often so deeply that owners think they are unconscious.",
+  "Keeping ferrets as pets is illegal or restricted in California, Hawaii and New York City.",
+  "Unspayed females can die of anemia if they stay in heat without mating, which is why most pet ferrets are neutered."
+ ],
+ "relatedAnimals": [
+  "house-mouse",
+  "rabbit",
+  "guinea-pig",
+  "hamster",
+  "wolverine"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do ferrets make good pets?",
+   "answer": "Ferrets can make excellent pets for owners who have time for them. They are playful, social and intelligent, but need several hours out of the cage daily, a meat diet, vaccinations and ferret-proofing of the home, and they have a musky smell that never fully goes away."
+  },
+  {
+   "question": "Are ferrets rodents?",
+   "answer": "No. Ferrets are carnivores in the weasel family, Mustelidae, along with weasels, otters, badgers and minks. They are close relatives of polecats and only resemble rodents in being small and furry."
+  },
+  {
+   "question": "Why do ferrets smell?",
+   "answer": "Ferrets have scent glands in their skin that give them a natural musky odor. Neutering reduces the smell a lot, but bathing too often can make it worse because the skin produces more oil to replace what was washed away."
+  },
+  {
+   "question": "What is a baby ferret called?",
+   "answer": "A baby ferret is called a kit. Male ferrets are hobs, females are jills, neutered males are gibs and spayed females are sprites."
+  }
+ ],
+ "meta": {
+  "title": "How Long Do Ferrets Live? Ferret Lifespan & Facts",
+  "description": "Pet ferrets live 7–10 years, weigh 0.7–2 kg and are pregnant for about 42 days. Diet, size, speed and more facts about Mustela furo.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ferret"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q178973"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

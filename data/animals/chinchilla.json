@@ -1,0 +1,139 @@
+{
+ "slug": "chinchilla",
+ "commonName": "Chinchilla",
+ "scientificName": "Chinchilla lanigera",
+ "alternateNames": [
+  "Long-tailed chinchilla"
+ ],
+ "nameSingular": "chinchilla",
+ "namePlural": "chinchillas",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Rodentia",
+  "family": "Chinchillidae",
+  "genus": "Chinchilla",
+  "species": "C. lanigera"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 15,
+   "unit": "years",
+   "context": "as pets",
+   "display": "10–15 years"
+  },
+  "lifespanCaptivity": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "well-kept pets; records exceed 25 years",
+   "display": "15–20 years"
+  },
+  "weight": {
+   "min": 400,
+   "max": 800,
+   "unit": "g",
+   "context": "pet adults; females are larger; wild chinchillas weigh about 370–490 g",
+   "display": "400–800 g (14–28 oz)"
+  },
+  "height": {
+   "min": 22,
+   "max": 38,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "22–38 cm (9–15 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 110,
+   "max": 124,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "110–124 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "In the wild chinchillas eat grasses, seeds, leaves and cactus. Pets need unlimited grass hay, a small amount of plain chinchilla pellets and very few treats.",
+  "habitat": [
+   "Mountains",
+   "Rocky slopes",
+   "Scrub"
+  ],
+  "range": "Wild long-tailed chinchillas survive only in a few small colonies in the Andes of northern Chile.",
+  "conservationStatus": "Endangered",
+  "iucnCategory": "EN",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The chinchilla is a small rodent from the Andes with the densest fur of any land animal, around 50 to 60 hairs growing from each follicle. That fur nearly drove the species extinct: millions were trapped for the fur trade in the 1800s and early 1900s. Almost all pet chinchillas descend from a handful of animals taken to California in 1923. Wild long-tailed chinchillas now survive in a few colonies in northern Chile and are Endangered, while the domestic animal is common and very long-lived for a rodent.",
+ "answers": {
+  "lifespan": "Pet chinchillas typically live 10–15 years, and well-kept animals can reach 15–20; the oldest recorded lived about 17 years according to AnAge, with unverified claims beyond. That is far longer than most rodents of their size. Wild chinchillas face predators and harsh mountain winters.",
+  "weight": "Pet chinchillas weigh 400–800 g (14–28 oz), and wild ones only about 370–490 g. Females are usually larger than males, which is unusual among mammals. Much of their apparent bulk is fur, so a chinchilla feels far lighter than it looks.",
+  "size": "A chinchilla's body is 22–38 cm (9–15 in) long, with a bushy tail of another 13–15 cm. Its large ears and long whiskers help it hear predators and find its way among rocks at night.",
+  "speed": null,
+  "gestation": "A chinchilla is pregnant for 110–124 days, unusually long for a rodent. The young, called kits, are born fully furred with open eyes and can move about within hours. Litters are small, usually one to three kits.",
+  "diet": "Chinchillas are herbivores. Wild animals graze on grasses, seeds, bark and cactus; pets need unlimited hay to keep their constantly growing teeth worn down. Sugary treats, nuts and fruit cause digestive and dental problems.",
+  "habitat": "Wild chinchillas live on rocky, arid mountain slopes at 3,000–5,000 m in the Andes, sheltering in crevices and burrows. Pets need a cool home: chinchillas overheat easily above about 25 °C because of their thick fur.",
+  "conservation": "Yes. The wild long-tailed chinchilla is Endangered on the IUCN Red List after commercial fur hunting wiped out most populations. Domestic chinchillas are common, but the remaining wild colonies in Chile are small and still declining."
+ },
+ "funFacts": [
+  "Chinchillas have about 50 to 60 hairs per follicle, which makes their fur too dense for fleas to live in.",
+  "Chinchillas keep clean by rolling in fine volcanic dust instead of water; getting wet can cause fungal skin problems.",
+  "When grabbed, a chinchilla can release a patch of fur, called a fur slip, to escape a predator.",
+  "Nearly all pet chinchillas descend from 11 animals brought from Chile to California by Mathias Chapman in 1923.",
+  "A chinchilla's teeth never stop growing, so it must chew hay and wood constantly to keep them short."
+ ],
+ "relatedAnimals": [
+  "guinea-pig",
+  "rabbit",
+  "hamster",
+  "capybara",
+  "house-mouse"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do chinchillas make good pets?",
+   "answer": "Chinchillas can be good pets for calm, patient owners. They are clean, nearly odorless and live a long time, but they are active at night, dislike being held, and need a cool room, a large cage and daily dust baths. They are not ideal for small children."
+  },
+  {
+   "question": "Can chinchillas get wet?",
+   "answer": "Chinchillas should not be bathed in water. Their fur is so dense that it dries very slowly, which can lead to chilling and fungal infections. They keep clean by rolling in special chinchilla dust a few times a week."
+  },
+  {
+   "question": "Why are chinchillas endangered?",
+   "answer": "Wild chinchillas were hunted in enormous numbers for their fur from the 1800s onward, and the population crashed. Hunting is now banned, but the remaining colonies are tiny and threatened by mining, firewood collection and predators."
+  },
+  {
+   "question": "Are chinchillas nocturnal?",
+   "answer": "Chinchillas are crepuscular and nocturnal, most active at dawn, dusk and night. Pet chinchillas sleep through much of the day and become lively in the evening, which suits some households better than others."
+  }
+ ],
+ "meta": {
+  "title": "Chinchilla Lifespan, Size & Facts: How Long They Live",
+  "description": "Pet chinchillas live 10–15 years, weigh 400–800 g and are pregnant for 110–124 days. Diet, habitat and why wild chinchillas are endangered.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Long-tailed_chinchilla"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Chinchilla%20lanigera&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Chinchilla_lanigera/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Chinchilla_lanigera"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

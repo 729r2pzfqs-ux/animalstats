@@ -1,0 +1,140 @@
+{
+ "slug": "serval",
+ "commonName": "Serval",
+ "scientificName": "Leptailurus serval",
+ "alternateNames": [
+  "Serval cat"
+ ],
+ "nameSingular": "serval",
+ "namePlural": "servals",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "genus": "Leptailurus",
+  "species": "L. serval"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 12,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "10–12 years"
+  },
+  "lifespanCaptivity": {
+   "min": 19,
+   "max": 20,
+   "unit": "years",
+   "context": "in human care",
+   "display": "19–20 years"
+  },
+  "weight": {
+   "min": 9,
+   "max": 18,
+   "unit": "kg",
+   "context": "adults; males are heavier",
+   "display": "9–18 kg (20–40 lb)"
+  },
+  "height": {
+   "min": 54,
+   "max": 62,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "54–62 cm (21–24 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 66,
+   "max": 77,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "66–77 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Mostly rodents such as rats and mice, plus birds, frogs, reptiles, insects and fish; servals locate prey by sound in tall grass.",
+  "habitat": [
+   "Savanna",
+   "Grassland",
+   "Wetland",
+   "Reed beds"
+  ],
+  "range": "Grasslands and wetlands of sub-Saharan Africa; a small population survives in North Africa.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The serval is a slender, long-legged wild cat of African grasslands, with the longest legs relative to body size of any cat and huge ears that pick up the sound of rodents moving under grass. It hunts by listening, then leaps high in an arc and pounces on prey with its front feet. Servals have the highest hunting success rate recorded for any wild cat, around half of all attempts. Their spotted coat gives good camouflage in long grass, and their tail is short with black rings.",
+ "answers": {
+  "lifespan": "Servals live around 10–12 years in the wild and up to about 20 years in human care. Habitat loss, especially draining of wetlands, and snaring are the main threats to wild servals, along with being killed by larger predators such as leopards and hyenas.",
+  "weight": "Adult servals weigh 9–18 kg (20–40 lb). Males are larger than females. Despite their tall frame, servals are lightly built: much of their height comes from their exceptionally long legs.",
+  "size": "A serval stands 54–62 cm (21–24 in) at the shoulder, taller than any other small cat. Its head and body are 67–100 cm long and the tail is a short 24–45 cm, which gives it an upright, leggy look.",
+  "speed": null,
+  "gestation": "A serval is pregnant for 66–77 days. Females give birth to one to four kittens, usually two or three, in dense vegetation or an abandoned burrow. Kittens start hunting with their mother at about six months and leave at about a year.",
+  "diet": "Servals are carnivores that eat mostly rodents, especially rats and mice, along with birds, frogs, snakes, lizards and insects. A serval may make 15–30 hunting attempts a day and succeeds in roughly half of them.",
+  "habitat": "Servals live in grassland, savanna and especially wetlands and reed beds near water, where rodents are plentiful. They avoid dense rainforest and deserts and can live in farmland if enough cover remains.",
+  "conservation": "No. The serval is Least Concern on the IUCN Red List and is common in many parts of sub-Saharan Africa. It has declined in North Africa and in places where wetlands have been drained, and it is hunted for its skin in some regions."
+ },
+ "funFacts": [
+  "Servals have the longest legs relative to body size of any cat.",
+  "A serval can leap about 3 meters high to catch birds or insects in flight.",
+  "Servals succeed in about half their hunts, a higher rate than lions or leopards.",
+  "Their large ears can hear rodents moving underground.",
+  "The Savannah cat breed was created by crossing servals with domestic cats."
+ ],
+ "relatedAnimals": [
+  "caracal",
+  "cheetah",
+  "leopard",
+  "eurasian-lynx",
+  "cat"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Can a serval be a pet?",
+   "answer": "Servals are wild animals that need large enclosures, a raw meat diet and specialist care, and they mark territory with urine. Keeping one is illegal or requires a permit in many countries and US states, and most end up in sanctuaries."
+  },
+  {
+   "question": "What is a Savannah cat?",
+   "answer": "A Savannah cat is a hybrid breed created by crossing a serval with a domestic cat. Early generations are large and very active, while later generations are closer to house cats in size and temperament. They are banned in some places."
+  },
+  {
+   "question": "How fast can a serval run?",
+   "answer": "Servals are often said to run at up to about 80 km/h, but there is no reliable measurement. They rely more on stealth, hearing and high pounces than on long chases."
+  },
+  {
+   "question": "Are servals dangerous?",
+   "answer": "Wild servals are shy and not a threat to people. Captive servals can scratch and bite, especially when they mature, which is one reason they are unsuitable as pets."
+  }
+ ],
+ "meta": {
+  "title": "Serval Facts: Lifespan, Size, Hunting & Diet",
+  "description": "Servals live 10–12 years in the wild, weigh 9–18 kg and have the longest legs of any cat. Hunting success, diet, habitat and more serval facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Serval"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Leptailurus%20serval&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Leptailurus_serval/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Leptailurus_serval"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

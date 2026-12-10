@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      indexnow_all:
+        description: Submit every sitemap URL to IndexNow (not only changed pages)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -13,6 +18,10 @@ permissions:
 concurrency:
   group: pages
   cancel-in-progress: true
+
+env:
+  HOST: animalstats.org
+  INDEXNOW_KEY: df24f692326a402e851efdca22881e99  # key file: static/df24f692326a402e851efdca22881e99.txt
 
 jobs:
   build:
@@ -26,6 +35,17 @@ jobs:
       - run: python3 tools/validate.py
       - run: python3 build.py --no-css
       - run: python3 tools/check_site.py
+      # The sitemap that is live now, before this deploy, so IndexNow only gets pages that changed.
+      - name: Save the live sitemap
+        run: |
+          mkdir -p indexnow
+          cp output/sitemap.xml indexnow/new.xml
+          curl -sf --retry 3 "https://$HOST/sitemap.xml" -o indexnow/old.xml || rm -f indexnow/old.xml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: indexnow
+          path: indexnow
+          retention-days: 7
       - uses: actions/upload-pages-artifact@v3
         with:
           path: output
@@ -38,3 +58,24 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  # Tells Bing and the other IndexNow engines about new and changed pages. Google ignores IndexNow.
+  # A failure here never affects the deploy. Run the workflow by hand with "indexnow_all" to resubmit everything.
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: indexnow
+          path: indexnow
+      - name: Ping IndexNow
+        run: |
+          sleep 30  # let the CDN pick up the new files
+          args="--host $HOST --key $INDEXNOW_KEY --new indexnow/new.xml"
+          [ -f indexnow/old.xml ] && args="$args --old indexnow/old.xml"
+          [ "${{ github.event_name == 'workflow_dispatch' && inputs.indexnow_all }}" = "true" ] && args="$args --all"
+          python3 .github/indexnow.py $args

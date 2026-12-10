@@ -1,0 +1,139 @@
+{
+ "slug": "eurasian-magpie",
+ "commonName": "Eurasian Magpie",
+ "scientificName": "Pica pica",
+ "alternateNames": [
+  "Magpie",
+  "European magpie",
+  "Common magpie"
+ ],
+ "nameSingular": "magpie",
+ "namePlural": "magpies",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Passeriformes",
+  "family": "Corvidae",
+  "genus": "Pica",
+  "species": "P. pica"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 3,
+   "max": 5,
+   "unit": "years",
+   "context": "typical in the wild; the record is over 21 years",
+   "display": "3–5 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 180,
+   "max": 270,
+   "unit": "g",
+   "context": "adults; males are heavier",
+   "display": "180–270 g (6–10 oz)"
+  },
+  "height": {
+   "min": 44,
+   "max": 46,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "44–46 cm (17–18 in)"
+  },
+  "speed": {
+   "min": 30,
+   "max": 40,
+   "unit": "km/h",
+   "verb": "fly",
+   "context": "estimated cruising flight",
+   "display": "30–40 km/h (19–25 mph)"
+  },
+  "gestationPeriod": {
+   "min": 21,
+   "max": 22,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "21–22 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Insects, beetles, worms, seeds, fruit, small mammals, carrion and the eggs and chicks of other birds; magpies also eat food scraps around towns.",
+  "habitat": [
+   "Farmland",
+   "Woodland edge",
+   "Urban",
+   "Grassland"
+  ],
+  "range": "Most of Europe and western and central Asia, from Ireland and Spain to Siberia, plus northwest Africa.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The Eurasian magpie is a long-tailed black-and-white member of the crow family, common across Europe and much of Asia. Its black feathers shine blue, green and purple in sunlight. Magpies are among the most intelligent animals known: in 2008 they became the first non-mammals shown to recognize themselves in a mirror. They build large, domed nests of sticks and are famous in folklore, from counting rhymes to the myth that they steal shiny objects, which experiments have not supported.",
+ "answers": {
+  "lifespan": "Eurasian magpies typically live 3–5 years in the wild, although many die in their first year. Birds that survive to adulthood can live much longer, and the longest-lived ringed wild magpie was over 21 years old.",
+  "weight": "An adult Eurasian magpie weighs 180–270 g (6–10 oz). Males are a little heavier than females. That is about half the weight of a carrion crow, though the long tail makes a magpie look nearly as big.",
+  "size": "Eurasian magpies are 44–46 cm (17–18 in) long, but about half of that is tail. The wingspan is 52–60 cm. The long tail helps them turn sharply in flight and balance while walking and hopping on the ground.",
+  "speed": "Magpies fly at an estimated 30–40 km/h (19–25 mph) in normal flight. Exact measurements are scarce. Their rounded wings and long tail make them agile over short distances rather than fast over long ones.",
+  "gestation": "Magpie eggs take 21–22 days to hatch. The female lays five to eight blue-green, speckled eggs and incubates them while the male brings food. Chicks leave the domed stick nest at about four weeks old.",
+  "diet": "Magpies are omnivores. They eat insects, beetles and worms, seeds, grain and fruit, small mammals, carrion and the eggs and chicks of songbirds. Studies have not found that magpies cause long-term declines in songbird numbers.",
+  "habitat": "Magpies live in open country with scattered trees and hedges, including farmland, parks, gardens and town centers. They avoid dense forest. Pairs stay in the same territory year-round, while young birds without territories gather in loose flocks.",
+  "conservation": "No. The Eurasian magpie is Least Concern on the IUCN Red List, with a huge range and tens of millions of birds. In many countries it is so common that it can legally be controlled to protect game birds and crops."
+ },
+ "funFacts": [
+  "Eurasian magpies were the first non-mammals shown to recognize themselves in a mirror, in a 2008 study.",
+  "Despite folklore, experiments found that magpies are wary of shiny objects rather than drawn to them.",
+  "Magpie nests have a dome of thorny sticks over the cup to protect the eggs from crows.",
+  "Magpies gather around a dead magpie in what is sometimes called a magpie funeral.",
+  "The traditional rhyme \"one for sorrow, two for joy\" is used for counting magpies in Britain."
+ ],
+ "relatedAnimals": [
+  "common-raven",
+  "american-crow",
+  "pigeon",
+  "american-robin",
+  "barn-owl"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are magpies smart?",
+   "answer": "Yes. Eurasian magpies are among the most intelligent birds. They pass the mirror self-recognition test, cache food and remember where they hid it, and can solve problems, abilities otherwise known mainly in great apes, dolphins and elephants."
+  },
+  {
+   "question": "Do magpies steal shiny things?",
+   "answer": "There is little evidence for it. In a 2014 study at the University of Exeter, magpies approached shiny objects less than dull ones and seemed wary of them. The idea comes mainly from folklore and opera."
+  },
+  {
+   "question": "Are Eurasian magpies the same as Australian magpies?",
+   "answer": "No. The Australian magpie is an unrelated black-and-white bird in a different family. It was named by settlers after the magpie they knew from Europe. Australian magpies are known for swooping at people in spring."
+  },
+  {
+   "question": "Why do magpies attack other birds?",
+   "answer": "Magpies eat eggs and chicks and also defend their territory and nest. Songbirds and magpies often chase each other for these reasons. Magpies themselves are mobbed and attacked by crows and birds of prey."
+  }
+ ],
+ "meta": {
+  "title": "Magpie Facts: Lifespan, Size, Diet & Intelligence",
+  "description": "Eurasian magpies live 3–5 years in the wild (record 21+), weigh 180–270 g and are 44–46 cm long. Diet, eggs, habitat and intelligence facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eurasian_magpie"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Pica%20pica&searchType=species"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Pica_pica"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

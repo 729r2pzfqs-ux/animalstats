@@ -1,0 +1,133 @@
+{
+ "slug": "clouded-leopard",
+ "commonName": "Clouded Leopard",
+ "scientificName": "Neofelis nebulosa",
+ "alternateNames": [
+  "Mainland clouded leopard"
+ ],
+ "nameSingular": "clouded leopard",
+ "namePlural": "clouded leopards",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "genus": "Neofelis",
+  "species": "N. nebulosa"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 11,
+   "max": 17,
+   "unit": "years",
+   "context": "in human care; wild lifespans are not well known",
+   "display": "11–17 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 11,
+   "max": 23,
+   "unit": "kg",
+   "context": "adults; males are larger",
+   "display": "11–23 kg (24–51 lb)"
+  },
+  "height": {
+   "min": 50,
+   "max": 55,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "50–55 cm (20–22 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 87,
+   "max": 99,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 93 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Primates such as macaques and gibbons, deer, wild pigs, porcupines, squirrels and birds, caught both in trees and on the ground.",
+  "habitat": [
+   "Rainforest",
+   "Evergreen forest",
+   "Mountains"
+  ],
+  "range": "Forests from the Himalayan foothills of Nepal and India through southern China and mainland Southeast Asia to Peninsular Malaysia.",
+  "conservationStatus": "Vulnerable",
+  "iucnCategory": "VU",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The clouded leopard is a medium-sized forest cat of Southeast Asia, named for the large cloud-shaped blotches on its coat. It is the best climber of all cats: with flexible ankles and a very long tail for balance, it can climb down trees head-first and hang upside down from branches. Relative to its skull, it has the longest canine teeth of any living cat, earning comparisons with saber-toothed cats. Clouded leopards are rarely seen in the wild, and much of what is known comes from camera traps and zoos.",
+ "answers": {
+  "lifespan": "Clouded leopards live about 11–17 years in human care. Their lifespan in the wild is not known, because they are so secretive that very few have been studied. In zoos, aggression between mates is a common problem, so pairs are introduced when young.",
+  "weight": "Adult clouded leopards weigh 11–23 kg (24–51 lb). Males are larger than females. That makes them about the size of a medium dog and much lighter than a true leopard, to which they are only distantly related.",
+  "size": "A clouded leopard stands about 50–55 cm (20–22 in) at the shoulder, with a head-and-body length of 68–106 cm. Its tail is almost as long as its body, 60–92 cm, and helps it balance in the trees.",
+  "speed": null,
+  "gestation": "A clouded leopard is pregnant for about 93 days. Litters are one to five cubs, most often three, born blind in a den such as a hollow tree. Cubs open their eyes at about ten days and are independent at around ten months.",
+  "diet": "Clouded leopards are carnivores that hunt primates, small deer, wild pigs, porcupines, squirrels and birds. They kill with a deep bite from their extremely long canine teeth and probably ambush prey from trees as well as on the ground.",
+  "habitat": "Clouded leopards live mainly in primary evergreen rainforest, but also in secondary forest, dry forest and mountain forest up to about 3,000 m in the Himalayas. They need large, connected forest areas.",
+  "conservation": "Yes. The clouded leopard is Vulnerable on the IUCN Red List, with populations decreasing because of rapid deforestation in Southeast Asia and poaching for skins, teeth and bones used in traditional medicine."
+ },
+ "funFacts": [
+  "Clouded leopards can climb down trees head-first and hang from branches by their hind feet.",
+  "Relative to skull size, they have the longest canine teeth of any living cat.",
+  "Clouded leopards on Borneo and Sumatra were recognized as a separate species, the Sunda clouded leopard, in 2006.",
+  "Their rotating ankle joints let them climb like squirrels.",
+  "Clouded leopards were reported extinct in Taiwan in 2013."
+ ],
+ "relatedAnimals": [
+  "leopard",
+  "snow-leopard",
+  "jaguar",
+  "ocelot",
+  "tiger"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Is a clouded leopard a type of leopard?",
+   "answer": "No. Despite the name, clouded leopards belong to their own genus, Neofelis. They are related to the big cats in the genus Panthera, such as leopards and tigers, but split from them several million years ago."
+  },
+  {
+   "question": "How rare are clouded leopards?",
+   "answer": "Clouded leopards are rare and declining. No reliable total exists, but the population may be fewer than about 10,000 mature animals. They are rarely seen, and most records come from camera traps."
+  },
+  {
+   "question": "Can clouded leopards roar?",
+   "answer": "No. Clouded leopards cannot roar like lions or tigers. They purr, hiss, growl, meow and make a friendly snorting sound called chuffing."
+  },
+  {
+   "question": "Where do clouded leopards live?",
+   "answer": "Clouded leopards live in forests from Nepal and northeastern India through Bhutan, Bangladesh, southern China, Myanmar, Thailand, Laos, Cambodia, Vietnam and Peninsular Malaysia."
+  }
+ ],
+ "meta": {
+  "title": "Clouded Leopard Facts: Size, Teeth, Lifespan & Habitat",
+  "description": "Clouded leopards weigh 11–23 kg, live 11–17 years in human care and have the longest canines for their size of any cat. Diet, habitat, status.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clouded_leopard"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Neofelis%20nebulosa&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Neofelis_nebulosa/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Neofelis_nebulosa"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

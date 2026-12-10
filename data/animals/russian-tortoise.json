@@ -1,0 +1,127 @@
+{
+ "slug": "russian-tortoise",
+ "commonName": "Russian Tortoise",
+ "scientificName": "Testudo horsfieldii",
+ "alternateNames": [
+  "Horsfield's tortoise",
+  "Central Asian tortoise",
+  "Steppe tortoise"
+ ],
+ "nameSingular": "Russian tortoise",
+ "namePlural": "Russian tortoises",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Reptilia",
+  "classSlug": "reptiles",
+  "order": "Testudines",
+  "family": "Testudinidae",
+  "genus": "Testudo",
+  "species": "T. horsfieldii"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 40,
+   "max": 50,
+   "unit": "years",
+   "context": "in human care; many pets live shorter lives through poor husbandry",
+   "display": "40–50 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 0.7,
+   "max": 1.5,
+   "unit": "kg",
+   "context": "adults; females are larger",
+   "display": "0.7–1.5 kg (1.5–3.3 lb)"
+  },
+  "height": {
+   "min": 13,
+   "max": 25,
+   "unit": "cm",
+   "label": "Shell length",
+   "display": "13–25 cm (5–10 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 60,
+   "max": 75,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "60–75 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Wild Russian tortoises eat grasses, weeds, flowers and succulent plants during their short active season. Pets need leafy weeds and greens, not fruit.",
+  "habitat": [
+   "Steppe",
+   "Desert",
+   "Rocky hills"
+  ],
+  "range": "Arid steppe and desert of Central Asia, from Kazakhstan and Uzbekistan to Iran, Afghanistan, Pakistan and northwestern China.",
+  "conservationStatus": "Vulnerable",
+  "iucnCategory": "VU",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The Russian tortoise, also called Horsfield's or the Central Asian tortoise, is a small, hardy tortoise from the dry steppes of Central Asia and one of the most popular pet tortoises. It has a rounded, flattened shell and four claws on each front foot, where most tortoises of its genus have five. In the wild it may be active for only three months a year, spending the rest dormant in a burrow to escape heat and cold. Russian tortoises are good diggers and need a large, escape-proof enclosure.",
+ "answers": {
+  "lifespan": "Russian tortoises can live 40–50 years in human care, and some are believed to have passed 50. Many pets die far younger from poor diet, lack of UVB light or being kept too damp. Wild lifespans are not well documented.",
+  "weight": "Adult Russian tortoises weigh 0.7–1.5 kg (1.5–3.3 lb). Females are larger and heavier than males. A healthy tortoise feels heavy for its size, like a stone, while a light tortoise may be dehydrated.",
+  "size": "Russian tortoises have a shell 13–25 cm (5–10 in) long. Females usually reach 15–25 cm and males 13–20 cm. They grow slowly and take ten years or more to reach full size.",
+  "speed": null,
+  "gestation": "Russian tortoise eggs take about 60–75 days to hatch at typical incubation temperatures. Females lay two to five eggs in a dug nest, sometimes producing two or three clutches a season. The hatchlings are about 3 cm long and fully independent.",
+  "diet": "Russian tortoises are herbivores that eat grasses, broad-leaved weeds, flowers and succulent plants. Pets do best on dandelion, clover, plantain and mixed leafy greens, with calcium supplements and little or no fruit.",
+  "habitat": "Russian tortoises live on dry steppe, semi-desert and rocky hillsides, often near sources of spring water. They dig burrows up to 2 m long, where they shelter from summer heat and hibernate through winter.",
+  "conservation": "Yes. The Russian tortoise is Vulnerable on the IUCN Red List, mainly because of collection for the pet trade and habitat loss to farming. Huge numbers were exported from Central Asia in the past; trade is now controlled under CITES."
+ },
+ "funFacts": [
+  "Russian tortoises have four claws on each front foot instead of the usual five.",
+  "In 1968 two Russian tortoises flew around the Moon aboard the Soviet Zond 5 spacecraft and returned alive.",
+  "Wild Russian tortoises may spend nine months of the year dormant underground.",
+  "Their burrows can be up to 2 m long, deep enough to stay cool in summer and frost-free in winter.",
+  "Russian tortoises are among the smallest tortoises commonly kept as pets."
+ ],
+ "relatedAnimals": [
+  "sulcata-tortoise",
+  "galapagos-tortoise",
+  "red-eared-slider",
+  "green-sea-turtle",
+  "bearded-dragon"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do Russian tortoises make good pets?",
+   "answer": "Russian tortoises are among the best pet tortoises because they stay small, are hardy and are active and curious. They need a large outdoor pen or a big indoor table, UVB lighting, a varied diet of weeds and a deep substrate to dig in, and they can live for decades."
+  },
+  {
+   "question": "Do Russian tortoises hibernate?",
+   "answer": "Wild Russian tortoises hibernate through winter and also go dormant in the hottest part of summer. Healthy adult pets can be hibernated safely for several weeks at stable cool temperatures, but sick or underweight tortoises should not be."
+  },
+  {
+   "question": "Can Russian tortoises live outside?",
+   "answer": "Yes, in dry, warm-summer climates. An outdoor enclosure needs walls sunk into the ground, because Russian tortoises dig, plus shelter, shade and protection from predators. They should come in during cold, wet weather."
+  },
+  {
+   "question": "How can you tell if a Russian tortoise is male or female?",
+   "answer": "Males have longer, thicker tails and their vent sits further from the shell. Females have short, stubby tails and are usually larger. Differences become clear once the tortoise is about 10 cm long."
+  }
+ ],
+ "meta": {
+  "title": "Russian Tortoise Lifespan, Size & Care Facts",
+  "description": "Russian tortoises can live 40–50 years in human care, weigh 0.7–1.5 kg and have a 13–25 cm shell. Diet, habitat, eggs and IUCN status.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Central_Asian_tortoise"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Testudo%20horsfieldii&searchType=species"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

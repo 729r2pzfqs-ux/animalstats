@@ -1,0 +1,136 @@
+{
+ "slug": "sugar-glider",
+ "commonName": "Sugar Glider",
+ "scientificName": "Petaurus breviceps",
+ "alternateNames": [],
+ "nameSingular": "sugar glider",
+ "namePlural": "sugar gliders",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Diprotodontia",
+  "family": "Petauridae",
+  "genus": "Petaurus",
+  "species": "P. breviceps"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 5,
+   "max": 9,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "5–9 years"
+  },
+  "lifespanCaptivity": {
+   "min": 10,
+   "max": 12,
+   "unit": "years",
+   "context": "as pets; the record is about 18 years",
+   "display": "10–12 years"
+  },
+  "weight": {
+   "min": 90,
+   "max": 160,
+   "unit": "g",
+   "context": "adults; males are heavier",
+   "display": "90–160 g (3–5.6 oz)"
+  },
+  "height": {
+   "min": 16,
+   "max": 21,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "16–21 cm (6–8 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 15,
+   "max": 17,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 16 days, then about 70 days in the pouch"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Sugar gliders eat tree sap and gum, nectar, pollen and the sweet secretions of insects in winter, and insects and spiders in summer. Pets need a carefully balanced diet.",
+  "habitat": [
+   "Forest",
+   "Woodland"
+  ],
+  "range": "Forests and woodlands of eastern and northern Australia, New Guinea and nearby islands, including Tasmania where it was introduced.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The sugar glider is a small marsupial from Australia and New Guinea that glides between trees on a furry membrane stretched from its wrists to its ankles. Glides of 50 meters have been recorded. Like a kangaroo, the female carries her young in a pouch. Sugar gliders live in family groups of up to a dozen adults that share a nest hollow and recognize each other by scent. They are popular but demanding exotic pets, needing companionship, space, a specialized diet and a night-time owner.",
+ "answers": {
+  "lifespan": "Sugar gliders live up to about 9 years in the wild and typically 10–12 years as pets, with a record of almost 18 years. Poor diet is the main reason pets die young: metabolic bone disease from too little calcium is common in sugar gliders fed mostly fruit.",
+  "weight": "An adult sugar glider weighs 90–160 g (3–5.6 oz), about as much as a large hamster. Males are heavier than females and have scent glands on the head and chest that they use to mark their group.",
+  "size": "A sugar glider's body is 16–21 cm (6–8 in) long, and its tail adds another 17–21 cm. With its gliding membrane spread, the animal is roughly the size of an outstretched hand.",
+  "speed": null,
+  "gestation": "A sugar glider is pregnant for only about 16 days. The tiny newborn, about the size of a grain of rice, crawls into the mother's pouch and stays there for around 70 days before it leaves the pouch.",
+  "diet": "Sugar gliders are omnivores. They lick sap and gum from wounds they bite into acacia and eucalyptus bark, drink nectar and eat pollen, and catch insects and spiders, especially in summer when they need protein for breeding.",
+  "habitat": "Wild sugar gliders live in forests and woodlands with enough tree hollows for nests and enough gum-producing trees, from tropical rainforest to cool eucalyptus forest. They spend almost their whole lives in the trees.",
+  "conservation": "No. Sugar gliders are listed as Least Concern by the IUCN and are common over a large range. Clearing of old trees with nest hollows reduces local numbers, and the species was split into three species in 2020, which may change future assessments."
+ },
+ "funFacts": [
+  "A sugar glider can glide 50 meters or more between trees, steering with its legs and tail.",
+  "Sugar gliders enter torpor on cold days, lowering their body temperature to save energy.",
+  "Their name comes from their taste for sweet sap and nectar and their gliding membrane, called a patagium.",
+  "Group members mark each other with scent so they can recognize nest mates in the dark.",
+  "In 2020 scientists split the sugar glider into three species, and Petaurus breviceps is now limited to part of southeastern Australia."
+ ],
+ "relatedAnimals": [
+  "koala",
+  "red-kangaroo",
+  "wombat",
+  "tasmanian-devil",
+  "platypus"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do sugar gliders make good pets?",
+   "answer": "Sugar gliders are demanding pets. They are nocturnal, need to live with at least one other glider, require a large tall cage and a specialized diet, and can live 12 years or more. They also bark and mark with scent. Keeping them is illegal in some US states and countries."
+  },
+  {
+   "question": "Are sugar gliders rodents?",
+   "answer": "No. Sugar gliders are marsupials, related to kangaroos, koalas and possums. They look like flying squirrels, which are rodents, only because both evolved gliding membranes independently."
+  },
+  {
+   "question": "Can sugar gliders fly?",
+   "answer": "Sugar gliders cannot truly fly. They glide by leaping from a high point and spreading the furry membrane between their wrists and ankles, which carries them up to about 50 meters to another tree."
+  },
+  {
+   "question": "Do sugar gliders need a partner?",
+   "answer": "Yes. Sugar gliders are highly social and live in groups in the wild. A single pet glider without constant companionship often becomes stressed, overgrooms and may self-harm, so they should be kept at least in pairs."
+  }
+ ],
+ "meta": {
+  "title": "Sugar Glider Facts: Lifespan, Size, Diet & Gliding",
+  "description": "Sugar gliders live 5–9 years in the wild and 10–12 as pets, weigh 90–160 g and glide 50 m. Diet, habitat, gestation and more facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sugar_glider"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Petaurus%20breviceps&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Petaurus_breviceps/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Petaurus_breviceps"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

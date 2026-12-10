@@ -1,0 +1,143 @@
+{
+ "slug": "sulphur-crested-cockatoo",
+ "commonName": "Sulphur-crested Cockatoo",
+ "scientificName": "Cacatua galerita",
+ "alternateNames": [
+  "Cockatoo"
+ ],
+ "nameSingular": "cockatoo",
+ "namePlural": "cockatoos",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Psittaciformes",
+  "family": "Cacatuidae",
+  "genus": "Cacatua",
+  "species": "C. galerita"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 20,
+   "max": 40,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "20–40 years"
+  },
+  "lifespanCaptivity": {
+   "min": 40,
+   "max": 70,
+   "unit": "years",
+   "context": "in human care; records exceed 80",
+   "display": "40–70 years"
+  },
+  "weight": {
+   "min": 0.75,
+   "max": 0.97,
+   "unit": "kg",
+   "context": "adults",
+   "display": "0.75–0.97 kg (1.7–2.1 lb)"
+  },
+  "height": {
+   "min": 44,
+   "max": 55,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "44–55 cm (17–22 in)"
+  },
+  "speed": {
+   "min": 60,
+   "max": 70,
+   "unit": "km/h",
+   "verb": "fly",
+   "context": "estimated cruising flight",
+   "display": "60–70 km/h (37–43 mph)"
+  },
+  "gestationPeriod": {
+   "min": 25,
+   "max": 27,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "about 26 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Seeds, nuts, berries, roots, bulbs and grain, often dug from the ground; urban birds also raid fruit trees and open household bins.",
+  "habitat": [
+   "Forest",
+   "Woodland",
+   "Farmland",
+   "Urban"
+  ],
+  "range": "Northern and eastern Australia, Tasmania and New Guinea; introduced to New Zealand and Singapore.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Increasing"
+ },
+ "description": "The sulphur-crested cockatoo is a large white parrot with a bright yellow crest, found across eastern and northern Australia and New Guinea. Loud, clever and long-lived, it lives in noisy flocks that post sentries to watch for danger while the others feed. In Sydney, sulphur-crested cockatoos have learned to lift the lids of wheelie bins to get food, a behavior that spread between suburbs by social learning. They are popular but very demanding pets that can outlive their owners and scream if bored.",
+ "answers": {
+  "lifespan": "Sulphur-crested cockatoos live 20–40 years in the wild and often 40–70 years in human care. Some captive birds are reported to have passed 80, and a bird called Cocky Bennett was said to be over 100 when it died in 1916, though that age is unverified.",
+  "weight": "An adult sulphur-crested cockatoo weighs 0.75–0.97 kg (1.7–2.1 lb), more than twice the weight of a grey parrot. Birds from New Guinea are smaller than those in southern Australia, which follows the common pattern of birds being larger in cooler climates.",
+  "size": "Sulphur-crested cockatoos are 44–55 cm (17–22 in) long from beak to tail, with a wingspan of about 1 m. The yellow crest, usually held flat, can be raised to stand 10–15 cm tall when the bird is excited or alarmed.",
+  "speed": "Sulphur-crested cockatoos fly at an estimated 60–70 km/h (37–43 mph) when traveling between roosts and feeding grounds. Precise measurements are lacking; their flight is a mix of rapid flaps and glides.",
+  "gestation": "Cockatoo eggs take about 26 days to hatch. A pair nests in a tree hollow and lays two or three white eggs; both parents incubate and feed the chicks, which fledge at around 10–12 weeks.",
+  "diet": "Sulphur-crested cockatoos eat seeds, nuts, berries, roots and bulbs, often digging food out of the ground with their strong beaks. Flocks can damage crops, and city birds eat from bird feeders, fruit trees and household bins.",
+  "habitat": "They live in forests, woodland, farmland and city parks wherever there are large old trees for nesting and roosting. Sulphur-crested cockatoos are now common in Sydney, Melbourne and Brisbane, where flocks roost in park trees and feed on lawns.",
+  "conservation": "No. The sulphur-crested cockatoo is Least Concern on the IUCN Red List and has increased in many areas, helped by farming and towns. Several other cockatoos, such as the yellow-crested cockatoo of Indonesia, are Critically Endangered."
+ },
+ "funFacts": [
+  "Sydney's cockatoos learned to open wheelie bins, and the trick spread from suburb to suburb by imitation.",
+  "A sulphur-crested cockatoo named Snowball became famous for dancing in time to music.",
+  "Feeding flocks post sentries in trees that screech an alarm at the first sign of danger.",
+  "Cockatoos have a powder down that sheds a fine white dust over their feathers.",
+  "Sulphur-crested cockatoos can live so long that pets are often left to owners' children in wills."
+ ],
+ "relatedAnimals": [
+  "african-grey-parrot",
+  "scarlet-macaw",
+  "cockatiel",
+  "budgerigar",
+  "common-raven"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do cockatoos make good pets?",
+   "answer": "Cockatoos are among the most demanding pet birds. They need hours of attention a day, a very large cage, constant chewing material and can scream loudly. Bored cockatoos often pluck their feathers. They can also live 60 years or more."
+  },
+  {
+   "question": "Can cockatoos talk?",
+   "answer": "Yes. Sulphur-crested cockatoos can learn words and short phrases, though they are generally less clear talkers than African grey parrots. They are also known for mimicking sounds and for dancing to music."
+  },
+  {
+   "question": "How long do cockatoos live as pets?",
+   "answer": "Pet sulphur-crested cockatoos commonly live 40–70 years with good care, and some have been reported to pass 80. Owners should plan for the bird to outlive them."
+  },
+  {
+   "question": "Why do cockatoos raise their crest?",
+   "answer": "A cockatoo raises its yellow crest when excited, alarmed, curious or trying to look bigger to a rival. A relaxed bird usually keeps the crest folded flat on its head."
+  }
+ ],
+ "meta": {
+  "title": "Cockatoo Facts: Lifespan, Size & Behavior",
+  "description": "Sulphur-crested cockatoos live 20–40 years in the wild and 40–70 in human care, weigh 0.75–0.97 kg and grow 44–55 cm long. Diet and more.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sulphur-crested_cockatoo"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Cacatua%20galerita&searchType=species"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Cacatua_galerita"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

@@ -7,6 +7,7 @@
     {% set r1 = lst.rows[0] %}{% set r2 = lst.rows[1] %}{% set r3 = lst.rows[2] %}
     <p class="mt-2 text-base leading-relaxed text-slate-700 sm:text-lg">
       {% if lst.metric == 'endangered' %}The most threatened animal in our database is the <a class="link" href="{{ r1.animal.url }}">{{ r1.animal.commonName|lower }}</a>, assessed as {{ r1.display }} on the IUCN Red List, followed by the <a class="link" href="{{ r2.animal.url }}">{{ r2.animal.commonName|lower }}</a> and the <a class="link" href="{{ r3.animal.url }}">{{ r3.animal.commonName|lower }}</a>.
+      {% elif lst.metric == 'curated' %}{{ lst.lead }}
       {% else %}Number one is the <a class="link" href="{{ r1.animal.url }}">{{ r1.animal.commonName|lower }}</a> at <strong>{{ r1.display }}</strong>{% if r1.note and r1.note|length < 60 %} ({{ r1.note }}){% endif %}, followed by the <a class="link" href="{{ r2.animal.url }}">{{ r2.animal.commonName|lower }}</a> at {{ r2.display }} and the <a class="link" href="{{ r3.animal.url }}">{{ r3.animal.commonName|lower }}</a> at {{ r3.display }}.{% endif %}
     </p>
   </header>
@@ -35,9 +36,9 @@
 
   <h2 class="h2">The top five in detail</h2>
   <div class="space-y-4">
-    {% set key = {'speed': 'speed', 'weight': 'weight', 'height': 'size', 'gestation': 'gestation', 'lifespan': 'lifespan', 'longevity': 'lifespan', 'endangered': 'conservation'}[lst.metric] %}
+    {% set key = {'curated': 'lifespan', 'speed': 'speed', 'weight': 'weight', 'height': 'size', 'gestation': 'gestation', 'lifespan': 'lifespan', 'longevity': 'lifespan', 'endangered': 'conservation'}[lst.metric] %}
     {% for r in lst.rows[:5] %}
-    <div><h3 class="font-bold text-slate-900">{{ r.rank }}. <a href="{{ r.animal.url }}" class="link">{{ r.animal.commonName }}</a> — {{ r.display }}</h3><p class="prose-p mt-1">{{ r.animal.answers[key] }}</p></div>
+    <div><h3 class="font-bold text-slate-900">{{ r.rank }}. <a href="{{ r.animal.url }}" class="link">{{ r.animal.commonName }}</a> — {{ r.display }}</h3><p class="prose-p mt-1">{{ r.detail or r.animal.answers[key] }}</p></div>
     {% endfor %}
   </div>
 

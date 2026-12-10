@@ -1,0 +1,141 @@
+{
+ "slug": "gray-whale",
+ "commonName": "Gray Whale",
+ "scientificName": "Eschrichtius robustus",
+ "alternateNames": [
+  "Grey whale",
+  "California gray whale"
+ ],
+ "nameSingular": "gray whale",
+ "namePlural": "gray whales",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Artiodactyla",
+  "family": "Eschrichtiidae",
+  "genus": "Eschrichtius",
+  "species": "E. robustus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 55,
+   "max": 70,
+   "unit": "years",
+   "context": "estimated",
+   "display": "55–70 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 27000,
+   "max": 41000,
+   "unit": "kg",
+   "context": "adults; females are larger; the largest reach about 45 t",
+   "display": "27,000–41,000 kg (60,000–90,000 lb)"
+  },
+  "height": {
+   "min": 13,
+   "max": 15,
+   "unit": "m",
+   "label": "Length",
+   "display": "13–15 m (43–49 ft)"
+  },
+  "speed": {
+   "min": 5,
+   "max": 16,
+   "unit": "km/h",
+   "verb": "swim",
+   "context": "cruising 5–8 km/h; bursts up to 16 km/h",
+   "display": "5–16 km/h (3–10 mph)"
+  },
+  "gestationPeriod": {
+   "min": 405,
+   "max": 412,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 13.5 months"
+  }
+ },
+ "ecology": {
+  "diet": "Filter feeder",
+  "dietDetails": "Small crustaceans such as amphipods and mysid shrimp, sucked up with mud from the sea floor and strained through short baleen plates.",
+  "habitat": [
+   "Coastal waters",
+   "Lagoons",
+   "Continental shelf"
+  ],
+  "range": "The North Pacific: the eastern population migrates between the Arctic and Baja California; a small western population lives off Russia and Asia.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Unknown"
+ },
+ "description": "The gray whale is a mottled grey baleen whale of the North Pacific, known for one of the longest migrations of any mammal: a round trip of up to about 20,000 km between Arctic feeding grounds and the warm lagoons of Baja California, where it gives birth. It is the only large whale that feeds mainly on the sea floor, rolling on its side to suck up mud and filtering out small crustaceans. Its skin carries patches of barnacles and whale lice, and gray whales in the Baja lagoons often approach tourist boats.",
+ "answers": {
+  "lifespan": "Gray whales are estimated to live 55–70 years, and some may live longer. Killer whales take many calves during migration, and the eastern population has had several die-offs linked to food shortages in the Arctic, most recently from 2019.",
+  "weight": "Adult gray whales weigh about 27,000–41,000 kg (60,000–90,000 lb), and the largest reach about 45 metric tons. Females are larger than males. Whales are heaviest at the end of the summer feeding season and thinnest after the long winter migration.",
+  "size": "Adult gray whales are 13–15 m (43–49 ft) long. Newborn calves are about 4.5 m. Instead of a dorsal fin, gray whales have a low hump followed by a row of knuckle-like bumps along the back toward the tail.",
+  "speed": "Gray whales usually swim at 5–8 km/h (3–5 mph) and can sprint to about 16 km/h (10 mph) when escaping killer whales. Migrating whales cover roughly 80–120 km a day and swim almost non-stop.",
+  "gestation": "A gray whale is pregnant for about 13.5 months. Calves are born from December to February in the shallow lagoons of Baja California, Mexico, and nurse for about seven months, growing fast on milk that is rich in fat.",
+  "diet": "Gray whales are filter feeders that eat mostly tiny crustaceans such as amphipods and mysids. They roll onto one side, suck up sediment from the sea floor and push it out through short baleen plates, leaving long feeding pits on the bottom.",
+  "habitat": "Gray whales live in shallow coastal waters of the North Pacific. In summer they feed in the Bering, Chukchi and Okhotsk seas; in winter the eastern population gathers in Mexican lagoons. They migrate close to shore, which makes them easy to watch.",
+  "conservation": "The gray whale is Least Concern on the IUCN Red List overall, thanks to the recovery of the eastern North Pacific population after whaling. The western population off Russia, of a few hundred animals, is Endangered, and the Atlantic gray whale was wiped out centuries ago."
+ },
+ "funFacts": [
+  "Gray whales migrate up to about 20,000 km a year, one of the longest migrations of any mammal.",
+  "They feed on the sea floor, leaving long pits in the mud where they have sucked up prey.",
+  "A gray whale can carry hundreds of kilograms of barnacles on its skin.",
+  "Whalers called gray whales devilfish because mothers fiercely defended their calves.",
+  "In Mexico's lagoons, some gray whales approach boats and let tourists touch them."
+ ],
+ "relatedAnimals": [
+  "humpback-whale",
+  "blue-whale",
+  "bowhead-whale",
+  "fin-whale",
+  "orca"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Where can you see gray whales?",
+   "answer": "Gray whales migrate along the Pacific coast of North America, so they can be seen from shore in California, Oregon and Washington from December to May. The best close encounters are in the Baja California lagoons, such as San Ignacio, from January to March."
+  },
+  {
+   "question": "Why are gray whales covered in white spots?",
+   "answer": "The white and orange patches on a gray whale are barnacles and whale lice, along with scars where old barnacles have fallen off. Gray whales carry more of these hitchhikers than most whales."
+  },
+  {
+   "question": "Do gray whales have teeth?",
+   "answer": "No. Gray whales are baleen whales. They have short, cream-colored baleen plates in the upper jaw, which they use to strain small crustaceans out of mud and water."
+  },
+  {
+   "question": "How many gray whales are there?",
+   "answer": "The eastern North Pacific population was estimated at about 14,500 in 2022–23, down from roughly 27,000 in 2016 after an unusual mortality event. The western population numbers only a few hundred."
+  }
+ ],
+ "meta": {
+  "title": "Gray Whale Facts: Size, Migration, Lifespan & Diet",
+  "description": "Gray whales grow 13–15 m long, weigh 27–41 tons, live 55–70 years and migrate up to 20,000 km a year. Diet, calves and where to see them.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gray_whale"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Eschrichtius%20robustus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Eschrichtius_robustus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Eschrichtius_robustus"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}
