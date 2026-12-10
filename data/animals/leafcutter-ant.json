@@ -22,10 +22,10 @@
  "facts": {
   "lifespan": {
    "min": 10,
-   "max": 15,
+   "max": 20,
    "unit": "years",
    "context": "queens; workers live a few months",
-   "display": "10–15 years"
+   "display": "10–20 years"
   },
   "lifespanCaptivity": null,
   "weight": null,
@@ -54,7 +54,7 @@
  },
  "description": "Leafcutter ants of the genus Atta are farmers: workers cut pieces of leaves, carry them home in long columns and use them to grow a fungus garden that feeds the whole colony. Atta cephalotes builds underground nests that can house several million ants in hundreds of chambers. Workers come in several sizes with different jobs, from tiny gardeners to large soldiers with powerful jaws. A worker can carry a leaf fragment many times its own weight. Leafcutter ants are major plant consumers in tropical America and serious crop pests.",
  "answers": {
-  "lifespan": "A leafcutter ant queen can live 10–15 years or more, and the colony lives as long as she does. Workers are short-lived, typically surviving a few months; large foragers that work outside the nest have the shortest lives because of predators and wear.",
+  "lifespan": "A leafcutter ant queen can live 10–20 years or more, and the colony lives as long as she does. Workers are short-lived, typically surviving a few months; large foragers that work outside the nest have the shortest lives because of predators and wear.",
   "weight": null,
   "size": "Leafcutter ant workers range from about 2 mm (0.08 in) long for the smallest gardeners to around 15 mm for soldiers, while the queen measures about 22 mm (0.9 in). This wide range of sizes within one colony is called polymorphism.",
   "speed": null,
@@ -98,15 +98,15 @@
  ],
  "meta": {
   "title": "Leafcutter Ant Facts: Size, Strength & Fungus Farming",
-  "description": "Leafcutter ant queens live 10–15 years, workers 2–15 mm long carry 50 times their weight and colonies farm fungus underground. Diet and habitat.",
+  "description": "Leafcutter ant queens live 10–20 years, workers 2–15 mm long carry 50 times their weight and colonies farm fungus underground. Diet and habitat.",
   "sources": [
    {
     "name": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Atta_cephalotes"
    },
    {
-    "name": "Animal Diversity Web",
-    "url": "https://animaldiversity.org/accounts/Atta_cephalotes/"
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1945635"
    }
   ],
   "reviewed": "2026-12-10"

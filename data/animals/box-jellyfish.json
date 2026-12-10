@@ -36,11 +36,11 @@
    "display": "1–2 kg (2.2–4.4 lb)"
   },
   "height": {
-   "min": 20,
-   "max": 30,
+   "min": 16,
+   "max": 35,
    "unit": "cm",
    "label": "Body length",
-   "display": "20–30 cm (8–12 in)"
+   "display": "16–35 cm (6–14 in)"
   },
   "speed": {
    "min": 5,
@@ -65,11 +65,11 @@
   "iucnCategory": "NE",
   "populationTrend": "Unknown"
  },
- "description": "The box jellyfish Chironex fleckeri, also called the sea wasp, is widely regarded as the most venomous marine animal. Its cube-shaped bell, up to about 30 cm across, trails up to 15 tentacles from each corner, each up to 3 m long and covered in millions of stinging cells. A large sting can stop a person's heart within minutes. Unlike most jellyfish, it swims actively and has 24 eyes, some with lenses. It is nearly transparent, which is why swimmers in northern Australia wear stinger suits in the summer season.",
+ "description": "The box jellyfish Chironex fleckeri, also called the sea wasp, is widely regarded as the most venomous marine animal. Its cube-shaped bell, up to about 35 cm across, trails up to 15 tentacles from each corner, each up to 3 m long and covered in millions of stinging cells. A large sting can stop a person's heart within minutes. Unlike most jellyfish, it swims actively and has 24 eyes, some with lenses. It is nearly transparent, which is why swimmers in northern Australia wear stinger suits in the summer season.",
  "answers": {
   "lifespan": "The adult box jellyfish, or medusa, lives about 4–6 months, roughly one warm season. Polyps on the sea floor produce young medusae in spring; the adults spawn and die by the end of the season, and the attached polyps survive to start the next generation.",
   "weight": "Large box jellyfish weigh 1–2 kg (2.2–4.4 lb). Like other jellyfish they are about 95 percent water, so most of that weight is water held in the bell and tentacles.",
-  "size": "The bell of an adult box jellyfish is 20–30 cm (8–12 in) across. Each of its four corners carries up to 15 tentacles, and the tentacles can stretch to about 3 m (10 ft), giving the animal a large, almost invisible reach.",
+  "size": "The bell of an adult box jellyfish is usually about 16 cm across and can reach 35 cm (14 in). Each of its four corners carries up to 15 tentacles, and the tentacles can stretch to about 3 m (10 ft), giving the animal a large, almost invisible reach.",
   "speed": "Box jellyfish can swim at about 5–7 km/h (3–4 mph), bursts of 1.5–2 meters per second. That is very fast for a jellyfish and is possible because they pulse their bell strongly and steer with flaps at its base.",
   "gestation": null,
   "diet": "Box jellyfish are carnivores that eat mainly small prawns and fish. Their tentacles fire venom-loaded stinging cells into prey, which dies almost instantly, before it can struggle and damage the tentacles.",
@@ -111,7 +111,7 @@
  ],
  "meta": {
   "title": "Box Jellyfish Facts: Size, Sting, Lifespan & Speed",
-  "description": "Box jellyfish live about 4–6 months as adults, have a 20–30 cm bell with 3 m tentacles and swim at up to 7 km/h. Sting, diet and habitat facts.",
+  "description": "Box jellyfish live about 4–6 months as adults, have a bell up to 35 cm with 3 m tentacles and swim at up to 7 km/h. Sting, diet and habitat facts.",
   "sources": [
    {
     "name": "Wikipedia",

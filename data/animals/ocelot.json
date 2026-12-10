@@ -34,11 +34,11 @@
    "display": "15–20 years"
   },
   "weight": {
-   "min": 8,
-   "max": 16,
+   "min": 7,
+   "max": 15.5,
    "unit": "kg",
    "context": "adults; males are larger",
-   "display": "8–16 kg (18–35 lb)"
+   "display": "7–15.5 kg (15–34 lb)"
   },
   "height": {
    "min": 40,
@@ -73,7 +73,7 @@
  "description": "The ocelot is a medium-sized spotted wild cat of the Americas, about twice the size of a house cat, with a coat of chain-like rosettes and stripes that is unique to each animal. It lives in forests and thick scrub from southern Texas to northern Argentina. Ocelots are solitary and mainly nocturnal, resting in trees or dense cover by day. They were once heavily hunted for the fur trade, and in the United States fewer than about 120 remain, in a few patches of south Texas brush.",
  "answers": {
   "lifespan": "Ocelots live about 7–10 years in the wild and 15–20 years in human care. In south Texas, collisions with cars are the leading cause of death for the small remaining population, and wildlife underpasses have been built to help them cross roads.",
-  "weight": "Adult ocelots weigh 8–16 kg (18–35 lb). Males are larger and heavier than females. Ocelots in the south of the range, in Brazil and Argentina, tend to be bigger than those in Texas and Mexico.",
+  "weight": "Adult ocelots weigh 7–15.5 kg (15–34 lb). Males are larger and heavier than females. Ocelots in the south of the range, in Brazil and Argentina, tend to be bigger than those in Texas and Mexico.",
   "size": "An ocelot stands 40–50 cm (16–20 in) at the shoulder, with a head-and-body length of 55–100 cm and a tail of 26–45 cm. It is the largest of the small spotted cats of the Americas.",
   "speed": null,
   "gestation": "An ocelot is pregnant for 79–85 days, unusually long for a cat of its size. Litters are small, usually one or two kittens, born in a hidden den. Females breed only every year or two, so populations recover slowly from losses.",
@@ -103,7 +103,7 @@
   },
   {
    "question": "What is the difference between an ocelot and a jaguar?",
-   "answer": "Jaguars are far bigger, weighing 56–96 kg against 8–16 kg for an ocelot, and have rosettes with spots inside. Ocelots have elongated chain-like markings and stripes. Both live in the forests of the Americas."
+   "answer": "Jaguars are far bigger, weighing 56–96 kg against 7–15.5 kg for an ocelot, and have rosettes with spots inside. Ocelots have elongated chain-like markings and stripes. Both live in the forests of the Americas."
   },
   {
    "question": "Can ocelots be pets?",
@@ -116,7 +116,7 @@
  ],
  "meta": {
   "title": "Ocelot Facts: Size, Lifespan, Diet & Habitat",
-  "description": "Ocelots live 7–10 years in the wild, weigh 8–16 kg and are pregnant for 79–85 days. Diet, habitat and the endangered ocelots of Texas.",
+  "description": "Ocelots live 7–10 years in the wild, weigh 7–15.5 kg and are pregnant for 79–85 days. Diet, habitat and the endangered ocelots of Texas.",
   "sources": [
    {
     "name": "Wikipedia",

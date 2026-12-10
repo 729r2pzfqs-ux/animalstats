@@ -21,10 +21,10 @@
  "facts": {
   "lifespan": {
    "min": 30,
-   "max": 40,
+   "max": 55,
    "unit": "years",
    "context": "in human care; wild lifespans are not well known",
-   "display": "30–40 years"
+   "display": "30–55 years"
   },
   "lifespanCaptivity": null,
   "weight": {
@@ -65,7 +65,7 @@
  },
  "description": "The pygmy hippopotamus is a small, shy hippo of the swampy rainforests of West Africa, roughly one tenth the weight of a common hippo. It spends more time on land than its larger relative and lives alone, following tunnels through dense forest at night. Its skin secretes a clear fluid that keeps it moist and may protect against sunburn and infection. Pygmy hippos are Endangered, with probably fewer than 2,500 adults left in the wild. A zoo calf in Thailand named Moo Deng made the species world famous in 2024.",
  "answers": {
-  "lifespan": "Pygmy hippos live about 30–40 years in human care, and a few zoo animals have passed 40. Their lifespan in the wild is not known, because they are so rarely seen. Hunting for bushmeat and habitat loss make wild lives shorter.",
+  "lifespan": "Pygmy hippos live about 30–55 years in human care, with most zoo animals at the lower end of that range. Their lifespan in the wild is not known, because they are so rarely seen. Hunting for bushmeat and habitat loss make wild lives shorter.",
   "weight": "Adult pygmy hippos weigh 180–275 kg (400–610 lb), roughly the weight of a large pig and about a tenth of a common hippo. Calves weigh only 4.5–6 kg at birth.",
   "size": "A pygmy hippo stands 75–100 cm (30–39 in) at the shoulder and is 150–175 cm long. Compared with the common hippo, its legs and neck are longer relative to its body and its head is smaller, suiting life in forest rather than rivers.",
   "speed": null,
@@ -109,7 +109,7 @@
  ],
  "meta": {
   "title": "Pygmy Hippo Facts: Size, Weight, Lifespan & Habitat",
-  "description": "Pygmy hippos weigh 180–275 kg, stand up to 1 m tall and live 30–40 years in human care. Diet, habitat, Moo Deng and conservation facts.",
+  "description": "Pygmy hippos weigh 180–275 kg, stand up to 1 m tall and live 30–55 years in human care. Diet, habitat, Moo Deng and conservation facts.",
   "sources": [
    {
     "name": "Wikipedia",
@@ -118,14 +118,6 @@
    {
     "name": "IUCN Red List",
     "url": "https://www.iucnredlist.org/search?query=Choeropsis%20liberiensis&searchType=species"
-   },
-   {
-    "name": "Animal Diversity Web",
-    "url": "https://animaldiversity.org/accounts/Choeropsis_liberiensis/"
-   },
-   {
-    "name": "AnAge",
-    "url": "https://genomics.senescence.info/species/entry.php?species=Choeropsis_liberiensis"
    }
   ],
   "reviewed": "2026-12-10"

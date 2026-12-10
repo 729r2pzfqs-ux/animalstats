@@ -28,11 +28,11 @@
   },
   "lifespanCaptivity": null,
   "weight": {
-   "min": 230,
-   "max": 500,
+   "min": 250,
+   "max": 900,
    "unit": "kg",
-   "context": "adults",
-   "display": "230–500 kg (510–1,100 lb)"
+   "context": "adults; most weigh around 400 kg",
+   "display": "250–900 kg (550–1,980 lb)"
   },
   "height": {
    "min": 2.4,
@@ -73,7 +73,7 @@
  "description": "The dugong is a large marine mammal that grazes on seagrass in warm coastal waters from East Africa to Australia. It is the only living member of its family and a relative of manatees, though it has a fluked, whale-like tail rather than a rounded paddle. Dugongs are slow-breeding and long-lived, with females producing a single calf every three to seven years. Sailors' sightings of dugongs and manatees are often linked to mermaid legends. Australia holds the largest population, especially around the Great Barrier Reef and Shark Bay.",
  "answers": {
   "lifespan": "Dugongs can live 50–70 years in the wild; the oldest known individual was estimated at 73 years from growth layers in its tusk. Because they breed so slowly, losing even a few adults to nets or boats can push a local population into decline.",
-  "weight": "Adult dugongs weigh 230–500 kg (510–1,100 lb), with most around 400 kg. Females are sometimes slightly larger than males. Dugongs are smaller than West Indian manatees, which can weigh over 500 kg.",
+  "weight": "Adult dugongs weigh 250–900 kg (550–1,980 lb), with most around 400 kg. Females are sometimes slightly larger than males. A 3 m dugong weighs roughly 420 kg, and the heaviest animals are large adults in Australian waters.",
   "size": "Adult dugongs are 2.4–3 m (8–10 ft) long. They have a fluked tail like a dolphin's, paddle-like front flippers and a broad snout that points downward for grazing on the sea floor.",
   "speed": "Dugongs usually cruise at about 10 km/h (6 mph) and can sprint to roughly 22 km/h (14 mph) when alarmed. They surface to breathe every few minutes and can stay underwater for up to about six minutes.",
   "gestation": "A dugong is pregnant for about 13–14 months, among the longest pregnancies of any marine mammal. A single calf is born in shallow water and stays close to its mother for 14–18 months, often riding near her back.",
@@ -116,7 +116,7 @@
  ],
  "meta": {
   "title": "Dugong Facts: Size, Lifespan, Diet & Habitat",
-  "description": "Dugongs live 50–70 years, weigh 230–500 kg, grow 2.4–3 m long and eat about 30 kg of seagrass a day. Habitat, calves and conservation.",
+  "description": "Dugongs live 50–70 years, weigh 250–900 kg, grow 2.4–3 m long and eat about 30 kg of seagrass a day. Habitat, calves and conservation.",
   "sources": [
    {
     "name": "Wikipedia",

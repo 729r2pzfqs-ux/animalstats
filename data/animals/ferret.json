@@ -20,11 +20,11 @@
  },
  "facts": {
   "lifespan": {
-   "min": 6,
+   "min": 7,
    "max": 10,
    "unit": "years",
    "context": "as pets",
-   "display": "6–10 years"
+   "display": "7–10 years"
   },
   "lifespanCaptivity": null,
   "weight": {
@@ -70,7 +70,7 @@
  },
  "description": "The ferret is the domesticated form of the European polecat, kept for at least 2,000 years to flush rabbits from burrows and now a popular pet. Ferrets are small, long-bodied carnivores in the weasel family with a playful, curious temperament and a habit of sleeping 14 to 18 hours a day. Males are called hobs, females jills and babies kits. They need a meat-only diet, daily time out of the cage and vaccination against canine distemper, which is almost always fatal to them.",
  "answers": {
-  "lifespan": "Pet ferrets usually live 6–10 years, with most reaching 7 or 8. Adrenal disease, insulinoma and lymphoma are common in older ferrets and are the main reasons lifespans fall short. Good diet, regular vet checks and distemper vaccination give a ferret the best chance of a long life.",
+  "lifespan": "Pet ferrets usually live 7–10 years, though many die younger. Adrenal disease, insulinoma and lymphoma are common in older ferrets and are the main reasons lifespans fall short. Good diet, regular vet checks and distemper vaccination give a ferret the best chance of a long life.",
   "weight": "Adult ferrets weigh 0.7–2 kg (1.5–4.4 lb). Males are much heavier than females, often 1.2–2 kg against 0.7–1.2 kg for jills. Ferrets also gain weight in autumn and lose it in spring, so a seasonal change of up to 40 percent is normal.",
   "size": "A ferret's head and body measure 33–46 cm (13–18 in), with a tail of another 8–13 cm. Their long, flexible spine and short legs let them follow prey into tunnels, which is exactly what they were bred for.",
   "speed": "Ferrets can run at about 24 km/h (15 mph) in short bursts, though no careful measurement exists. They are built for turning and squeezing through tunnels rather than straight-line speed, and in play they bounce sideways in the so-called weasel war dance.",
@@ -114,15 +114,15 @@
  ],
  "meta": {
   "title": "How Long Do Ferrets Live? Ferret Lifespan & Facts",
-  "description": "Pet ferrets live 6–10 years, weigh 0.7–2 kg and are pregnant for about 42 days. Diet, size, speed and more facts about Mustela furo.",
+  "description": "Pet ferrets live 7–10 years, weigh 0.7–2 kg and are pregnant for about 42 days. Diet, size, speed and more facts about Mustela furo.",
   "sources": [
    {
     "name": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Ferret"
    },
    {
-    "name": "AnAge",
-    "url": "https://genomics.senescence.info/species/entry.php?species=Mustela_furo"
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q178973"
    }
   ],
   "reviewed": "2026-12-10"

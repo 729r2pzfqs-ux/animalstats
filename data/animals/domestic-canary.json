@@ -36,11 +36,11 @@
    "display": "15–20 g (0.5–0.7 oz)"
   },
   "height": {
-   "min": 10,
-   "max": 13,
+   "min": 12,
+   "max": 15,
    "unit": "cm",
    "label": "Body length",
-   "display": "10–13 cm (4–5 in)"
+   "display": "12–15 cm (5–6 in)"
   },
   "speed": null,
   "gestationPeriod": {
@@ -68,7 +68,7 @@
  "answers": {
   "lifespan": "Pet canaries usually live 10–15 years, and some reach 20. Wild canaries live much shorter lives, often only a few years, because of predators. A roomy cage, a varied diet and a stable, draft-free room help pet canaries live longer.",
   "weight": "An adult canary weighs only 15–20 g (0.5–0.7 oz), about as much as three or four coins. Type breeds such as the Norwich canary are bulkier, while song canaries are slim.",
-  "size": "Canaries measure about 10–13 cm (4–5 in) from beak to tail, with a wingspan of about 20–23 cm. Some type canaries bred for posture or feathering, such as the Lancashire, are noticeably larger.",
+  "size": "Canaries measure about 12–15 cm (5–6 in) from beak to tail, with a wingspan of about 20–23 cm. Some type canaries bred for posture or feathering, such as the Lancashire, are noticeably larger.",
   "speed": null,
   "gestation": "Canary eggs take 13–14 days to hatch. Females lay three to five pale blue, speckled eggs, one per day, and incubate them alone. Chicks fledge at about 16–21 days old.",
   "diet": "Canaries are seed eaters. Wild birds pick small seeds, buds, fruit and some insects. Pets need a canary seed mix or pellets plus daily greens such as broccoli, kale and spinach, and a cuttlebone for calcium.",
@@ -110,7 +110,7 @@
  ],
  "meta": {
   "title": "Canary Facts: Lifespan, Size, Song & Diet",
-  "description": "Pet canaries live 10–15 years, weigh 15–20 g and measure 10–13 cm. Eggs hatch in 13–14 days. Diet, song, history and more canary facts.",
+  "description": "Pet canaries live 10–15 years, weigh 15–20 g and measure 12–15 cm. Eggs hatch in 13–14 days. Diet, song, history and more canary facts.",
   "sources": [
    {
     "name": "Wikipedia",

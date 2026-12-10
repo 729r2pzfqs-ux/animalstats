@@ -29,11 +29,11 @@
   },
   "lifespanCaptivity": null,
   "weight": {
-   "min": 1.4,
-   "max": 2,
+   "min": 0.9,
+   "max": 2.1,
    "unit": "kg",
    "context": "adults; females are larger",
-   "display": "1.4–2 kg (3–4.4 lb)"
+   "display": "0.9–2.1 kg (2–4.6 lb)"
   },
   "height": {
    "min": 1.27,
@@ -68,7 +68,7 @@
  "description": "The osprey is a large, fish-eating bird of prey found near water on every continent except Antarctica. It hovers over water, then plunges feet-first to grab fish with long, curved talons and spiny foot pads, and can reverse its outer toe to hold prey with two toes forward and two back. Ospreys carry fish head-first to reduce drag. Populations crashed in the mid-1900s because of DDT, which thinned their eggshells, but have recovered strongly and now nest on poles and platforms across North America and Europe.",
  "answers": {
   "lifespan": "Ospreys typically live 7–10 years in the wild, although many die in their first two years. Birds that survive to breed can live much longer; the oldest known wild osprey was over 30 years old, and British osprey Lady nested in Scotland until she was about 29.",
-  "weight": "Adult ospreys weigh 1.4–2 kg (3–4.4 lb). Females are about 20 percent heavier than males, as in most birds of prey. Ospreys are lighter than bald eagles but have very long wings for their weight.",
+  "weight": "Adult ospreys weigh 0.9–2.1 kg (2–4.6 lb). Females are about 20 percent heavier than males, as in most birds of prey. Ospreys are lighter than bald eagles but have very long wings for their weight.",
   "size": "An osprey's wingspan is 1.27–1.8 m (4–6 ft), and the body is 50–66 cm long. In flight the long, narrow wings are bent at the wrist in a distinctive M shape, which helps separate ospreys from eagles at a distance.",
   "speed": null,
   "gestation": "Osprey eggs take 36–42 days to hatch. Females lay two to four eggs in a large stick nest, often reused for decades. Both parents incubate, and chicks fledge at about eight weeks.",
@@ -111,7 +111,7 @@
  ],
  "meta": {
   "title": "Osprey Facts: Wingspan, Lifespan, Diet & Migration",
-  "description": "Ospreys have a 1.27–1.8 m wingspan, weigh 1.4–2 kg and live 7–10 years in the wild (record 30+). Fishing, eggs, migration and more.",
+  "description": "Ospreys have a 1.27–1.8 m wingspan, weigh 0.9–2.1 kg and live 7–10 years in the wild (record 30+). Fishing, eggs, migration and more.",
   "sources": [
    {
     "name": "Wikipedia",

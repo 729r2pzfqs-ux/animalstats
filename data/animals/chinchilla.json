@@ -35,10 +35,10 @@
   },
   "weight": {
    "min": 400,
-   "max": 600,
+   "max": 800,
    "unit": "g",
-   "context": "adults; females are larger than males",
-   "display": "400–600 g (14–21 oz)"
+   "context": "pet adults; females are larger; wild chinchillas weigh about 370–490 g",
+   "display": "400–800 g (14–28 oz)"
   },
   "height": {
    "min": 22,
@@ -49,11 +49,11 @@
   },
   "speed": null,
   "gestationPeriod": {
-   "min": 105,
-   "max": 115,
+   "min": 110,
+   "max": 124,
    "unit": "days",
    "label": "Gestation",
-   "display": "about 111 days"
+   "display": "110–124 days"
   }
  },
  "ecology": {
@@ -71,11 +71,11 @@
  },
  "description": "The chinchilla is a small rodent from the Andes with the densest fur of any land animal, around 50 to 60 hairs growing from each follicle. That fur nearly drove the species extinct: millions were trapped for the fur trade in the 1800s and early 1900s. Almost all pet chinchillas descend from a handful of animals taken to California in 1923. Wild long-tailed chinchillas now survive in a few colonies in northern Chile and are Endangered, while the domestic animal is common and very long-lived for a rodent.",
  "answers": {
-  "lifespan": "Pet chinchillas typically live 10–15 years, and many well-kept animals reach 15–20. That is far longer than most rodents of their size. Wild chinchillas live shorter lives, roughly 8–10 years, because of predators and harsh mountain winters.",
-  "weight": "Adult chinchillas weigh 400–600 g (14–21 oz). Females are usually larger than males, which is unusual among mammals. Much of their apparent bulk is fur, so a chinchilla feels far lighter than it looks.",
+  "lifespan": "Pet chinchillas typically live 10–15 years, and well-kept animals can reach 15–20; the oldest recorded lived about 17 years according to AnAge, with unverified claims beyond. That is far longer than most rodents of their size. Wild chinchillas face predators and harsh mountain winters.",
+  "weight": "Pet chinchillas weigh 400–800 g (14–28 oz), and wild ones only about 370–490 g. Females are usually larger than males, which is unusual among mammals. Much of their apparent bulk is fur, so a chinchilla feels far lighter than it looks.",
   "size": "A chinchilla's body is 22–38 cm (9–15 in) long, with a bushy tail of another 13–15 cm. Its large ears and long whiskers help it hear predators and find its way among rocks at night.",
   "speed": null,
-  "gestation": "A chinchilla is pregnant for about 111 days, unusually long for a rodent. The young, called kits, are born fully furred with open eyes and can move about within hours. Litters are small, usually one to three kits.",
+  "gestation": "A chinchilla is pregnant for 110–124 days, unusually long for a rodent. The young, called kits, are born fully furred with open eyes and can move about within hours. Litters are small, usually one to three kits.",
   "diet": "Chinchillas are herbivores. Wild animals graze on grasses, seeds, bark and cactus; pets need unlimited hay to keep their constantly growing teeth worn down. Sugary treats, nuts and fruit cause digestive and dental problems.",
   "habitat": "Wild chinchillas live on rocky, arid mountain slopes at 3,000–5,000 m in the Andes, sheltering in crevices and burrows. Pets need a cool home: chinchillas overheat easily above about 25 °C because of their thick fur.",
   "conservation": "Yes. The wild long-tailed chinchilla is Endangered on the IUCN Red List after commercial fur hunting wiped out most populations. Domestic chinchillas are common, but the remaining wild colonies in Chile are small and still declining."
@@ -115,7 +115,7 @@
  ],
  "meta": {
   "title": "Chinchilla Lifespan, Size & Facts: How Long They Live",
-  "description": "Pet chinchillas live 10–15 years, weigh 400–600 g and are pregnant for about 111 days. Diet, habitat and why wild chinchillas are endangered.",
+  "description": "Pet chinchillas live 10–15 years, weigh 400–800 g and are pregnant for 110–124 days. Diet, habitat and why wild chinchillas are endangered.",
   "sources": [
    {
     "name": "Wikipedia",

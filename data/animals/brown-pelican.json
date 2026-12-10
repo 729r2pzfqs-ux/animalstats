@@ -28,18 +28,18 @@
   },
   "lifespanCaptivity": null,
   "weight": {
-   "min": 2.7,
+   "min": 2,
    "max": 5,
    "unit": "kg",
    "context": "adults; males are larger",
-   "display": "2.7–5 kg (6–11 lb)"
+   "display": "2–5 kg (4.4–11 lb)"
   },
   "height": {
-   "min": 1.8,
-   "max": 2.5,
+   "min": 2,
+   "max": 2.3,
    "unit": "m",
    "label": "Wingspan",
-   "display": "1.8–2.5 m (6–8 ft)"
+   "display": "2–2.3 m (6.6–7.5 ft)"
   },
   "speed": {
    "min": 48,
@@ -74,8 +74,8 @@
  "description": "The brown pelican is the smallest of the world's pelicans and the only one that dives from the air for its food. It spots fish from as high as 20 m, then plunges head-first, using air sacs under its skin to cushion the impact, and scoops fish and water into its stretchy throat pouch. Brown pelicans fly in lines low over the waves along the coasts of the Americas. Nearly wiped out in the United States by DDT, they recovered so well that they were removed from the US endangered list in 2009.",
  "answers": {
   "lifespan": "Brown pelicans usually live 10–25 years in the wild, though many die in their first year. The oldest known wild brown pelican was about 43 years old. Fishing line, hooks and oil spills are major causes of injury and death.",
-  "weight": "Adult brown pelicans weigh 2.7–5 kg (6–11 lb). Males are larger than females, with longer bills. They are the smallest pelican species but still among the heaviest seabirds that dive from the air.",
-  "size": "Brown pelicans have a wingspan of 1.8–2.5 m (6–8 ft) and a body length of about 1–1.4 m. The bill alone is about 30 cm long, and the pouch beneath it can hold around 10 liters of water.",
+  "weight": "Adult brown pelicans weigh 2–5 kg (4.4–11 lb). Males are larger than females, with longer bills. They are the smallest pelican species but still among the heaviest seabirds that dive from the air.",
+  "size": "Brown pelicans have a wingspan of 2–2.3 m (6.6–7.5 ft) and a body length of about 1–1.5 m. The bill alone is about 30 cm long, and the pouch beneath it can hold around 10 liters of water.",
   "speed": "Brown pelicans fly at an estimated 48 km/h (30 mph) and often save energy by gliding just above the waves on the air cushion created by the water, a technique called ground effect.",
   "gestation": "Brown pelican eggs take 28–30 days to hatch. Pairs nest in colonies on islands, laying two or three eggs in a nest on the ground or in mangroves. Parents warm the eggs with the webs of their feet.",
   "diet": "Brown pelicans eat fish, mainly schooling species such as menhaden, anchovies, sardines and mullet. They dive from up to 20 m, scoop fish into the pouch, drain the water out and swallow the fish whole.",
@@ -117,7 +117,7 @@
  ],
  "meta": {
   "title": "Brown Pelican Facts: Size, Wingspan, Diving & Diet",
-  "description": "Brown pelicans have a 1.8–2.5 m wingspan, weigh 2.7–5 kg and live 10–25 years. The only pelican that dives for fish. Diet, eggs and recovery.",
+  "description": "Brown pelicans have a 2–2.3 m wingspan, weigh 2–5 kg and live 10–25 years. The only pelican that dives for fish. Diet, eggs and recovery.",
   "sources": [
    {
     "name": "Wikipedia",

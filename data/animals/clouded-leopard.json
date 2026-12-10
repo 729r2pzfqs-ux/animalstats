@@ -43,11 +43,11 @@
   },
   "speed": null,
   "gestationPeriod": {
-   "min": 85,
-   "max": 93,
+   "min": 87,
+   "max": 99,
    "unit": "days",
    "label": "Gestation",
-   "display": "about 90 days"
+   "display": "about 93 days"
   }
  },
  "ecology": {
@@ -69,7 +69,7 @@
   "weight": "Adult clouded leopards weigh 11–23 kg (24–51 lb). Males are larger than females. That makes them about the size of a medium dog and much lighter than a true leopard, to which they are only distantly related.",
   "size": "A clouded leopard stands about 50–55 cm (20–22 in) at the shoulder, with a head-and-body length of 68–106 cm. Its tail is almost as long as its body, 60–92 cm, and helps it balance in the trees.",
   "speed": null,
-  "gestation": "A clouded leopard is pregnant for about 90 days. Litters are usually one to five cubs, typically two, born blind in a den such as a hollow tree. Cubs open their eyes at about ten days and are independent at around ten months.",
+  "gestation": "A clouded leopard is pregnant for about 93 days. Litters are one to five cubs, most often three, born blind in a den such as a hollow tree. Cubs open their eyes at about ten days and are independent at around ten months.",
   "diet": "Clouded leopards are carnivores that hunt primates, small deer, wild pigs, porcupines, squirrels and birds. They kill with a deep bite from their extremely long canine teeth and probably ambush prey from trees as well as on the ground.",
   "habitat": "Clouded leopards live mainly in primary evergreen rainforest, but also in secondary forest, dry forest and mountain forest up to about 3,000 m in the Himalayas. They need large, connected forest areas.",
   "conservation": "Yes. The clouded leopard is Vulnerable on the IUCN Red List, with populations decreasing because of rapid deforestation in Southeast Asia and poaching for skins, teeth and bones used in traditional medicine."

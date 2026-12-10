@@ -29,18 +29,18 @@
   },
   "lifespanCaptivity": null,
   "weight": {
-   "min": 50,
-   "max": 70,
+   "min": 60,
+   "max": 130,
    "unit": "g",
-   "context": "adults; males are slightly heavier",
-   "display": "50–70 g (1.8–2.5 oz)"
+   "context": "adults; males are larger",
+   "display": "60–130 g (2–4.6 oz)"
   },
   "height": {
-   "min": 10,
-   "max": 12,
+   "min": 11,
+   "max": 13.5,
    "unit": "cm",
    "label": "Body length",
-   "display": "10–12 cm (4–5 in)"
+   "display": "11–13.5 cm (4.3–5.3 in)"
   },
   "speed": null,
   "gestationPeriod": {
@@ -67,8 +67,8 @@
  "description": "The Mongolian gerbil is a small desert rodent from the steppes of Mongolia and northern China and the gerbil kept as a pet around the world. Gerbils live in family groups in burrow systems, stand on their hind legs to watch for danger and drum their back feet to warn each other. They drink very little and produce dry droppings, so a gerbil cage smells far less than a mouse or rat cage. They are active day and night in short bursts and are very social, so pets should be kept in pairs.",
  "answers": {
   "lifespan": "Pet gerbils usually live 2–4 years, with about three years being typical. Wild Mongolian gerbils rarely survive more than a year or two because of predators and harsh winters. Tumors and epileptic-like seizures are common health problems in older pet gerbils.",
-  "weight": "Adult gerbils weigh 50–70 g (1.8–2.5 oz). Males are a little heavier than females. That is about twice the weight of a house mouse and well under half the weight of a Syrian hamster.",
-  "size": "A gerbil's body is 10–12 cm (4–5 in) long, with a furred tail almost as long again, 9–10 cm, ending in a small tuft. The long hind legs let gerbils stand upright and leap when startled.",
+  "weight": "Adult Mongolian gerbils weigh 60–130 g (2–4.6 oz), with males larger than females. Many pet gerbils sit near the lower end of that range, at around 60–80 g, several times the weight of a house mouse.",
+  "size": "A gerbil's body is 11–13.5 cm (4.3–5.3 in) long, with a furred tail almost as long again, 9.5–12 cm, ending in a small tuft. The long hind legs let gerbils stand upright and leap when startled.",
   "speed": null,
   "gestation": "A gerbil is pregnant for 24–26 days, longer if the mother is still nursing a previous litter. Litters average four to six pups, born pink, blind and hairless, and they open their eyes at about three weeks.",
   "diet": "Gerbils are mainly herbivores that eat seeds, grains, grasses and roots, with an occasional insect. They get most of their water from food. Pets need a seed mix or pellets, hay and small amounts of vegetables, with sunflower seeds kept as treats.",
@@ -110,7 +110,7 @@
  ],
  "meta": {
   "title": "Gerbil Facts: Lifespan, Size, Diet & Care Basics",
-  "description": "Gerbils live 2–4 years as pets, weigh 50–70 g and are pregnant for 24–26 days. Size, diet, habitat and more facts about the Mongolian gerbil.",
+  "description": "Gerbils live 2–4 years as pets, weigh 60–130 g and are pregnant for 24–26 days. Size, diet, habitat and more facts about the Mongolian gerbil.",
   "sources": [
    {
     "name": "Wikipedia",

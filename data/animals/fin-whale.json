@@ -29,11 +29,11 @@
   },
   "lifespanCaptivity": null,
   "weight": {
-   "min": 40000,
+   "min": 36000,
    "max": 80000,
    "unit": "kg",
-   "context": "adults; Southern Hemisphere whales are largest",
-   "display": "40,000–80,000 kg (88,000–176,000 lb)"
+   "context": "adults average 36–45 t; the largest reach 65–80 t",
+   "display": "36,000–80,000 kg (79,000–176,000 lb)"
   },
   "height": {
    "min": 18,
@@ -72,8 +72,8 @@
  },
  "description": "The fin whale is the second-largest animal on Earth after the blue whale, a long, slender baleen whale nicknamed the greyhound of the sea for its speed. Its coloring is uniquely asymmetrical: the right lower jaw is white and the left is dark grey. Fin whales feed by lunging into dense swarms of krill or fish and engulfing huge mouthfuls of water. Industrial whaling killed around 725,000 fin whales in the Southern Hemisphere in the 20th century, and the species is still recovering.",
  "answers": {
-  "lifespan": "Fin whales are thought to live 80–90 years, based on counting growth layers in their waxy ear plugs. Some may live longer. They reach sexual maturity at roughly 6–10 years old and can breed every two to three years.",
-  "weight": "Adult fin whales typically weigh 40,000–80,000 kg (88,000–176,000 lb), or about 40–80 metric tons. Southern Hemisphere fin whales are larger than those in the North Atlantic and North Pacific, and females are larger than males.",
+  "lifespan": "Fin whales are thought to live 80–90 years, based on counting growth layers in their waxy ear plugs. The oldest individual on record, in the AnAge database, was estimated at about 114 years. They reach sexual maturity at roughly 6–10 years old and can breed every two to three years.",
+  "weight": "Adult fin whales usually weigh 36–45 metric tons (36,000–45,000 kg), and the largest reach 65–80 tons (up to 176,000 lb). Southern Hemisphere fin whales are larger than those in the North Atlantic and North Pacific, and females are larger than males.",
   "size": "Fin whales are usually 18–25 m (59–82 ft) long, and the largest recorded animals in the Southern Ocean exceeded 26 m. Only the blue whale is longer. The body is slim and streamlined, with a ridge along the back behind the small fin.",
   "speed": "Fin whales can swim at 37–41 km/h (23–25 mph) in short bursts, making them among the fastest of the great whales. They usually cruise at about 10 km/h. Their speed helped them escape whalers until steam-powered catcher boats arrived.",
   "gestation": "A fin whale is pregnant for 11–12 months. A single calf about 6 m long is born in winter in warmer waters, and nurses for six to seven months before being weaned on the feeding grounds.",
@@ -99,7 +99,7 @@
  "faq": [
   {
    "question": "Is the fin whale the second-largest animal?",
-   "answer": "Yes. The fin whale is the second-largest animal living today, after the blue whale. Some large fin whales exceed 25 m in length, and adults commonly weigh 40–80 metric tons."
+   "answer": "Yes. The fin whale is the second-largest animal living today, after the blue whale. Some large fin whales exceed 25 m in length, and adults commonly weigh 36–45 metric tons, with the largest near 80."
   },
   {
    "question": "How fast can a fin whale swim?",
@@ -116,7 +116,7 @@
  ],
  "meta": {
   "title": "Fin Whale Facts: Size, Weight, Speed & Lifespan",
-  "description": "Fin whales grow 18–25 m long, weigh 40–80 tons, swim at up to 41 km/h and live 80–90 years. Diet, habitat and conservation facts.",
+  "description": "Fin whales grow 18–25 m long, weigh 36–80 tons, swim at up to 41 km/h and live 80–90 years. Diet, habitat and conservation facts.",
   "sources": [
    {
     "name": "Wikipedia",

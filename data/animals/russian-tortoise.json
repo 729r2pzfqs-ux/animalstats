@@ -115,15 +115,11 @@
   "sources": [
    {
     "name": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Russian_tortoise"
+    "url": "https://en.wikipedia.org/wiki/Central_Asian_tortoise"
    },
    {
     "name": "IUCN Red List",
     "url": "https://www.iucnredlist.org/search?query=Testudo%20horsfieldii&searchType=species"
-   },
-   {
-    "name": "AnAge",
-    "url": "https://genomics.senescence.info/species/entry.php?species=Testudo_horsfieldii"
    }
   ],
   "reviewed": "2026-12-10"

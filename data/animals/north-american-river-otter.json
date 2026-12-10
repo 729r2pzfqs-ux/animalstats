@@ -38,7 +38,7 @@
    "min": 5,
    "max": 14,
    "unit": "kg",
-   "context": "adults; males are about 5 percent larger",
+   "context": "adults; males average about 11 kg, females about 8 kg",
    "display": "5–14 kg (11–31 lb)"
   },
   "height": {
@@ -81,7 +81,7 @@
  "description": "The North American river otter is a sleek, semi-aquatic member of the weasel family that lives in rivers, lakes and coastal marshes across much of North America. Its webbed feet, thick tapering tail and dense waterproof fur make it an agile swimmer that can stay underwater for up to eight minutes. River otters are playful and often slide down muddy or snowy banks. After vanishing from much of the US by the 1900s through trapping and pollution, they have returned to many states through reintroduction programs.",
  "answers": {
   "lifespan": "North American river otters live about 8–13 years in the wild and 20–25 years in human care. Trapping, road deaths and pollution are the main threats to wild otters, which are top predators but are sometimes killed by coyotes, bobcats and alligators.",
-  "weight": "Adult river otters weigh 5–14 kg (11–31 lb). Males are slightly larger than females. Otters from Alaska and the north of the range tend to be heavier than those in the southern United States.",
+  "weight": "Adult river otters weigh 5–14 kg (11–31 lb). Males are larger, averaging about 11 kg against 8 kg for females. Otters from Alaska and the north of the range tend to be heavier than those in the southern United States.",
   "size": "River otters are 66–107 cm (26–42 in) long from nose to tail tip, and the thick, muscular tail makes up about 40 percent of that length. They are much smaller than sea otters, which can weigh 45 kg.",
   "speed": "River otters can run at about 29 km/h (18 mph) on land and swim at about 11 km/h (7 mph). They can dive to around 18 m and hold their breath for up to eight minutes while hunting.",
   "gestation": "River otters have delayed implantation: the embryo floats in the womb for months before attaching, so the total pregnancy lasts 10–12 months. Active development takes only about 62 days. Litters of one to three pups are born in late winter or spring.",

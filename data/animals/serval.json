@@ -42,10 +42,10 @@
   },
   "height": {
    "min": 54,
-   "max": 66,
+   "max": 62,
    "unit": "cm",
    "label": "Shoulder height",
-   "display": "54–66 cm (21–26 in)"
+   "display": "54–62 cm (21–24 in)"
   },
   "speed": null,
   "gestationPeriod": {
@@ -74,7 +74,7 @@
  "answers": {
   "lifespan": "Servals live around 10–12 years in the wild and up to about 20 years in human care. Habitat loss, especially draining of wetlands, and snaring are the main threats to wild servals, along with being killed by larger predators such as leopards and hyenas.",
   "weight": "Adult servals weigh 9–18 kg (20–40 lb). Males are larger than females. Despite their tall frame, servals are lightly built: much of their height comes from their exceptionally long legs.",
-  "size": "A serval stands 54–66 cm (21–26 in) at the shoulder, taller than any other small cat. Its head and body are 67–100 cm long and the tail is a short 24–45 cm, which gives it an upright, leggy look.",
+  "size": "A serval stands 54–62 cm (21–24 in) at the shoulder, taller than any other small cat. Its head and body are 67–100 cm long and the tail is a short 24–45 cm, which gives it an upright, leggy look.",
   "speed": null,
   "gestation": "A serval is pregnant for 66–77 days. Females give birth to one to four kittens, usually two or three, in dense vegetation or an abandoned burrow. Kittens start hunting with their mother at about six months and leave at about a year.",
   "diet": "Servals are carnivores that eat mostly rodents, especially rats and mice, along with birds, frogs, snakes, lizards and insects. A serval may make 15–30 hunting attempts a day and succeeds in roughly half of them.",
