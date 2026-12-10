@@ -48,6 +48,12 @@ adult ranges compiled from IUCN, Animal Diversity Web, AnAge and comparable refe
 sparse and error-prone to publish directly (e.g. a cheetah "mass" of 275 g, which is a birth weight). A fact with no
 published figure is `null`, never an estimate. Source links are restricted to a whitelist of URL patterns.
 
+## IndexNow
+
+After each deploy the `indexnow` job in `.github/workflows/deploy.yml` compares the new sitemap with the one that was live
+before and sends new or changed URLs (by `<lastmod>`) to IndexNow via `.github/indexnow.py`. Key file:
+`static/df24f692326a402e851efdca22881e99.txt`. Run the workflow by hand with `indexnow_all` ticked to resubmit every URL.
+
 ## Performance, analytics, ads
 
 Tailwind is compiled (~20 KB) and inlined; Lucide icons are inlined SVG; no web fonts; the search index loads on first focus.
