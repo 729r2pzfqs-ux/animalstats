@@ -1,0 +1,134 @@
+{
+ "slug": "gerbil",
+ "commonName": "Gerbil",
+ "scientificName": "Meriones unguiculatus",
+ "alternateNames": [
+  "Mongolian gerbil",
+  "Mongolian jird"
+ ],
+ "nameSingular": "gerbil",
+ "namePlural": "gerbils",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Rodentia",
+  "family": "Muridae",
+  "genus": "Meriones",
+  "species": "M. unguiculatus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 4,
+   "unit": "years",
+   "context": "as pets",
+   "display": "2–4 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 50,
+   "max": 70,
+   "unit": "g",
+   "context": "adults; males are slightly heavier",
+   "display": "50–70 g (1.8–2.5 oz)"
+  },
+  "height": {
+   "min": 10,
+   "max": 12,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "10–12 cm (4–5 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 24,
+   "max": 26,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "24–26 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Wild gerbils eat seeds, grasses, roots and leaves, plus occasional insects. Pets do well on a gerbil seed mix or pellets with small amounts of fresh vegetables.",
+  "habitat": [
+   "Desert",
+   "Steppe",
+   "Grassland"
+  ],
+  "range": "Semi-desert and dry steppe in Mongolia, northern China and southern Russia.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The Mongolian gerbil is a small desert rodent from the steppes of Mongolia and northern China and the gerbil kept as a pet around the world. Gerbils live in family groups in burrow systems, stand on their hind legs to watch for danger and drum their back feet to warn each other. They drink very little and produce dry droppings, so a gerbil cage smells far less than a mouse or rat cage. They are active day and night in short bursts and are very social, so pets should be kept in pairs.",
+ "answers": {
+  "lifespan": "Pet gerbils usually live 2–4 years, with about three years being typical. Wild Mongolian gerbils rarely survive more than a year or two because of predators and harsh winters. Tumors and epileptic-like seizures are common health problems in older pet gerbils.",
+  "weight": "Adult gerbils weigh 50–70 g (1.8–2.5 oz). Males are a little heavier than females. That is about twice the weight of a house mouse and well under half the weight of a Syrian hamster.",
+  "size": "A gerbil's body is 10–12 cm (4–5 in) long, with a furred tail almost as long again, 9–10 cm, ending in a small tuft. The long hind legs let gerbils stand upright and leap when startled.",
+  "speed": null,
+  "gestation": "A gerbil is pregnant for 24–26 days, longer if the mother is still nursing a previous litter. Litters average four to six pups, born pink, blind and hairless, and they open their eyes at about three weeks.",
+  "diet": "Gerbils are mainly herbivores that eat seeds, grains, grasses and roots, with an occasional insect. They get most of their water from food. Pets need a seed mix or pellets, hay and small amounts of vegetables, with sunflower seeds kept as treats.",
+  "habitat": "Wild gerbils live on dry steppe, semi-desert and grassland, where they dig deep burrows with many entrances and food stores for winter. Pet gerbils need deep bedding, ideally 15 cm or more, so they can tunnel as they would in the wild.",
+  "conservation": "No. The Mongolian gerbil is assessed as Least Concern on the IUCN Red List. It is common across its range and is even treated as a crop pest in parts of China and Mongolia."
+ },
+ "funFacts": [
+  "Gerbils thump their hind feet on the ground to warn other gerbils of danger.",
+  "Gerbils were brought into the pet trade from laboratory stock in the 1960s; they were first collected in Mongolia in 1866.",
+  "A gerbil's tail can slip off if grabbed, so it should never be picked up by the tail.",
+  "Gerbils need very little water and produce dry droppings, which keeps cages low in odor.",
+  "Mongolian gerbils live in family groups and defend shared territories against other families."
+ ],
+ "relatedAnimals": [
+  "hamster",
+  "house-mouse",
+  "brown-rat",
+  "guinea-pig",
+  "chinchilla"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do gerbils make good pets?",
+   "answer": "Gerbils are good beginner pets. They are active during the day as well as at night, rarely bite, have little smell and are fun to watch digging. They should be kept in same-sex pairs or groups because a single gerbil gets lonely."
+  },
+  {
+   "question": "What is the difference between a gerbil and a hamster?",
+   "answer": "Gerbils are slimmer with long furred tails and long hind legs, live in social groups and are active in short bursts day and night. Syrian hamsters are stockier with stubby tails, live alone and are mostly nocturnal."
+  },
+  {
+   "question": "Can gerbils live alone?",
+   "answer": "Gerbils are social animals and are much happier in pairs or small groups. A lone gerbil is more likely to be stressed and bored. Pairs should be introduced young or with a careful split-cage introduction."
+  },
+  {
+   "question": "Are gerbils illegal anywhere?",
+   "answer": "Yes. Keeping gerbils is illegal in California and Hawaii, where officials fear escaped gerbils could establish wild populations and damage crops and native wildlife."
+  }
+ ],
+ "meta": {
+  "title": "Gerbil Facts: Lifespan, Size, Diet & Care Basics",
+  "description": "Gerbils live 2–4 years as pets, weigh 50–70 g and are pregnant for 24–26 days. Size, diet, habitat and more facts about the Mongolian gerbil.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mongolian_gerbil"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Meriones%20unguiculatus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Meriones_unguiculatus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Meriones_unguiculatus"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

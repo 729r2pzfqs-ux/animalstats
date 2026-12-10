@@ -1,0 +1,149 @@
+{
+ "slug": "virginia-opossum",
+ "commonName": "Virginia Opossum",
+ "scientificName": "Didelphis virginiana",
+ "alternateNames": [
+  "Opossum",
+  "North American opossum",
+  "Possum"
+ ],
+ "nameSingular": "opossum",
+ "namePlural": "opossums",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Didelphimorphia",
+  "family": "Didelphidae",
+  "genus": "Didelphis",
+  "species": "D. virginiana"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 4,
+   "unit": "years",
+   "context": "in the wild; most live under 2",
+   "display": "2–4 years"
+  },
+  "lifespanCaptivity": {
+   "min": 4,
+   "max": 8,
+   "unit": "years",
+   "context": "in human care",
+   "display": "4–8 years"
+  },
+  "weight": {
+   "min": 2,
+   "max": 6,
+   "unit": "kg",
+   "context": "adults; males are larger",
+   "display": "2–6 kg (4.4–13 lb)"
+  },
+  "height": {
+   "min": 35,
+   "max": 50,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "35–50 cm (14–20 in)"
+  },
+  "speed": {
+   "min": 7,
+   "max": 7,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "estimated top speed",
+   "display": "7 km/h (4 mph)"
+  },
+  "gestationPeriod": {
+   "min": 12,
+   "max": 13,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "12–13 days, then about 70 days in the pouch"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Almost anything: insects, worms, snails, small mammals, frogs, eggs, fruit, grain, carrion and garbage. Opossums also eat many ticks while grooming.",
+  "habitat": [
+   "Woodland",
+   "Farmland",
+   "Suburbs",
+   "Wetland edge"
+  ],
+  "range": "Most of the eastern and central United States, Mexico and Central America, plus the US west coast where it was introduced.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Increasing"
+ },
+ "description": "The Virginia opossum is North America's only marsupial, a cat-sized animal with a pointed white face, naked ears and a long, scaly, grasping tail. Females carry their tiny young in a pouch and later on their backs. Opossums are famous for playing dead: when badly frightened, they fall into an involuntary coma-like state for minutes to hours, drooling and giving off a foul smell. They have 50 teeth, more than any other North American land mammal, and are unusually resistant to snake venom and rabies.",
+ "answers": {
+  "lifespan": "Virginia opossums are short-lived for their size: most live only 1–2 years in the wild and few reach 4. Cars, predators and harsh winters kill many. In human care, protected from those dangers, they can live 4–8 years, though they still age quickly.",
+  "weight": "Adult Virginia opossums weigh 2–6 kg (4.4–13 lb). Males are noticeably larger than females, and animals in the north of the range are heavier than those in the south. Weight also rises in autumn as they store fat for winter.",
+  "size": "An opossum's head and body measure 35–50 cm (14–20 in), and the hairless tail adds another 25–50 cm. Overall it is about the size of a house cat, though its loose fur makes it look larger.",
+  "speed": "Opossums are slow runners, managing only about 7 km/h (4 mph) at their fastest. Instead of fleeing they hiss, bare their 50 teeth or play dead, and they are good climbers that escape up trees.",
+  "gestation": "A Virginia opossum is pregnant for only 12–13 days, one of the shortest pregnancies of any mammal. The bee-sized newborns crawl into the pouch, attach to a teat and stay there for about two months before riding on their mother's back.",
+  "diet": "Opossums are omnivores and scavengers. They eat insects, worms, snails and slugs, small rodents, frogs, birds' eggs, fruit and grain, carrion and household garbage. They also eat ticks they find while grooming.",
+  "habitat": "Opossums live in deciduous woodland, farmland, wetland edges and suburbs, wherever there is water and shelter. They den in hollow trees, brush piles, abandoned burrows and under sheds and decks, and do not dig their own burrows.",
+  "conservation": "No. The Virginia opossum is Least Concern on the IUCN Red List and has expanded its range north and west over the last century, helped by people. Introduced in California in the 1900s, it now lives along the entire west coast."
+ },
+ "funFacts": [
+  "Virginia opossums have 50 teeth, more than any other land mammal in North America.",
+  "Playing possum is an involuntary response: a frightened opossum can stay limp for up to four hours.",
+  "Opossums have partial immunity to the venom of rattlesnakes and other pit vipers.",
+  "A female opossum can carry more than a dozen young on her back at once.",
+  "The opossum's tail is prehensile and is used to carry nesting material, though adults cannot hang by it for long."
+ ],
+ "relatedAnimals": [
+  "raccoon",
+  "striped-skunk",
+  "gray-squirrel",
+  "red-kangaroo",
+  "koala"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Is an opossum the same as a possum?",
+   "answer": "In North America, possum is a common short name for the Virginia opossum. Strictly, possums are a different group of marsupials found in Australia and New Guinea, such as the brushtail possum. The two are only distantly related."
+  },
+  {
+   "question": "Do opossums carry rabies?",
+   "answer": "Rabies is very rare in opossums. Their low body temperature seems to make it hard for the virus to survive. Opossums should still be left alone, because any wild mammal can bite when cornered."
+  },
+  {
+   "question": "Are opossums dangerous?",
+   "answer": "Opossums are not aggressive and avoid people. When threatened they hiss, show their teeth, drool or play dead rather than attack. They can bite if handled, so they should not be touched."
+  },
+  {
+   "question": "Do opossums really eat ticks?",
+   "answer": "Yes. Laboratory studies found that opossums groom off and swallow most ticks that try to feed on them. Early estimates of several thousand ticks eaten per week have since been questioned, but opossums do remove many ticks."
+  }
+ ],
+ "meta": {
+  "title": "Opossum Facts: Lifespan, Size, Diet & Playing Dead",
+  "description": "Virginia opossums live 2–4 years in the wild, weigh 2–6 kg and are pregnant for only 12–13 days. Diet, habitat and why they play dead.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Virginia_opossum"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Didelphis%20virginiana&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Didelphis_virginiana/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Didelphis_virginiana"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

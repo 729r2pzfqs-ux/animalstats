@@ -1,0 +1,112 @@
+{
+ "slug": "hercules-beetle",
+ "commonName": "Hercules Beetle",
+ "scientificName": "Dynastes hercules",
+ "alternateNames": [
+  "Rhinoceros beetle"
+ ],
+ "nameSingular": "Hercules beetle",
+ "namePlural": "Hercules beetles",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Coleoptera",
+  "family": "Scarabaeidae",
+  "genus": "Dynastes",
+  "species": "D. hercules"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 1.5,
+   "max": 3,
+   "unit": "years",
+   "context": "full life cycle; adults live a few months",
+   "display": "1.5–3 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 5,
+   "max": 17,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "5–17 cm (2–7 in)"
+  },
+  "speed": null,
+  "gestationPeriod": null
+ },
+ "ecology": {
+  "diet": "Detritivore",
+  "dietDetails": "Larvae eat rotting wood; adults feed on fallen, fermenting fruit and tree sap.",
+  "habitat": [
+   "Rainforest",
+   "Montane forest"
+  ],
+  "range": "Rainforests of Central and South America, from southern Mexico to Bolivia, and the Lesser Antilles.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The Hercules beetle is one of the largest beetles in the world, a rhinoceros beetle from the rainforests of Central and South America. Males have two enormous horns, one from the head and one from the thorax, that together can make up more than half of their body length; with horns included, the biggest males reach about 17 cm, the longest of any beetle. Males use their horns to grab and throw rival males in fights over females. The wing cases change color from olive to black with humidity.",
+ "answers": {
+  "lifespan": "The Hercules beetle's full life cycle takes about 1.5–3 years, almost all of it spent as a larva feeding inside rotting wood. Adults emerge, mate and usually live only a few months, though some live up to a year in captivity.",
+  "weight": null,
+  "size": "Hercules beetles range from about 5 cm to 17 cm (2–7 in) long. Females and small males are at the lower end, while the largest males, with their long horns, are the longest beetles known. The larvae can reach about 11 cm and over 100 g.",
+  "speed": null,
+  "gestation": null,
+  "diet": "Hercules beetle larvae are detritivores that eat decaying wood, helping recycle fallen trees. Adults eat rotting, fermenting fruit such as figs and bananas and lick tree sap, often gathering at the same fallen fruit where males fight for access to females.",
+  "habitat": "Hercules beetles live in tropical rainforests and montane forests of Central and South America and the Lesser Antilles. Larvae develop in large decaying logs, so the beetles depend on old forest with plenty of dead wood.",
+  "conservation": "The Hercules beetle has not been evaluated by the IUCN. It is still widespread, but deforestation removes the dead wood its larvae need, and large males are collected for the pet and collector trade."
+ },
+ "funFacts": [
+  "A large male Hercules beetle can be about 17 cm long, the longest of any beetle including its horn.",
+  "The wing cases turn from olive green to black when humidity rises.",
+  "Males fight by lifting rivals with their pincer-like horns and throwing them off branches.",
+  "Hercules beetles are often said to lift 850 times their weight, but that figure comes from loose estimates rather than measurement.",
+  "The larvae can weigh over 100 g, more than the adults."
+ ],
+ "relatedAnimals": [
+  "ladybug",
+  "leafcutter-ant",
+  "praying-mantis",
+  "monarch-butterfly",
+  "goliath-birdeater"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "How strong is a Hercules beetle?",
+   "answer": "Hercules beetles are very strong for their size and can carry or push loads many times their body weight. The popular claim of 850 times their weight is an old estimate; careful studies of other horned beetles show pulling forces of hundreds to over a thousand times body weight."
+  },
+  {
+   "question": "Do Hercules beetles bite or sting?",
+   "answer": "No. Hercules beetles cannot sting and are not venomous. They can pinch with their horns if handled roughly, but they are harmless to people and are commonly kept as pets in some countries."
+  },
+  {
+   "question": "Is the Hercules beetle the biggest beetle?",
+   "answer": "By length, yes: large male Hercules beetles are the longest beetles, at up to about 17 cm including the horn. The heaviest beetles are Goliath beetles of Africa, and the titan beetle has the longest body without horns."
+  },
+  {
+   "question": "Can Hercules beetles fly?",
+   "answer": "Yes. Despite their size, adult Hercules beetles can fly, opening their hard wing cases to free the thin flying wings underneath. They fly mostly at night and are attracted to lights."
+  }
+ ],
+ "meta": {
+  "title": "Hercules Beetle Facts: Size, Strength & Lifespan",
+  "description": "Hercules beetles grow up to 17 cm long, the longest beetle, and live 1.5–3 years, mostly as larvae. Strength, diet, habitat and horn facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dynastes_hercules"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Dynastes_hercules/"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

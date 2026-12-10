@@ -1,0 +1,141 @@
+{
+ "slug": "brown-pelican",
+ "commonName": "Brown Pelican",
+ "scientificName": "Pelecanus occidentalis",
+ "alternateNames": [
+  "Pelican"
+ ],
+ "nameSingular": "brown pelican",
+ "namePlural": "brown pelicans",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Pelecaniformes",
+  "family": "Pelecanidae",
+  "genus": "Pelecanus",
+  "species": "P. occidentalis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 25,
+   "unit": "years",
+   "context": "in the wild; the record is about 43 years",
+   "display": "10–25 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 2.7,
+   "max": 5,
+   "unit": "kg",
+   "context": "adults; males are larger",
+   "display": "2.7–5 kg (6–11 lb)"
+  },
+  "height": {
+   "min": 1.8,
+   "max": 2.5,
+   "unit": "m",
+   "label": "Wingspan",
+   "display": "1.8–2.5 m (6–8 ft)"
+  },
+  "speed": {
+   "min": 48,
+   "max": 48,
+   "unit": "km/h",
+   "verb": "fly",
+   "context": "estimated level flight",
+   "display": "48 km/h (30 mph)"
+  },
+  "gestationPeriod": {
+   "min": 28,
+   "max": 30,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "28–30 days"
+  }
+ },
+ "ecology": {
+  "diet": "Piscivore",
+  "dietDetails": "Schooling fish such as menhaden, anchovies, sardines and mullet, caught by plunge-diving from the air and scooping fish into the throat pouch.",
+  "habitat": [
+   "Coasts",
+   "Bays",
+   "Estuaries",
+   "Islands"
+  ],
+  "range": "Atlantic, Gulf and Pacific coasts of the Americas, from the United States through the Caribbean to northern South America.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Increasing"
+ },
+ "description": "The brown pelican is the smallest of the world's pelicans and the only one that dives from the air for its food. It spots fish from as high as 20 m, then plunges head-first, using air sacs under its skin to cushion the impact, and scoops fish and water into its stretchy throat pouch. Brown pelicans fly in lines low over the waves along the coasts of the Americas. Nearly wiped out in the United States by DDT, they recovered so well that they were removed from the US endangered list in 2009.",
+ "answers": {
+  "lifespan": "Brown pelicans usually live 10–25 years in the wild, though many die in their first year. The oldest known wild brown pelican was about 43 years old. Fishing line, hooks and oil spills are major causes of injury and death.",
+  "weight": "Adult brown pelicans weigh 2.7–5 kg (6–11 lb). Males are larger than females, with longer bills. They are the smallest pelican species but still among the heaviest seabirds that dive from the air.",
+  "size": "Brown pelicans have a wingspan of 1.8–2.5 m (6–8 ft) and a body length of about 1–1.4 m. The bill alone is about 30 cm long, and the pouch beneath it can hold around 10 liters of water.",
+  "speed": "Brown pelicans fly at an estimated 48 km/h (30 mph) and often save energy by gliding just above the waves on the air cushion created by the water, a technique called ground effect.",
+  "gestation": "Brown pelican eggs take 28–30 days to hatch. Pairs nest in colonies on islands, laying two or three eggs in a nest on the ground or in mangroves. Parents warm the eggs with the webs of their feet.",
+  "diet": "Brown pelicans eat fish, mainly schooling species such as menhaden, anchovies, sardines and mullet. They dive from up to 20 m, scoop fish into the pouch, drain the water out and swallow the fish whole.",
+  "habitat": "Brown pelicans live along sea coasts, bays and estuaries and are rarely found far inland or far out to sea. They roost on sandbars, piers and jetties and nest on islands safe from mammal predators.",
+  "conservation": "No. The brown pelican is Least Concern on the IUCN Red List. It was listed as endangered in the US in 1970 after DDT caused nesting failures, but recovered after the pesticide was banned and was delisted in 2009."
+ },
+ "funFacts": [
+  "The brown pelican is the only pelican that plunge-dives from the air for fish.",
+  "Air sacs under the skin cushion a pelican when it hits the water.",
+  "A brown pelican's pouch can hold around 10 liters of water, about three times as much as its stomach.",
+  "The brown pelican is the state bird of Louisiana, the Pelican State.",
+  "Gulls often perch on pelicans' heads to steal fish as the water drains from the pouch."
+ ],
+ "relatedAnimals": [
+  "osprey",
+  "greater-flamingo",
+  "wandering-albatross",
+  "atlantic-puffin",
+  "canada-goose"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do pelicans store fish in their pouch?",
+   "answer": "No. The pouch is a scoop, not a storage bag. A brown pelican drains the water from its pouch and swallows the fish right away. Parents carry food to chicks in their stomach and regurgitate it."
+  },
+  {
+   "question": "How deep do brown pelicans dive?",
+   "answer": "Brown pelicans usually dive only about 1–2 m below the surface. Their bodies are buoyant because of air sacs, so they bob back up quickly after catching fish near the surface."
+  },
+  {
+   "question": "Why are pelicans endangered?",
+   "answer": "Brown pelicans are no longer endangered. They declined sharply in the 1950s and 1960s because DDT made their eggshells so thin they broke during incubation. After DDT was banned, numbers recovered across the US."
+  },
+  {
+   "question": "What is the difference between a brown pelican and a white pelican?",
+   "answer": "Brown pelicans are smaller, grey-brown, live on coasts and dive from the air. American white pelicans are larger and white, live mainly on inland lakes and feed cooperatively by swimming and dipping their bills rather than diving."
+  }
+ ],
+ "meta": {
+  "title": "Brown Pelican Facts: Size, Wingspan, Diving & Diet",
+  "description": "Brown pelicans have a 1.8–2.5 m wingspan, weigh 2.7–5 kg and live 10–25 years. The only pelican that dives for fish. Diet, eggs and recovery.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brown_pelican"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Pelecanus%20occidentalis&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Pelecanus_occidentalis/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Pelecanus_occidentalis"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

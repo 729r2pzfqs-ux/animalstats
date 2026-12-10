@@ -1,0 +1,148 @@
+{
+ "slug": "north-american-river-otter",
+ "commonName": "North American River Otter",
+ "scientificName": "Lontra canadensis",
+ "alternateNames": [
+  "River otter",
+  "Northern river otter"
+ ],
+ "nameSingular": "river otter",
+ "namePlural": "river otters",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Mustelidae",
+  "genus": "Lontra",
+  "species": "L. canadensis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 8,
+   "max": 13,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "8–13 years"
+  },
+  "lifespanCaptivity": {
+   "min": 20,
+   "max": 25,
+   "unit": "years",
+   "context": "in human care",
+   "display": "20–25 years"
+  },
+  "weight": {
+   "min": 5,
+   "max": 14,
+   "unit": "kg",
+   "context": "adults; males are about 5 percent larger",
+   "display": "5–14 kg (11–31 lb)"
+  },
+  "height": {
+   "min": 66,
+   "max": 107,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "66–107 cm (26–42 in)"
+  },
+  "speed": {
+   "min": 29,
+   "max": 29,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "on land; swims at about 11 km/h",
+   "display": "29 km/h (18 mph)"
+  },
+  "gestationPeriod": {
+   "min": 61,
+   "max": 63,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 62 days of active pregnancy, 10–12 months in total with delayed implantation"
+  }
+ },
+ "ecology": {
+  "diet": "Piscivore",
+  "dietDetails": "Mainly slow-moving fish such as suckers, carp and sunfish, plus crayfish, crabs, frogs, turtles, water birds and occasionally small mammals.",
+  "habitat": [
+   "Rivers",
+   "Lakes",
+   "Wetlands",
+   "Coastal marshes"
+  ],
+  "range": "Most of Canada and Alaska and much of the United States, especially the Pacific Northwest, Great Lakes, East and Gulf coasts.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The North American river otter is a sleek, semi-aquatic member of the weasel family that lives in rivers, lakes and coastal marshes across much of North America. Its webbed feet, thick tapering tail and dense waterproof fur make it an agile swimmer that can stay underwater for up to eight minutes. River otters are playful and often slide down muddy or snowy banks. After vanishing from much of the US by the 1900s through trapping and pollution, they have returned to many states through reintroduction programs.",
+ "answers": {
+  "lifespan": "North American river otters live about 8–13 years in the wild and 20–25 years in human care. Trapping, road deaths and pollution are the main threats to wild otters, which are top predators but are sometimes killed by coyotes, bobcats and alligators.",
+  "weight": "Adult river otters weigh 5–14 kg (11–31 lb). Males are slightly larger than females. Otters from Alaska and the north of the range tend to be heavier than those in the southern United States.",
+  "size": "River otters are 66–107 cm (26–42 in) long from nose to tail tip, and the thick, muscular tail makes up about 40 percent of that length. They are much smaller than sea otters, which can weigh 45 kg.",
+  "speed": "River otters can run at about 29 km/h (18 mph) on land and swim at about 11 km/h (7 mph). They can dive to around 18 m and hold their breath for up to eight minutes while hunting.",
+  "gestation": "River otters have delayed implantation: the embryo floats in the womb for months before attaching, so the total pregnancy lasts 10–12 months. Active development takes only about 62 days. Litters of one to three pups are born in late winter or spring.",
+  "diet": "River otters are carnivores that eat mainly fish, especially slow-moving species such as suckers, carp and sunfish. They also eat crayfish, crabs, frogs, turtles and water birds, finding prey with their sensitive whiskers in murky water.",
+  "habitat": "River otters live in rivers, streams, lakes, ponds, marshes and coastal bays with clean water and plenty of fish. They den in bank burrows, often taken over from beavers or muskrats, and can travel long distances overland.",
+  "conservation": "No. The North American river otter is Least Concern on the IUCN Red List. It disappeared from many US states by the early 1900s but has since been reintroduced to more than 20 states and is now regulated for trapping in many areas."
+ },
+ "funFacts": [
+  "River otters slide down muddy or snowy banks on their bellies, apparently for fun as well as travel.",
+  "They can close their ears and nostrils underwater and stay submerged for up to eight minutes.",
+  "Otters use communal latrines, called latrine sites, where they leave scent marks for other otters.",
+  "More than 4,000 river otters were moved from other states to restore populations in the Midwest and East.",
+  "River otters often follow beavers, because beaver ponds create excellent fishing habitat."
+ ],
+ "relatedAnimals": [
+  "sea-otter",
+  "beaver",
+  "harbor-seal",
+  "wolverine",
+  "honey-badger"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a river otter and a sea otter?",
+   "answer": "River otters live mainly in fresh water, are much smaller at 5–14 kg, swim belly-down and spend lots of time on land. Sea otters live in the Pacific Ocean, weigh up to 45 kg, float on their backs and rarely come ashore."
+  },
+  {
+   "question": "Are river otters dangerous to humans?",
+   "answer": "River otters rarely threaten people, but they are wild predators with strong teeth. Attacks are uncommon and usually involve otters defending young or animals with rabies. Swimmers and pets should keep their distance."
+  },
+  {
+   "question": "Do river otters eat game fish?",
+   "answer": "River otters mostly catch slow, easily caught fish such as suckers and carp rather than fast game fish like trout. They can, however, empty a small stocked pond or fish farm."
+  },
+  {
+   "question": "Where can you see river otters?",
+   "answer": "River otters are found in clean rivers, lakes and coastal marshes across Canada and much of the US. They are most active at dawn and dusk and are often seen in Yellowstone, the Florida Everglades and along the Pacific Northwest coast."
+  }
+ ],
+ "meta": {
+  "title": "River Otter Facts: Lifespan, Size, Diet & Speed",
+  "description": "North American river otters live 8–13 years in the wild, weigh 5–14 kg and swim at about 11 km/h. Diet, habitat, pups and conservation facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/North_American_river_otter"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Lontra%20canadensis&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Lontra_canadensis/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Lontra_canadensis"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

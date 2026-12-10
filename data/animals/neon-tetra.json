@@ -1,0 +1,123 @@
+{
+ "slug": "neon-tetra",
+ "commonName": "Neon Tetra",
+ "scientificName": "Paracheirodon innesi",
+ "alternateNames": [
+  "Neon fish"
+ ],
+ "nameSingular": "neon tetra",
+ "namePlural": "neon tetras",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Actinopterygii",
+  "classSlug": "fish",
+  "order": "Characiformes",
+  "family": "Characidae",
+  "genus": "Paracheirodon",
+  "species": "P. innesi"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 5,
+   "max": 8,
+   "unit": "years",
+   "context": "in aquariums; most live less",
+   "display": "5–8 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 3,
+   "max": 4,
+   "unit": "cm",
+   "label": "Length",
+   "display": "3–4 cm (1–1.5 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 1,
+   "max": 1,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 24 hours"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Wild neon tetras eat tiny insects, insect larvae, small crustaceans and plant matter. In aquariums they take flake food, micro pellets and live or frozen brine shrimp and daphnia.",
+  "habitat": [
+   "Freshwater",
+   "Blackwater streams",
+   "Rivers"
+  ],
+  "range": "Slow blackwater and clearwater streams of the upper Amazon basin in Peru, Colombia and Brazil.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Unknown"
+ },
+ "description": "The neon tetra is a tiny freshwater fish from the Amazon basin and one of the most popular aquarium fish in the world. Its glowing blue-green stripe and red lower half make schools of neon tetras easy for each other to see in dark, tea-colored water. Neon tetras are peaceful and should be kept in groups of six or more. Most sold today are farmed in Asia, and many millions are traded each year. They are often confused with the cardinal tetra, whose red stripe runs the full length of the body.",
+ "answers": {
+  "lifespan": "Neon tetras can live 5–8 years in a well-kept aquarium, but many live only one to three years because of stress, poor water or disease. In the wild their lives are thought to be short, often around a year, because almost everything in the river eats them.",
+  "weight": null,
+  "size": "Neon tetras grow to about 3–4 cm (1–1.5 in) long. Females are slightly larger and rounder than males, and the blue stripe of a female often looks bent while the male's is straight.",
+  "speed": null,
+  "gestation": "Neon tetra eggs hatch in about 24 hours. Females scatter 60–130 tiny, sticky eggs over plants in soft, acidic water and darkness, and the adults eat any eggs they find, so breeders remove them after spawning.",
+  "diet": "Neon tetras are omnivores that eat tiny insects, larvae, small crustaceans and bits of plants in the wild. Aquarium fish do well on quality flakes or micro pellets with occasional frozen or live foods for color and health.",
+  "habitat": "Neon tetras live in shaded, slow-moving blackwater and clearwater streams in the upper Amazon, where tannins from fallen leaves stain the water brown. Aquariums should have soft, slightly acidic water, plants and subdued light.",
+  "conservation": "No. The neon tetra is assessed as Least Concern by the IUCN. Most aquarium neon tetras are bred in fish farms, mainly in Asia, so the trade puts little pressure on wild populations."
+ },
+ "funFacts": [
+  "The neon tetra's stripe is made of light-reflecting cells that can look blue or green depending on the angle.",
+  "Neon tetras fade their colors at night while resting, then brighten again by day.",
+  "Millions of neon tetras are farmed each year, mainly in Southeast Asia and Hong Kong.",
+  "A disease called neon tetra disease, caused by a parasite, can spread through a whole tank.",
+  "The species was named after William T. Innes, an American aquarist and author."
+ ],
+ "relatedAnimals": [
+  "guppy",
+  "goldfish",
+  "betta",
+  "piranha",
+  "clownfish"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "How many neon tetras should be kept together?",
+   "answer": "Keep neon tetras in a group of at least six, and ideally ten or more. They are schooling fish and feel safe in numbers; small groups become stressed, hide and lose color."
+  },
+  {
+   "question": "What is the difference between a neon tetra and a cardinal tetra?",
+   "answer": "In a neon tetra the red color covers only the lower rear half of the body. In a cardinal tetra the red runs along the full length of the body below the blue stripe. Cardinals are slightly larger and like warmer water."
+  },
+  {
+   "question": "Can neon tetras live with bettas?",
+   "answer": "Often yes, in a tank of about 40 liters or more with plants, because neon tetras are fast and peaceful. Some bettas chase small fish, though, so the pair should be watched and separated if the betta becomes aggressive."
+  },
+  {
+   "question": "Why do neon tetras die so easily?",
+   "answer": "Neon tetras are sensitive to sudden changes in temperature and water chemistry, often arrive stressed after farming and shipping, and are prone to disease. A fully cycled tank and slow acclimation greatly improve survival."
+  }
+ ],
+ "meta": {
+  "title": "Neon Tetra Facts: Lifespan, Size, Diet & Care",
+  "description": "Neon tetras can live 5–8 years in aquariums, grow 3–4 cm long and their eggs hatch in about a day. Diet, habitat and schooling facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Neon_tetra"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Paracheirodon%20innesi&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Paracheirodon_innesi/"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

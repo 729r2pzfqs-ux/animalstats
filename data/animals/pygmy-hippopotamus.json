@@ -1,0 +1,133 @@
+{
+ "slug": "pygmy-hippopotamus",
+ "commonName": "Pygmy Hippopotamus",
+ "scientificName": "Choeropsis liberiensis",
+ "alternateNames": [
+  "Pygmy hippo"
+ ],
+ "nameSingular": "pygmy hippo",
+ "namePlural": "pygmy hippos",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Artiodactyla",
+  "family": "Hippopotamidae",
+  "genus": "Choeropsis",
+  "species": "C. liberiensis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 30,
+   "max": 40,
+   "unit": "years",
+   "context": "in human care; wild lifespans are not well known",
+   "display": "30–40 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 180,
+   "max": 275,
+   "unit": "kg",
+   "context": "adults",
+   "display": "180–275 kg (400–610 lb)"
+  },
+  "height": {
+   "min": 75,
+   "max": 100,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "75–100 cm (30–39 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 190,
+   "max": 210,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 200 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Ferns, broad-leaved plants, grasses, roots and fallen fruit, browsed on the forest floor at night.",
+  "habitat": [
+   "Rainforest",
+   "Swamp forest",
+   "Riverbanks"
+  ],
+  "range": "Lowland forests of Liberia, with small populations in Côte d'Ivoire, Guinea and Sierra Leone.",
+  "conservationStatus": "Endangered",
+  "iucnCategory": "EN",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The pygmy hippopotamus is a small, shy hippo of the swampy rainforests of West Africa, roughly one tenth the weight of a common hippo. It spends more time on land than its larger relative and lives alone, following tunnels through dense forest at night. Its skin secretes a clear fluid that keeps it moist and may protect against sunburn and infection. Pygmy hippos are Endangered, with probably fewer than 2,500 adults left in the wild. A zoo calf in Thailand named Moo Deng made the species world famous in 2024.",
+ "answers": {
+  "lifespan": "Pygmy hippos live about 30–40 years in human care, and a few zoo animals have passed 40. Their lifespan in the wild is not known, because they are so rarely seen. Hunting for bushmeat and habitat loss make wild lives shorter.",
+  "weight": "Adult pygmy hippos weigh 180–275 kg (400–610 lb), roughly the weight of a large pig and about a tenth of a common hippo. Calves weigh only 4.5–6 kg at birth.",
+  "size": "A pygmy hippo stands 75–100 cm (30–39 in) at the shoulder and is 150–175 cm long. Compared with the common hippo, its legs and neck are longer relative to its body and its head is smaller, suiting life in forest rather than rivers.",
+  "speed": null,
+  "gestation": "A pygmy hippo is pregnant for about 200 days, roughly six and a half months. A single calf is born, on land or in shallow water, and the mother leaves it hidden while she feeds, returning to nurse it.",
+  "diet": "Pygmy hippos are herbivores that browse rather than graze. They eat ferns, broad-leaved plants, grasses, roots and fallen fruit, feeding for about six hours a night along regular trails and spending the day resting in water.",
+  "habitat": "Pygmy hippos live in lowland rainforest and swamp forest near rivers and streams in West Africa. They rest by day in water, wallows or hollows in riverbanks and are rarely far from water.",
+  "conservation": "Yes. The pygmy hippopotamus is Endangered on the IUCN Red List, with probably fewer than 2,500 mature animals left. Logging, farming, mining and bushmeat hunting are the main threats. Many are kept in zoo breeding programs."
+ },
+ "funFacts": [
+  "A baby pygmy hippo named Moo Deng at Khao Kheow Open Zoo in Thailand became an internet star in 2024.",
+  "Pygmy hippos were unknown to Western science until the 1840s and were first kept alive in a zoo in 1912.",
+  "Their skin secretes a clear, frothy fluid that keeps it from drying out.",
+  "Pygmy hippos can close their ears and nostrils underwater.",
+  "Unlike common hippos, pygmy hippos live alone or in pairs rather than in herds."
+ ],
+ "relatedAnimals": [
+  "hippopotamus",
+  "okapi",
+  "wild-boar",
+  "capybara",
+  "african-elephant"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "How big is a pygmy hippo compared to a regular hippo?",
+   "answer": "A pygmy hippo weighs 180–275 kg and stands up to about 1 m tall, while a common hippo weighs 1,500–3,200 kg and stands about 1.5 m tall. The pygmy hippo is roughly a tenth of the weight."
+  },
+  {
+   "question": "Are pygmy hippos dangerous?",
+   "answer": "Pygmy hippos are shy and usually flee into water or forest. They are much less aggressive than common hippos, which are among Africa's most dangerous animals, but they can still bite when threatened."
+  },
+  {
+   "question": "Who is Moo Deng?",
+   "answer": "Moo Deng is a female pygmy hippo born in July 2024 at Khao Kheow Open Zoo in Thailand. Videos of her went viral worldwide, which drew attention to the species being Endangered in the wild."
+  },
+  {
+   "question": "How many pygmy hippos are left?",
+   "answer": "Fewer than about 2,500 mature pygmy hippos are thought to remain in the wild, mainly in Liberia. Several hundred more live in zoos around the world as part of breeding programs."
+  }
+ ],
+ "meta": {
+  "title": "Pygmy Hippo Facts: Size, Weight, Lifespan & Habitat",
+  "description": "Pygmy hippos weigh 180–275 kg, stand up to 1 m tall and live 30–40 years in human care. Diet, habitat, Moo Deng and conservation facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pygmy_hippopotamus"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Choeropsis%20liberiensis&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Choeropsis_liberiensis/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Choeropsis_liberiensis"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

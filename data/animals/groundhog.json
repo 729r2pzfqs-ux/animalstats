@@ -1,0 +1,148 @@
+{
+ "slug": "groundhog",
+ "commonName": "Groundhog",
+ "scientificName": "Marmota monax",
+ "alternateNames": [
+  "Woodchuck",
+  "Whistle-pig"
+ ],
+ "nameSingular": "groundhog",
+ "namePlural": "groundhogs",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "genus": "Marmota",
+  "species": "M. monax"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 6,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "2–6 years"
+  },
+  "lifespanCaptivity": {
+   "min": 9,
+   "max": 14,
+   "unit": "years",
+   "context": "in human care",
+   "display": "9–14 years"
+  },
+  "weight": {
+   "min": 2,
+   "max": 6,
+   "unit": "kg",
+   "context": "adults; heaviest in autumn before hibernation",
+   "display": "2–6 kg (4.4–13 lb)"
+  },
+  "height": {
+   "min": 40,
+   "max": 65,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "40–65 cm (16–26 in)"
+  },
+  "speed": {
+   "min": 16,
+   "max": 16,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "short dashes to the burrow",
+   "display": "16 km/h (10 mph)"
+  },
+  "gestationPeriod": {
+   "min": 31,
+   "max": 32,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 32 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Grasses, clover, dandelion, alfalfa and other leafy plants, plus fruit, bark and garden vegetables; occasionally insects and snails.",
+  "habitat": [
+   "Woodland edge",
+   "Fields",
+   "Farmland",
+   "Suburbs"
+  ],
+  "range": "Much of the eastern and central United States, Canada and southern Alaska.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The groundhog, or woodchuck, is a large ground squirrel of North America and a true hibernator. In autumn it eats until it is fat, then sleeps in its burrow for three to five months, dropping its heart rate from about 80 to 5 beats a minute. Groundhogs dig extensive burrows with several entrances, which can damage farm fields and foundations. They are best known for Groundhog Day, on February 2, when tradition says a groundhog that sees its shadow predicts six more weeks of winter.",
+ "answers": {
+  "lifespan": "Groundhogs usually live 2–6 years in the wild, with predators, cars and hunting taking many. In human care they can live 9–14 years. Punxsutawney Phil, the Groundhog Day celebrity, is played by a succession of groundhogs, not one immortal animal.",
+  "weight": "Adult groundhogs weigh 2–6 kg (4.4–13 lb). Their weight changes a lot through the year: they are heaviest in late summer and autumn and can lose a third or more of their body weight during hibernation.",
+  "size": "A groundhog's head and body are 40–65 cm (16–26 in) long, plus a short bushy tail of 10–25 cm. That makes it one of the largest members of the squirrel family, similar in size to a big house cat.",
+  "speed": "Groundhogs can dash at about 16 km/h (10 mph) when racing back to their burrow. They are poor long-distance runners and rely on staying close to a burrow entrance, but they can swim and climb trees.",
+  "gestation": "A groundhog is pregnant for about 32 days. Females give birth in April or May to a litter of two to six blind, hairless young, which leave the burrow at about six weeks and become independent by midsummer.",
+  "diet": "Groundhogs are herbivores that eat grasses, clover, dandelion and other leafy plants, as well as fruit, bark and garden crops such as beans and lettuce. They rarely drink, getting most water from plants and dew.",
+  "habitat": "Groundhogs live along woodland edges, in meadows, farmland, roadsides and suburban yards. They dig burrows up to 2 m deep and 20 m long, with separate rooms for sleeping, hibernating and toilets.",
+  "conservation": "No. The groundhog is Least Concern on the IUCN Red List. Clearing forests for farms and lawns has created more of the open, edge habitat it prefers, so it is probably more common today than before European settlement."
+ },
+ "funFacts": [
+  "A hibernating groundhog's heart slows from about 80 beats a minute to around 5.",
+  "Groundhogs whistle a loud alarm call, which earned them the nickname whistle-pig.",
+  "According to the Stormfax almanac, Punxsutawney Phil's weather forecasts have been right only about 39 percent of the time.",
+  "A single groundhog can move around 300 kg of soil digging one burrow.",
+  "Despite the tongue-twister, the name woodchuck comes from a Native American word, not from chucking wood."
+ ],
+ "relatedAnimals": [
+  "gray-squirrel",
+  "beaver",
+  "capybara",
+  "raccoon",
+  "striped-skunk"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Is a groundhog the same as a woodchuck?",
+   "answer": "Yes. Groundhog and woodchuck are two names for the same animal, Marmota monax. It is also called a whistle-pig and, in parts of Canada, a land beaver. It is a type of marmot, a large ground squirrel."
+  },
+  {
+   "question": "Do groundhogs hibernate?",
+   "answer": "Yes. Groundhogs are true hibernators. From about October or November they sleep in a sealed chamber of their burrow for three to five months, with body temperature falling to about 5 °C, and they emerge in late winter or early spring."
+  },
+  {
+   "question": "Are groundhogs dangerous?",
+   "answer": "Groundhogs are shy and usually flee to their burrows. A cornered groundhog can bite and scratch, and they can carry rabies, so they should not be handled. The main problem they cause is burrow damage to gardens and foundations."
+  },
+  {
+   "question": "How much wood could a woodchuck chuck?",
+   "answer": "Woodchucks do not chuck wood. A wildlife biologist once joked that a woodchuck could move about 320 kg (700 lb) of soil digging a burrow, so it might chuck that much wood if it could."
+  }
+ ],
+ "meta": {
+  "title": "Groundhog Facts: Lifespan, Size & Hibernation",
+  "description": "Groundhogs live 2–6 years in the wild, weigh 2–6 kg and hibernate for 3–5 months. Diet, burrows, gestation and Groundhog Day facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Groundhog"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Marmota%20monax&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Marmota_monax/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Marmota_monax"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

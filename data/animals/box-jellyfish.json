@@ -1,0 +1,127 @@
+{
+ "slug": "box-jellyfish",
+ "commonName": "Box Jellyfish",
+ "scientificName": "Chironex fleckeri",
+ "alternateNames": [
+  "Sea wasp",
+  "Australian box jellyfish"
+ ],
+ "nameSingular": "box jellyfish",
+ "namePlural": "box jellyfish",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Cnidaria",
+  "class": "Cubozoa",
+  "classSlug": "invertebrates",
+  "order": "Chirodropida",
+  "family": "Chirodropidae",
+  "genus": "Chironex",
+  "species": "C. fleckeri"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 4,
+   "max": 6,
+   "unit": "months",
+   "context": "the adult medusa lives about one season",
+   "display": "4–6 months"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 1,
+   "max": 2,
+   "unit": "kg",
+   "context": "largest adults",
+   "display": "1–2 kg (2.2–4.4 lb)"
+  },
+  "height": {
+   "min": 20,
+   "max": 30,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "20–30 cm (8–12 in)"
+  },
+  "speed": {
+   "min": 5,
+   "max": 7,
+   "unit": "km/h",
+   "verb": "swim",
+   "context": "bursts of about 1.5–2 m per second",
+   "display": "5–7 km/h (3–4 mph)"
+  },
+  "gestationPeriod": null
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Small fish and prawns, caught with up to 60 stinging tentacles; the venom kills prey almost instantly so it cannot damage the delicate tentacles.",
+  "habitat": [
+   "Ocean",
+   "Coastal waters",
+   "Estuaries"
+  ],
+  "range": "Coastal waters of northern Australia, and probably nearby waters of New Guinea and Southeast Asia.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The box jellyfish Chironex fleckeri, also called the sea wasp, is widely regarded as the most venomous marine animal. Its cube-shaped bell, up to about 30 cm across, trails up to 15 tentacles from each corner, each up to 3 m long and covered in millions of stinging cells. A large sting can stop a person's heart within minutes. Unlike most jellyfish, it swims actively and has 24 eyes, some with lenses. It is nearly transparent, which is why swimmers in northern Australia wear stinger suits in the summer season.",
+ "answers": {
+  "lifespan": "The adult box jellyfish, or medusa, lives about 4–6 months, roughly one warm season. Polyps on the sea floor produce young medusae in spring; the adults spawn and die by the end of the season, and the attached polyps survive to start the next generation.",
+  "weight": "Large box jellyfish weigh 1–2 kg (2.2–4.4 lb). Like other jellyfish they are about 95 percent water, so most of that weight is water held in the bell and tentacles.",
+  "size": "The bell of an adult box jellyfish is 20–30 cm (8–12 in) across. Each of its four corners carries up to 15 tentacles, and the tentacles can stretch to about 3 m (10 ft), giving the animal a large, almost invisible reach.",
+  "speed": "Box jellyfish can swim at about 5–7 km/h (3–4 mph), bursts of 1.5–2 meters per second. That is very fast for a jellyfish and is possible because they pulse their bell strongly and steer with flaps at its base.",
+  "gestation": null,
+  "diet": "Box jellyfish are carnivores that eat mainly small prawns and fish. Their tentacles fire venom-loaded stinging cells into prey, which dies almost instantly, before it can struggle and damage the tentacles.",
+  "habitat": "Box jellyfish live in warm, shallow coastal waters of northern Australia, especially near river mouths, mangroves and calm beaches. They are most common from about October to May, which is known locally as stinger season.",
+  "conservation": "The box jellyfish has not been evaluated by the IUCN and is common in its range. It is a public safety concern rather than a conservation one: beaches use stinger nets, warning signs and vinegar stations during the season."
+ },
+ "funFacts": [
+  "Box jellyfish have 24 eyes in four clusters, and some of the eyes have lenses and corneas.",
+  "Each tentacle holds millions of stinging cells, called nematocysts, that fire in a fraction of a millisecond.",
+  "Pouring vinegar on a sting deactivates the stinging cells that have not yet fired.",
+  "Thin lycra stinger suits are enough to protect swimmers, because the stinging threads are very short.",
+  "Box jellyfish have caused dozens of recorded deaths in Australia since the 1880s."
+ ],
+ "relatedAnimals": [
+  "moon-jellyfish",
+  "immortal-jellyfish",
+  "common-octopus",
+  "giant-squid",
+  "common-starfish"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Can a box jellyfish kill you?",
+   "answer": "Yes. A severe sting from Chironex fleckeri can kill an adult within minutes by causing cardiac arrest. Most stings are not fatal, especially with quick first aid, but children and stings covering a large area are most at risk."
+  },
+  {
+   "question": "What should you do if stung by a box jellyfish?",
+   "answer": "Call emergency services, get the person out of the water, and pour plenty of vinegar on the sting for at least 30 seconds to stop more stinging cells firing. Start CPR if the person stops breathing. Do not rub the area or use fresh water."
+  },
+  {
+   "question": "Is the box jellyfish the most venomous animal?",
+   "answer": "The box jellyfish is often called the most venomous marine animal, and its venom acts faster than almost any other. Rankings vary depending on how venom is measured, but no other sea creature is known to have killed as many swimmers in Australia."
+  },
+  {
+   "question": "Do box jellyfish have brains?",
+   "answer": "Box jellyfish have no central brain. They have a ring of nerves and four nerve centers linked to their eye clusters, which is enough for them to avoid obstacles and steer toward light."
+  }
+ ],
+ "meta": {
+  "title": "Box Jellyfish Facts: Size, Sting, Lifespan & Speed",
+  "description": "Box jellyfish live about 4–6 months as adults, have a 20–30 cm bell with 3 m tentacles and swim at up to 7 km/h. Sting, diet and habitat facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chironex_fleckeri"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Chironex_fleckeri/"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

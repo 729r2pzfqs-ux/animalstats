@@ -1,0 +1,136 @@
+{
+ "slug": "quokka",
+ "commonName": "Quokka",
+ "scientificName": "Setonix brachyurus",
+ "alternateNames": [
+  "Short-tailed scrub wallaby"
+ ],
+ "nameSingular": "quokka",
+ "namePlural": "quokkas",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Diprotodontia",
+  "family": "Macropodidae",
+  "genus": "Setonix",
+  "species": "S. brachyurus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 10,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "10 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 2.5,
+   "max": 5,
+   "unit": "kg",
+   "context": "adults; males are larger",
+   "display": "2.5–5 kg (5.5–11 lb)"
+  },
+  "height": {
+   "min": 40,
+   "max": 54,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "40–54 cm (16–21 in)"
+  },
+  "speed": {
+   "min": 32,
+   "max": 32,
+   "unit": "km/h",
+   "verb": "move",
+   "context": "estimated hopping speed",
+   "display": "32 km/h (20 mph)"
+  },
+  "gestationPeriod": {
+   "min": 27,
+   "max": 27,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 27 days, then about 6 months in the pouch"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Grasses, leaves, stems and bark of shrubs and succulents; quokkas can go long periods without drinking by getting water from plants.",
+  "habitat": [
+   "Scrub",
+   "Forest",
+   "Swamp edge"
+  ],
+  "range": "Rottnest Island and Bald Island off Western Australia and scattered pockets of the southwestern Australian mainland.",
+  "conservationStatus": "Vulnerable",
+  "iucnCategory": "VU",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The quokka is a small, cat-sized wallaby from southwestern Australia, famous online as the world's happiest animal because its face seems to smile. It is a marsupial, so the female raises her young in a pouch. Most quokkas live on Rottnest Island near Perth, which Dutch explorers named rat nest island after mistaking the animals for giant rats. On the mainland quokkas have declined sharply because of foxes, cats and habitat loss. Touching or feeding them is illegal on Rottnest.",
+ "answers": {
+  "lifespan": "Quokkas live about 10 years in the wild. On Rottnest Island, where there are no foxes or cats, many reach old age, but summer droughts and food shortages can kill large numbers in poor years.",
+  "weight": "Adult quokkas weigh 2.5–5 kg (5.5–11 lb), about the same as a house cat. Males are larger than females. Animals on Rottnest Island lose condition in late summer when green food is scarce.",
+  "size": "A quokka's head and body measure 40–54 cm (16–21 in), with a short, thin tail of 25–30 cm. That tail is much shorter than in most wallabies, and it is not used for balance when hopping.",
+  "speed": "Quokkas can hop at an estimated 32 km/h (20 mph) when fleeing, though no careful measurement exists. They usually move slowly, grazing and pushing through dense scrub along tunnels in the vegetation.",
+  "gestation": "A quokka is pregnant for about 27 days. The single tiny joey then spends about six months in the pouch and continues to suckle for a couple of months after leaving it. Females can carry a dormant embryo as a backup.",
+  "diet": "Quokkas are herbivores. They browse leaves, stems and bark of shrubs and eat grasses and succulents. They chew food little, swallow it, then regurgitate and chew it again, rather like cattle chewing cud.",
+  "habitat": "Quokkas live in dense scrub, heathland and forest with thick undergrowth, often near swamps. On Rottnest Island they are common in open scrub and around the settlement, where they are a major tourist attraction.",
+  "conservation": "Yes. The quokka is Vulnerable on the IUCN Red List. About 10,000–12,000 live on Rottnest Island, but mainland populations have shrunk because of introduced foxes and cats, land clearing and bushfires."
+ },
+ "funFacts": [
+  "Rottnest Island was named rat nest island by Dutch explorers who thought quokkas were giant rats.",
+  "Quokkas became an internet sensation for quokka selfies because they appear to smile.",
+  "Feeding or touching a quokka on Rottnest Island can bring a fine of several hundred Australian dollars.",
+  "Quokkas can climb small trees to reach leaves.",
+  "A female quokka can give birth to two joeys a year using an embryo kept in suspended development."
+ ],
+ "relatedAnimals": [
+  "red-kangaroo",
+  "koala",
+  "wombat",
+  "sugar-glider",
+  "tasmanian-devil"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why do quokkas smile?",
+   "answer": "Quokkas are not actually smiling. The upturned corners of their mouths are simply the shape of their face, which looks like a grin in photos. They also pant when warm, which adds to the effect."
+  },
+  {
+   "question": "Are quokkas friendly?",
+   "answer": "Quokkas on Rottnest Island are used to people and often approach them, which makes them seem friendly. They are wild animals, can bite and scratch, and human food makes them sick, so visitors should not touch or feed them."
+  },
+  {
+   "question": "Where can you see quokkas?",
+   "answer": "The easiest place is Rottnest Island, a short ferry ride from Perth in Western Australia, where thousands live. Small populations also survive on Bald Island and in forests of southwestern Western Australia, but they are rarely seen there."
+  },
+  {
+   "question": "Is a quokka a kangaroo?",
+   "answer": "A quokka is a small wallaby, part of the same family as kangaroos, Macropodidae. Like kangaroos it hops and carries young in a pouch, but it is far smaller, about the size of a cat."
+  }
+ ],
+ "meta": {
+  "title": "Quokka Facts: Lifespan, Size, Diet & Why They Smile",
+  "description": "Quokkas live about 10 years, weigh 2.5–5 kg and are pregnant for 27 days. Diet, Rottnest Island habitat, conservation and smile facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Quokka"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Setonix%20brachyurus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Setonix_brachyurus/"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

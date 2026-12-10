@@ -1,0 +1,143 @@
+{
+ "slug": "corn-snake",
+ "commonName": "Corn Snake",
+ "scientificName": "Pantherophis guttatus",
+ "alternateNames": [
+  "Red rat snake"
+ ],
+ "nameSingular": "corn snake",
+ "namePlural": "corn snakes",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Reptilia",
+  "classSlug": "reptiles",
+  "order": "Squamata",
+  "family": "Colubridae",
+  "genus": "Pantherophis",
+  "species": "P. guttatus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 6,
+   "max": 8,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "6–8 years"
+  },
+  "lifespanCaptivity": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "as pets",
+   "display": "15–20 years"
+  },
+  "weight": {
+   "min": 0.3,
+   "max": 0.9,
+   "unit": "kg",
+   "context": "adults",
+   "display": "0.3–0.9 kg (0.7–2 lb)"
+  },
+  "height": {
+   "min": 0.9,
+   "max": 1.5,
+   "unit": "m",
+   "label": "Length",
+   "display": "0.9–1.5 m (3–5 ft)"
+  },
+  "speed": {
+   "min": 3,
+   "max": 3,
+   "unit": "km/h",
+   "verb": "move",
+   "context": "estimated; slow crawlers",
+   "display": "3 km/h (2 mph)"
+  },
+  "gestationPeriod": {
+   "min": 55,
+   "max": 65,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "about 60 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Wild corn snakes eat mainly rodents such as mice and rats, plus birds, eggs, lizards and frogs. Pets are fed thawed frozen mice every one to two weeks.",
+  "habitat": [
+   "Forest",
+   "Fields",
+   "Farmland",
+   "Scrub"
+  ],
+  "range": "Southeastern United States, from New Jersey south to Florida and west to Louisiana.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The corn snake is a slender, harmless constrictor from the southeastern United States and one of the most popular pet snakes in the world. Wild corn snakes are orange or brownish with red, black-edged blotches, and captive breeding has produced dozens of color forms. The name may come from the checkered belly that looks like Indian corn, or from the snakes' habit of hunting rodents in corn stores. Corn snakes are docile, rarely bite, stay a manageable size and are easy to feed, which makes them a classic first snake.",
+ "answers": {
+  "lifespan": "Corn snakes live about 6–8 years in the wild and 15–20 years as pets, with some captive snakes passing 25. Predators, cars and habitat loss shorten wild lives; in captivity, good temperatures and a steady diet of mice let them live much longer.",
+  "weight": "Adult corn snakes weigh 0.3–0.9 kg (0.7–2 lb). A typical pet adult weighs around 400–600 g. Snakes that are overfed can become obese, which shortens their lives, so feeding every one to two weeks is enough for adults.",
+  "size": "Adult corn snakes are 0.9–1.5 m (3–5 ft) long, and the largest reach about 1.8 m. Hatchlings are only 20–30 cm long and reach adult size in two to three years.",
+  "speed": "Corn snakes move at roughly 3 km/h (2 mph) at most; no precise measurement exists. Like most snakes they are slow compared with the human walking pace, relying on stealth and climbing rather than speed.",
+  "gestation": "Corn snake eggs take about 60 days to hatch. Females lay a clutch of 10–30 leathery eggs in late spring or early summer in rotting logs or leaf litter and leave them; the hatchlings are independent from the start.",
+  "diet": "Corn snakes are carnivores that kill prey by constriction. Wild snakes eat mostly mice and rats, plus birds and their eggs, lizards and frogs. Pets eat appropriately sized frozen-thawed mice, which are safer than live prey.",
+  "habitat": "Corn snakes live in pine forests, overgrown fields, woodland edges and farmland, and around barns and abandoned buildings with plenty of rodents. They spend much time underground or under cover and are good climbers.",
+  "conservation": "No. Corn snakes are Least Concern on the IUCN Red List and remain common across most of their range. Habitat loss and road deaths are local threats, and in Florida the species is protected in a few areas where numbers are low."
+ },
+ "funFacts": [
+  "Corn snakes are nonvenomous and kill their prey by constriction.",
+  "Captive breeding has produced more than 800 named color and pattern combinations of corn snake.",
+  "The checkered black-and-white belly pattern may be the origin of the name, from its resemblance to maize kernels.",
+  "Corn snakes are excellent climbers and can scale trees and walls to reach bird nests.",
+  "Like other snakes, corn snakes smell with their tongue, flicking scent particles to an organ in the roof of the mouth."
+ ],
+ "relatedAnimals": [
+  "ball-python",
+  "rattlesnake",
+  "king-cobra",
+  "bearded-dragon",
+  "leopard-gecko"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are corn snakes venomous?",
+   "answer": "No. Corn snakes have no venom and are harmless to people. They kill prey by squeezing it. A bite from a corn snake is rare and feels like a small scratch; their teeth are tiny and they let go quickly."
+  },
+  {
+   "question": "Do corn snakes make good pets?",
+   "answer": "Corn snakes are one of the best pet snakes for beginners. They are docile, easy to handle, stay a moderate size, eat frozen mice readily and need relatively simple heating. They are escape artists, so the enclosure must be secure."
+  },
+  {
+   "question": "How big of a tank does a corn snake need?",
+   "answer": "An adult corn snake needs an enclosure of at least about 120 x 60 x 60 cm (4 x 2 x 2 ft), with a warm side, a cool side, hides on both and branches to climb. Hatchlings can start in smaller tubs."
+  },
+  {
+   "question": "What is the difference between a corn snake and a copperhead?",
+   "answer": "Corn snakes have red or orange blotches outlined in black and a slender head, and are harmless. Copperheads are venomous, with hourglass-shaped tan bands and a broad, triangular head. Corn snakes are often killed after being mistaken for copperheads."
+  }
+ ],
+ "meta": {
+  "title": "Corn Snake Facts: Lifespan, Size & Care Basics",
+  "description": "Corn snakes live 6–8 years in the wild and 15–20 as pets, grow 0.9–1.5 m long and are harmless constrictors. Diet, habitat and egg facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Corn_snake"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Pantherophis%20guttatus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Pantherophis_guttatus/"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

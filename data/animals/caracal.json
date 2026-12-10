@@ -1,0 +1,131 @@
+{
+ "slug": "caracal",
+ "commonName": "Caracal",
+ "scientificName": "Caracal caracal",
+ "alternateNames": [
+  "Desert lynx"
+ ],
+ "nameSingular": "caracal",
+ "namePlural": "caracals",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "genus": "Caracal",
+  "species": "C. caracal"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 12,
+   "max": 16,
+   "unit": "years",
+   "context": "in human care; wild lifespans are not well documented",
+   "display": "12–16 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 8,
+   "max": 19,
+   "unit": "kg",
+   "context": "adults; males 12–19 kg, females 8–13 kg",
+   "display": "8–19 kg (18–42 lb)"
+  },
+  "height": {
+   "min": 40,
+   "max": 50,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "40–50 cm (16–20 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 68,
+   "max": 81,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "68–81 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Rodents, hares, hyraxes, birds and small antelope such as duikers and springbok lambs; caracals also take young livestock where wild prey is scarce.",
+  "habitat": [
+   "Savanna",
+   "Dry woodland",
+   "Scrub",
+   "Semi-desert",
+   "Mountains"
+  ],
+  "range": "Most of Africa outside the central rainforest and Sahara, the Arabian Peninsula, the Middle East, Central Asia and northwestern India.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Unknown"
+ },
+ "description": "The caracal is a medium-sized wild cat of Africa, the Middle East and southwestern Asia, recognized by its long black ear tufts and sandy coat. Its name comes from the Turkish karakulak, meaning black ear. Caracals are famous for leaping two to three meters into the air to swat birds in flight, and they can take prey larger than themselves. They are mostly active at night and are secretive, so they are seldom seen, though they live close to cities such as Cape Town.",
+ "answers": {
+  "lifespan": "Caracals live about 12–16 years in human care, and some zoo animals have reached about 19. Their lifespan in the wild is not well known but is thought to be shorter, as young caracals face predators, conflict with farmers and road traffic.",
+  "weight": "Adult caracals weigh 8–19 kg (18–42 lb). Males are larger, usually 12–19 kg, while females weigh 8–13 kg. That makes a caracal two to three times the weight of a large house cat.",
+  "size": "A caracal stands 40–50 cm (16–20 in) at the shoulder, with a head-and-body length of 60–105 cm and a fairly short tail of 18–34 cm. Its long hind legs give it a sloping back and great jumping power.",
+  "speed": null,
+  "gestation": "A caracal is pregnant for 68–81 days. Females give birth to one to six kittens, usually two or three, in a den such as an old burrow, rock crevice or dense bush. The kittens become independent at about nine to ten months.",
+  "diet": "Caracals are carnivores. They eat rodents, hares, hyraxes and birds, and can kill small antelope weighing up to two or three times their own weight. Near farms they sometimes kill sheep and goats, which leads to conflict.",
+  "habitat": "Caracals live in dry savanna, woodland, scrub, semi-desert and mountains, avoiding only dense rainforest and true sandy desert. They need cover such as bushes or rocks for stalking and resting during the day.",
+  "conservation": "The caracal is Least Concern on the IUCN Red List across its wide range. Populations in North Africa, Central Asia and India are much smaller and are considered threatened locally, and caracals are persecuted by livestock farmers in southern Africa."
+ },
+ "funFacts": [
+  "Caracals can leap 2–3 meters straight up and knock several birds out of a flock at once.",
+  "The name caracal comes from the Turkish karakulak, meaning black ear.",
+  "In medieval India and Persia, tame caracals were used to hunt birds and hares.",
+  "Caracals live on the edges of Cape Town, where researchers track them with GPS collars.",
+  "A caracal's ear is moved by about 20 muscles, helping it pinpoint the sound of prey."
+ ],
+ "relatedAnimals": [
+  "serval",
+  "eurasian-lynx",
+  "bobcat",
+  "cheetah",
+  "leopard"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Is a caracal a lynx?",
+   "answer": "No. Caracals are sometimes called desert lynx because of their ear tufts, but they belong to a separate genus. Genetic studies show the caracal's closest relatives are the African golden cat and the serval."
+  },
+  {
+   "question": "Can you keep a caracal as a pet?",
+   "answer": "Caracals are wild cats and make poor pets. They need a lot of space, can be destructive and dangerous, and are illegal to keep without a license in many countries and US states. Crossbreeds sold as caracats have raised welfare concerns."
+  },
+  {
+   "question": "How high can a caracal jump?",
+   "answer": "A caracal can jump 2–3 meters (7–10 ft) into the air from a standing start, high enough to catch birds as they take off. Its long, muscular hind legs make it one of the best jumpers among cats."
+  },
+  {
+   "question": "Are caracals dangerous to humans?",
+   "answer": "Caracals are not a danger to people and avoid human contact. Like any wild animal they can scratch and bite if cornered or handled. The main conflict comes from caracals killing small livestock and poultry."
+  }
+ ],
+ "meta": {
+  "title": "Caracal Facts: Size, Weight, Jumping & Lifespan",
+  "description": "Caracals weigh 8–19 kg, stand 40–50 cm tall and can leap 3 m to catch birds. Lifespan, diet, habitat, kittens and more caracal facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Caracal"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Caracal%20caracal&searchType=species"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Caracal_caracal"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

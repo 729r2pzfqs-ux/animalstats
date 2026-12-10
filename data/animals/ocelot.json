@@ -1,0 +1,140 @@
+{
+ "slug": "ocelot",
+ "commonName": "Ocelot",
+ "scientificName": "Leopardus pardalis",
+ "alternateNames": [
+  "Dwarf leopard"
+ ],
+ "nameSingular": "ocelot",
+ "namePlural": "ocelots",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "genus": "Leopardus",
+  "species": "L. pardalis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 7,
+   "max": 10,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "7–10 years"
+  },
+  "lifespanCaptivity": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "in human care",
+   "display": "15–20 years"
+  },
+  "weight": {
+   "min": 8,
+   "max": 16,
+   "unit": "kg",
+   "context": "adults; males are larger",
+   "display": "8–16 kg (18–35 lb)"
+  },
+  "height": {
+   "min": 40,
+   "max": 50,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "40–50 cm (16–20 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 79,
+   "max": 85,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "79–85 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Rodents, rabbits, opossums, armadillos, monkeys, birds, iguanas, fish and crabs; ocelots hunt mostly on the ground at night.",
+  "habitat": [
+   "Rainforest",
+   "Dry forest",
+   "Thorn scrub",
+   "Mangroves"
+  ],
+  "range": "From southern Texas through Mexico and Central America to northern Argentina, excluding the high Andes.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The ocelot is a medium-sized spotted wild cat of the Americas, about twice the size of a house cat, with a coat of chain-like rosettes and stripes that is unique to each animal. It lives in forests and thick scrub from southern Texas to northern Argentina. Ocelots are solitary and mainly nocturnal, resting in trees or dense cover by day. They were once heavily hunted for the fur trade, and in the United States fewer than about 120 remain, in a few patches of south Texas brush.",
+ "answers": {
+  "lifespan": "Ocelots live about 7–10 years in the wild and 15–20 years in human care. In south Texas, collisions with cars are the leading cause of death for the small remaining population, and wildlife underpasses have been built to help them cross roads.",
+  "weight": "Adult ocelots weigh 8–16 kg (18–35 lb). Males are larger and heavier than females. Ocelots in the south of the range, in Brazil and Argentina, tend to be bigger than those in Texas and Mexico.",
+  "size": "An ocelot stands 40–50 cm (16–20 in) at the shoulder, with a head-and-body length of 55–100 cm and a tail of 26–45 cm. It is the largest of the small spotted cats of the Americas.",
+  "speed": null,
+  "gestation": "An ocelot is pregnant for 79–85 days, unusually long for a cat of its size. Litters are small, usually one or two kittens, born in a hidden den. Females breed only every year or two, so populations recover slowly from losses.",
+  "diet": "Ocelots are carnivores that eat mostly small mammals such as rodents, rabbits, opossums and armadillos, plus birds, lizards, fish and crabs. They swallow small prey whole and pluck feathers from birds before eating them.",
+  "habitat": "Ocelots need dense vegetation: tropical rainforest, dry forest, mangroves, swamps and thorny scrub. In Texas they live only in patches of dense brush. They are good climbers and swimmers and usually rest by day in trees or thick cover.",
+  "conservation": "The ocelot is Least Concern globally on the IUCN Red List, but numbers are decreasing because of deforestation. The tiny US population in Texas is listed as Endangered under the Endangered Species Act."
+ },
+ "funFacts": [
+  "Each ocelot's coat pattern is unique, like a fingerprint.",
+  "In the 1960s and 1970s up to 200,000 ocelots a year were killed for the fur trade.",
+  "Salvador Dalí had a pet ocelot named Babou that traveled with him.",
+  "Ocelots have sandpaper-like tongues and teeth suited to tearing rather than chewing.",
+  "In Texas, special road underpasses help ocelots avoid cars."
+ ],
+ "relatedAnimals": [
+  "jaguar",
+  "cougar",
+  "bobcat",
+  "serval",
+  "clouded-leopard"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are ocelots endangered?",
+   "answer": "Globally, ocelots are Least Concern on the IUCN Red List, but they are declining as forests are cleared. In the United States they are federally Endangered, with fewer than about 120 left in south Texas."
+  },
+  {
+   "question": "What is the difference between an ocelot and a jaguar?",
+   "answer": "Jaguars are far bigger, weighing 56–96 kg against 8–16 kg for an ocelot, and have rosettes with spots inside. Ocelots have elongated chain-like markings and stripes. Both live in the forests of the Americas."
+  },
+  {
+   "question": "Can ocelots be pets?",
+   "answer": "Ocelots are wild cats and are illegal or tightly regulated as pets in most countries. They need large enclosures, specialist diets and are prone to aggression and urine marking as adults."
+  },
+  {
+   "question": "Do ocelots live in the United States?",
+   "answer": "Yes, but only a few. A small population of fewer than about 120 ocelots lives in the dense thornscrub of southern Texas, mainly around Laguna Atascosa National Wildlife Refuge and private ranches."
+  }
+ ],
+ "meta": {
+  "title": "Ocelot Facts: Size, Lifespan, Diet & Habitat",
+  "description": "Ocelots live 7–10 years in the wild, weigh 8–16 kg and are pregnant for 79–85 days. Diet, habitat and the endangered ocelots of Texas.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ocelot"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Leopardus%20pardalis&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Leopardus_pardalis/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Leopardus_pardalis"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

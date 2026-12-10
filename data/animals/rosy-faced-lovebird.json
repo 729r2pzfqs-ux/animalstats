@@ -1,0 +1,130 @@
+{
+ "slug": "rosy-faced-lovebird",
+ "commonName": "Rosy-faced Lovebird",
+ "scientificName": "Agapornis roseicollis",
+ "alternateNames": [
+  "Peach-faced lovebird",
+  "Lovebird"
+ ],
+ "nameSingular": "lovebird",
+ "namePlural": "lovebirds",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Psittaciformes",
+  "family": "Psittaculidae",
+  "genus": "Agapornis",
+  "species": "A. roseicollis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 15,
+   "unit": "years",
+   "context": "as pets",
+   "display": "10–15 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 46,
+   "max": 63,
+   "unit": "g",
+   "context": "adults",
+   "display": "46–63 g (1.6–2.2 oz)"
+  },
+  "height": {
+   "min": 17,
+   "max": 18,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "17–18 cm (7 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 22,
+   "max": 25,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "about 23 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Wild lovebirds eat seeds, berries, buds and leaves. Pets need parrot pellets or a seed mix with fresh vegetables and some fruit.",
+  "habitat": [
+   "Dry woodland",
+   "Savanna",
+   "Semi-desert"
+  ],
+  "range": "Arid southwestern Africa: Namibia, southwestern Angola and northwestern South Africa.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Increasing"
+ },
+ "description": "The rosy-faced lovebird, also called the peach-faced lovebird, is a small, stocky parrot from the dry southwest of Africa and the most common lovebird kept as a pet. Lovebirds get their name from the strong pair bonds they form and from mates sitting close together and preening each other. Wild birds are green with a pink-red face and blue rump, and breeders have produced many color forms. They are lively, loud for their size and can be territorial, especially females. Feral flocks live in Phoenix, Arizona.",
+ "answers": {
+  "lifespan": "Pet rosy-faced lovebirds usually live 10–15 years, and well-kept birds can pass 20. Wild lifespans are shorter and not well measured. Poor diet, cold drafts and fumes from overheated non-stick pans are common causes of early death in pets.",
+  "weight": "An adult rosy-faced lovebird weighs 46–63 g (1.6–2.2 oz), about a third of the weight of a cockatiel. Males and females look alike and weigh about the same, so sexing them usually needs a DNA test.",
+  "size": "Rosy-faced lovebirds measure about 17–18 cm (7 in) from beak to tail, making them among the larger lovebirds. Their tail is short and blunt, which gives them a compact, chunky look compared with a budgerigar.",
+  "speed": null,
+  "gestation": "Lovebird eggs take about 23 days to hatch. Females lay four to six white eggs and incubate them; males feed the female. Chicks leave the nest at about six weeks old.",
+  "diet": "Lovebirds are mostly seed eaters. Wild birds eat grass seeds, berries, buds and leaves and gather in flocks at crops. Pets do best on pellets or a quality seed mix plus fresh greens, vegetables and some fruit.",
+  "habitat": "Wild rosy-faced lovebirds live in dry, open country in southwestern Africa, always near water, and often nest in the colonies of sociable weavers. They also thrive in towns and have established feral colonies in Arizona.",
+  "conservation": "No. The rosy-faced lovebird is Least Concern on the IUCN Red List. It is common in its range and has spread as farm dams and towns provide more water. Some other lovebird species, such as the black-cheeked lovebird, are threatened."
+ },
+ "funFacts": [
+  "Female rosy-faced lovebirds carry nesting strips tucked into the feathers of their rump.",
+  "Lovebirds are named for the close pair bond between mates, which preen and feed each other.",
+  "A lovebird does not need a partner to be happy if its owner gives it plenty of daily attention.",
+  "Feral rosy-faced lovebirds have lived in Phoenix, Arizona, since the 1980s.",
+  "Wild lovebirds often move into the giant communal nests built by sociable weavers."
+ ],
+ "relatedAnimals": [
+  "budgerigar",
+  "cockatiel",
+  "african-grey-parrot",
+  "scarlet-macaw",
+  "domestic-canary"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do lovebirds need to be kept in pairs?",
+   "answer": "No. A single lovebird can be a happy pet if it gets several hours of attention every day. A pair will bond with each other more than with their owner. Two lovebirds of different species should not be housed together."
+  },
+  {
+   "question": "Are lovebirds good pets?",
+   "answer": "Lovebirds are playful, curious and affectionate pets, but they can be nippy, loud and territorial, particularly females. They need daily time out of the cage, toys to chew and a varied diet. They are not ideal for very young children."
+  },
+  {
+   "question": "Can lovebirds talk?",
+   "answer": "Lovebirds rarely learn to talk. A few learn a word or two, but they communicate mostly with chirps and loud, high-pitched calls. Budgerigars and grey parrots are much better talkers."
+  },
+  {
+   "question": "What is the difference between a lovebird and a budgie?",
+   "answer": "Lovebirds are stockier with short, blunt tails and big beaks, and come from Africa. Budgerigars are slimmer with long tails and come from Australia. Budgies are usually gentler and better talkers."
+  }
+ ],
+ "meta": {
+  "title": "Lovebird Facts: Lifespan, Size, Diet & Behavior",
+  "description": "Rosy-faced lovebirds live 10–15 years as pets, weigh 46–63 g and measure 17–18 cm. Eggs hatch in about 23 days. Diet, habitat and more facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rosy-faced_lovebird"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Agapornis%20roseicollis&searchType=species"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Agapornis_roseicollis"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

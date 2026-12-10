@@ -37,7 +37,9 @@ python3 build.py                # compiles Tailwind when node_modules exists, wr
 python3 tools/check_site.py
 ```
 
-Leaderboards, `appearsInLists`, comparison tables and fact charts are all computed from the animal records, so fixing a
+Leaderboards, `appearsInLists`, comparison tables and fact charts are all computed from the animal records
+(except `"metric": "curated"` lists in `data/lists.json`, such as smartest or most dangerous animals, whose order, figures and
+top-five text are written by hand in `entries`), so fixing a
 number in one JSON file updates every page that uses it. Facts use fixed units (years/months/…, kg/g/mg, m/cm/mm, km/h, days)
 so rankings sort correctly; display strings carry metric and imperial.
 

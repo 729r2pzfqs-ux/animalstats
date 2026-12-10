@@ -1,0 +1,141 @@
+{
+ "slug": "blue-jay",
+ "commonName": "Blue Jay",
+ "scientificName": "Cyanocitta cristata",
+ "alternateNames": [
+  "Jay"
+ ],
+ "nameSingular": "blue jay",
+ "namePlural": "blue jays",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Passeriformes",
+  "family": "Corvidae",
+  "genus": "Cyanocitta",
+  "species": "C. cristata"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 5,
+   "max": 7,
+   "unit": "years",
+   "context": "typical in the wild; the record is over 26 years",
+   "display": "5–7 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 70,
+   "max": 100,
+   "unit": "g",
+   "context": "adults",
+   "display": "70–100 g (2.5–3.5 oz)"
+  },
+  "height": {
+   "min": 25,
+   "max": 30,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "25–30 cm (10–12 in)"
+  },
+  "speed": {
+   "min": 32,
+   "max": 40,
+   "unit": "km/h",
+   "verb": "fly",
+   "context": "estimated level flight",
+   "display": "32–40 km/h (20–25 mph)"
+  },
+  "gestationPeriod": {
+   "min": 16,
+   "max": 18,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "16–18 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Acorns, beechnuts and other nuts, seeds and grain, plus insects, caterpillars, small vertebrates and occasionally the eggs and nestlings of other birds.",
+  "habitat": [
+   "Forest",
+   "Woodland edge",
+   "Suburbs",
+   "Parks"
+  ],
+  "range": "Eastern and central North America, from southern Canada to Florida and Texas.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The blue jay is a bold, noisy songbird of eastern North America with a crest, bright blue upperparts and a black necklace. It belongs to the crow family and shares its intelligence. Blue jays are famous for caching acorns, burying thousands each autumn, and the acorns they forget help oak forests spread. They mimic the calls of hawks, especially red-shouldered and red-tailed hawks, possibly to warn other jays or scare competitors from feeders. Their blue color is not pigment but comes from the way light scatters in the feathers.",
+ "answers": {
+  "lifespan": "Blue jays typically live about 5–7 years in the wild, although many die young. The oldest known wild blue jay, identified from a leg band, lived to at least 26 years. In human care they can live well over a decade.",
+  "weight": "Adult blue jays weigh 70–100 g (2.5–3.5 oz), about the same as an American robin. Males are slightly larger than females, but the sexes look identical and can only be told apart by behavior.",
+  "size": "Blue jays are 25–30 cm (10–12 in) long from bill to tail, with a wingspan of 34–43 cm. The crest can be raised or lowered with the bird's mood: high when excited or aggressive, flat when relaxed.",
+  "speed": "Blue jays fly at an estimated 32–40 km/h (20–25 mph). They are not especially fast flyers and often move between trees in short glides. Thousands migrate along the Great Lakes in spring and autumn, though many stay year-round.",
+  "gestation": "Blue jay eggs take 16–18 days to hatch. Females lay four or five greenish or brownish speckled eggs in a cup nest of twigs, and the male feeds her while she incubates. Chicks leave the nest at about three weeks.",
+  "diet": "Blue jays are omnivores. About three quarters of their diet is plant material such as acorns, beechnuts, seeds and grain; the rest includes insects, caterpillars and occasionally eggs or nestlings. One jay may cache several thousand acorns in a season.",
+  "habitat": "Blue jays live in mixed and deciduous forests, especially near oaks and beeches, and are common in suburbs, parks and gardens with trees and feeders. They have expanded west into the northern Great Plains.",
+  "conservation": "No. The blue jay is Least Concern on the IUCN Red List and common over its range. Numbers have dipped slightly since the 1960s, and blue jays were hit hard by West Nile virus in the early 2000s but remain widespread."
+ },
+ "funFacts": [
+  "Blue jay feathers are not blue; the color comes from light scattering in the feather structure.",
+  "Blue jays imitate the screams of red-shouldered and red-tailed hawks.",
+  "By burying and forgetting acorns, blue jays helped oaks spread north after the last ice age.",
+  "A blue jay can carry several acorns at once in its throat pouch and bill.",
+  "The Toronto Blue Jays baseball team is named after the bird."
+ ],
+ "relatedAnimals": [
+  "american-crow",
+  "northern-cardinal",
+  "american-robin",
+  "eurasian-magpie",
+  "common-raven"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are blue jays aggressive?",
+   "answer": "Blue jays can be bold and noisy at feeders and will chase other birds away. They also mob hawks and owls to drive them off. Reports of them destroying nests are true but rare; eggs and nestlings make up a tiny share of their diet."
+  },
+  {
+   "question": "Why are blue jays blue?",
+   "answer": "Blue jay feathers contain brown melanin pigment, not blue pigment. The blue appears because tiny air pockets in the feather barbs scatter blue light. If a feather is crushed, the blue disappears."
+  },
+  {
+   "question": "Do blue jays migrate?",
+   "answer": "Some do. Large flocks of blue jays migrate along the Great Lakes and Atlantic coast each spring and autumn, but many stay in their home range all year. The same bird may migrate in some years and not others."
+  },
+  {
+   "question": "What do blue jays eat at feeders?",
+   "answer": "Blue jays love peanuts in the shell, sunflower seeds and suet. They often carry peanuts away to bury them for later rather than eating them at the feeder."
+  }
+ ],
+ "meta": {
+  "title": "Blue Jay Facts: Lifespan, Size, Diet & Behavior",
+  "description": "Blue jays live 5–7 years in the wild (record 26+), weigh 70–100 g and are 25–30 cm long. Diet, acorn caching, hawk mimicry and more facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blue_jay"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Cyanocitta%20cristata&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Cyanocitta_cristata/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Cyanocitta_cristata"
+   }
+  ],
+  "reviewed": "2026-12-10"
+ }
+}

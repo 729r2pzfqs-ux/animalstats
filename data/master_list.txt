@@ -98,6 +98,24 @@ house-mouse | House Mouse | Mus musculus | mouse
 brown-rat | Brown Rat | Rattus norvegicus | rat, norway rat
 naked-mole-rat | Naked Mole-Rat | Heterocephalus glaber |
 vampire-bat | Common Vampire Bat | Desmodus rotundus | bat
+ferret | Ferret | Mustela furo | domestic ferret, pet ferret
+chinchilla | Chinchilla | Chinchilla lanigera | long-tailed chinchilla, pet chinchilla
+gerbil | Gerbil | Meriones unguiculatus | mongolian gerbil, pet gerbil, desert rat
+sugar-glider | Sugar Glider | Petaurus breviceps | sugar glider, glider
+virginia-opossum | Virginia Opossum | Didelphis virginiana | opossum, possum, north american opossum
+groundhog | Groundhog | Marmota monax | woodchuck, whistle-pig, land beaver
+eastern-chipmunk | Eastern Chipmunk | Tamias striatus | chipmunk
+north-american-river-otter | North American River Otter | Lontra canadensis | river otter, otter, northern river otter
+eurasian-lynx | Eurasian Lynx | Lynx lynx | lynx, european lynx
+caracal | Caracal | Caracal caracal | desert lynx, persian lynx
+serval | Serval | Leptailurus serval | serval cat, african serval
+ocelot | Ocelot | Leopardus pardalis | dwarf leopard
+clouded-leopard | Clouded Leopard | Neofelis nebulosa | mainland clouded leopard
+quokka | Quokka | Setonix brachyurus | short-tailed scrub wallaby
+pygmy-hippopotamus | Pygmy Hippopotamus | Choeropsis liberiensis | pygmy hippo, moo deng
+fin-whale | Fin Whale | Balaenoptera physalus | finback whale, razorback, greyhound of the sea
+gray-whale | Gray Whale | Eschrichtius robustus | grey whale, california gray whale
+dugong | Dugong | Dugong dugon | sea cow, sea pig
 [birds]
 chicken | Chicken | Gallus gallus | hen, rooster
 bald-eagle | Bald Eagle | Haliaeetus leucocephalus | eagle
@@ -132,6 +150,14 @@ common-swift | Common Swift | Apus apus | swift
 kiwi | North Island Brown Kiwi | Apteryx mantelli | kiwi
 toco-toucan | Toco Toucan | Ramphastos toco | toucan
 atlantic-puffin | Atlantic Puffin | Fratercula arctica | puffin
+domestic-canary | Canary | Serinus canaria | domestic canary, pet canary, atlantic canary
+rosy-faced-lovebird | Rosy-faced Lovebird | Agapornis roseicollis | lovebird, peach-faced lovebird
+sulphur-crested-cockatoo | Sulphur-crested Cockatoo | Cacatua galerita | cockatoo, white cockatoo
+eurasian-magpie | Eurasian Magpie | Pica pica | magpie, european magpie, common magpie
+king-penguin | King Penguin | Aptenodytes patagonicus | penguin
+osprey | Osprey | Pandion haliaetus | fish hawk, sea hawk, fish eagle
+brown-pelican | Brown Pelican | Pelecanus occidentalis | pelican
+blue-jay | Blue Jay | Cyanocitta cristata | jay, bluejay
 [reptiles]
 green-sea-turtle | Green Sea Turtle | Chelonia mydas | turtle, sea turtle
 leatherback-sea-turtle | Leatherback Sea Turtle | Dermochelys coriacea | leatherback, sea turtle
@@ -157,6 +183,9 @@ leopard-gecko | Leopard Gecko | Eublepharis macularius | gecko
 veiled-chameleon | Veiled Chameleon | Chamaeleo calyptratus | chameleon
 gila-monster | Gila Monster | Heloderma suspectum |
 tuatara | Tuatara | Sphenodon punctatus |
+corn-snake | Corn Snake | Pantherophis guttatus | red rat snake, pet snake
+crested-gecko | Crested Gecko | Correlophus ciliatus | eyelash gecko, crestie
+russian-tortoise | Russian Tortoise | Testudo horsfieldii | horsfield's tortoise, central asian tortoise, steppe tortoise
 [amphibians]
 american-bullfrog | American Bullfrog | Lithobates catesbeianus | frog, bullfrog
 red-eyed-tree-frog | Red-Eyed Tree Frog | Agalychnis callidryas | tree frog, frog
@@ -192,6 +221,7 @@ seahorse | Lined Seahorse | Hippocampus erectus | seahorse
 ocean-sunfish | Ocean Sunfish | Mola mola | mola
 beluga-sturgeon | Beluga Sturgeon | Huso huso | sturgeon
 largemouth-bass | Largemouth Bass | Micropterus salmoides | bass
+neon-tetra | Neon Tetra | Paracheirodon innesi | tetra, neon fish
 [invertebrates]
 monarch-butterfly | Monarch Butterfly | Danaus plexippus | butterfly
 luna-moth | Luna Moth | Actias luna | moth
@@ -219,3 +249,6 @@ immortal-jellyfish | Immortal Jellyfish | Turritopsis dohrnii |
 ocean-quahog | Ocean Quahog | Arctica islandica | quahog clam
 giant-clam | Giant Clam | Tridacna gigas | clam
 common-starfish | Common Starfish | Asterias rubens | starfish, sea star
+box-jellyfish | Box Jellyfish | Chironex fleckeri | sea wasp, australian box jellyfish
+leafcutter-ant | Leafcutter Ant | Atta cephalotes | leaf-cutter ant, leaf cutting ant, atta
+hercules-beetle | Hercules Beetle | Dynastes hercules | rhinoceros beetle, rhino beetle
