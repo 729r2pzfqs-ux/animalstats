@@ -1,0 +1,55 @@
+{
+  "slug": "hornet-vs-wasp",
+  "summary": "The main difference between a hornet and a wasp is size and color: hornets are wasps, but the European hornet is much larger, up to 35 mm, and brown and yellow, while common wasps, or yellowjackets, are about 12–20 mm and black and yellow. Hornets are usually calmer away from the nest and hunt at night as well as by day, while yellowjackets are the wasps that bother picnics.",
+  "differences": [
+    {
+      "title": "Size",
+      "text": "European hornet workers are about 18–25 mm long and queens reach 35 mm, making them the largest wasps in Europe and North America. Common wasp workers are only about 12–20 mm. Side by side, a hornet looks roughly twice as bulky as a yellowjacket."
+    },
+    {
+      "title": "Color",
+      "text": "Hornets are reddish-brown on the head and thorax with a yellow, brown-striped abdomen. Common wasps are bright black and yellow all over, with a black anchor-shaped mark on the face. The brown head and thorax are the quickest way to recognize a hornet."
+    },
+    {
+      "title": "Behavior and temper",
+      "text": "Common wasps are scavengers in late summer, crowding around sweet drinks, fruit and meat, and they defend their nests aggressively. European hornets mostly hunt other insects, ignore picnics and rarely sting unless their nest is disturbed."
+    },
+    {
+      "title": "Activity at night",
+      "text": "European hornets are among the few wasps that forage after dark and are often drawn to lit windows on warm nights. Common wasps are active only by day and return to the nest at dusk."
+    },
+    {
+      "title": "Nests and colony size",
+      "text": "Hornets nest in hollow trees, barns and wall cavities, and colonies peak at a few hundred workers. Common wasps often nest underground or in lofts, and a single colony can reach several thousand workers by late summer."
+    }
+  ],
+  "similarities": "Hornets and common wasps are both social wasps in the family Vespidae. Both build papery nests from chewed wood, have colonies that last only one year, and depend on a single queen that survives the winter alone. Both have smooth stingers and can sting repeatedly, and both are useful predators of garden pests.",
+  "howToTell": [
+    "Check the size: an insect over 25 mm long is very likely a hornet.",
+    "Look at the thorax: reddish-brown means hornet, black with yellow marks means common wasp.",
+    "Notice the time: a large wasp at a lit window at night is almost certainly a European hornet.",
+    "Watch the behavior: wasps crowding a soda can or jam jar are usually yellowjackets."
+  ],
+  "faq": [
+    {
+      "question": "Is a hornet a type of wasp?",
+      "answer": "Yes. All hornets are wasps, belonging to the genus Vespa within the wasp family Vespidae. The name hornet is used for these larger species, while smaller relatives such as yellowjackets are usually just called wasps."
+    },
+    {
+      "question": "Which sting hurts more, a hornet or a wasp?",
+      "answer": "Many people find hornet stings more painful because hornets inject more venom, and their venom contains a lot of acetylcholine. However, yellowjackets sting far more often because they are more defensive and more common around people."
+    },
+    {
+      "question": "Are hornets more aggressive than wasps?",
+      "answer": "No. European hornets are generally less aggressive than common wasps and rarely sting away from the nest. Yellowjackets are the more likely to sting, especially in late summer when they scavenge for sugar."
+    },
+    {
+      "question": "Is a yellow jacket a hornet or a wasp?",
+      "answer": "A yellowjacket is a wasp in the genera Vespula and Dolichovespula. The common wasp of Europe is a yellowjacket. The bald-faced hornet of North America is also technically a yellowjacket despite its name."
+    }
+  ],
+  "meta": {
+    "title": "Hornet vs Wasp: Size, Color, Sting & Behavior",
+    "description": "Hornets are bigger (up to 35 mm), brown and yellow, and calmer; common wasps are 12–20 mm, black and yellow, and sting more often. Full comparison."
+  }
+}

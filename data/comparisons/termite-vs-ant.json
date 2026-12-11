@@ -1,0 +1,55 @@
+{
+  "slug": "termite-vs-ant",
+  "summary": "The main difference between termites and ants is their body shape: termites have straight antennae, a thick waist with no pinch, and winged termites have four wings of equal length, while ants have elbowed antennae, a narrow pinched waist, and winged ants have front wings longer than the back ones. Termites eat wood and other plant fiber; most ants eat insects, seeds and sugary foods.",
+  "differences": [
+    {
+      "title": "Waist",
+      "text": "Ants have a very narrow waist, giving them a clear three-part body. Termites have a broad waist, so the thorax and abdomen join with no obvious pinch, making the body look straight-sided."
+    },
+    {
+      "title": "Antennae",
+      "text": "Termite antennae are straight and look like a string of tiny beads. Ant antennae are elbowed, bending sharply partway along."
+    },
+    {
+      "title": "Wings of swarmers",
+      "text": "Winged termites have four wings of equal size and shape, much longer than the body, which break off easily. Winged ants have larger front wings and smaller hind wings, and their wings are shorter relative to the body."
+    },
+    {
+      "title": "Color and appearance",
+      "text": "Termite workers are pale, soft and creamy white and avoid light. Most ant workers are darker, with a hard, shiny body, and forage in the open."
+    },
+    {
+      "title": "Diet and damage",
+      "text": "Termites eat cellulose in wood, paper and plant fiber and can damage buildings from the inside. Black garden ants eat insects, seeds and honeydew from aphids and do not eat wood; carpenter ants tunnel in wood but do not digest it."
+    }
+  ],
+  "similarities": "Termites and ants are both social insects that live in colonies with a queen, workers and soldiers, and both send out winged males and queens in swarms to start new colonies, often on warm days after rain. Despite this, they are not closely related: termites are relatives of cockroaches, while ants are related to bees and wasps.",
+  "howToTell": [
+    "Look for a pinched waist: present means ant, absent means termite.",
+    "Check the antennae: elbowed means ant, straight and beaded means termite.",
+    "Compare the wings: four equal wings mean termite; unequal wings mean ant.",
+    "Find shed wings indoors: piles of equal wings near windows suggest a termite swarm."
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between flying ants and termites?",
+      "answer": "Flying termites have straight antennae, a thick waist and four equal wings, usually twice the length of the body. Flying ants have elbowed antennae, a narrow waist and front wings clearly bigger than the hind wings."
+    },
+    {
+      "question": "Are termites a type of ant?",
+      "answer": "No. Termites are sometimes called white ants, but they are not ants. They are more closely related to cockroaches and are now classified in the same order, Blattodea. Ants belong to the order Hymenoptera with bees and wasps."
+    },
+    {
+      "question": "Do ants eat termites?",
+      "answer": "Yes. Many ants prey on termites, and some species specialize in raiding termite nests. Ants are among the most important natural enemies of termites, and the two often fight when their nests meet."
+    },
+    {
+      "question": "Which is worse in a house, termites or ants?",
+      "answer": "Termites are usually worse because they eat structural wood and can cause expensive damage unnoticed for years. Most household ants are a nuisance around food. Carpenter ants can damage damp wood, but more slowly than termites."
+    }
+  ],
+  "meta": {
+    "title": "Termite vs Ant: Waist, Antennae, Wings & Damage",
+    "description": "Termites have straight antennae, a thick waist and equal wings; ants have elbowed antennae, a pinched waist and unequal wings. How to tell them apart."
+  }
+}
