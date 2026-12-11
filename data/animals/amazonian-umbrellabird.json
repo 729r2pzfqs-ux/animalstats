@@ -1,0 +1,126 @@
+{
+ "slug": "amazonian-umbrellabird",
+ "commonName": "Amazonian Umbrellabird",
+ "scientificName": "Cephalopterus ornatus",
+ "alternateNames": [
+  "Umbrellabird",
+  "Umbrella bird"
+ ],
+ "nameSingular": "Amazonian umbrellabird",
+ "namePlural": "Amazonian umbrellabirds",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Passeriformes",
+  "family": "Cotingidae",
+  "genus": "Cephalopterus",
+  "species": "C. ornatus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 15,
+   "unit": "years",
+   "context": "estimated",
+   "display": "10–15 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 320,
+   "max": 570,
+   "unit": "g",
+   "context": "adults; males are larger",
+   "display": "320–570 g (11–20 oz)"
+  },
+  "height": {
+   "min": 41,
+   "max": 51,
+   "unit": "cm",
+   "label": "Length",
+   "display": "41–51 cm (16–20 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 26,
+   "max": 28,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "about 4 weeks"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Mainly fruit, especially palm fruits, plus large insects, lizards, frogs and other small animals taken in the canopy.",
+  "habitat": [
+   "Tropical rainforest",
+   "River islands",
+   "Forest edges"
+  ],
+  "range": "Amazon basin of Brazil, Peru, Ecuador, Colombia, Venezuela and Bolivia, and the eastern foothills of the Andes.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The Amazonian umbrellabird is a large black bird of the Amazon rainforest named for the umbrella-like crest that hangs over the male's bill. Males also have a long, feathered wattle on the throat, which they inflate when calling with a deep, booming note. It is one of the largest perching birds in South America. Umbrellabirds feed mostly on fruit, especially from palms, and often live near rivers and on river islands. Females are smaller, with a shorter crest and wattle.",
+ "answers": {
+  "lifespan": "Amazonian umbrellabirds are estimated to live around 10–15 years, but data on wild birds are very limited. They are rarely kept in zoos, so captive records are few. Large cotingas generally live longer than small songbirds.",
+  "weight": "Amazonian umbrellabirds weigh about 320–570 g (11–20 oz), with males much heavier than females. They are among the heaviest passerines, or perching birds, in South America, and their size makes them stand out among the smaller fruit-eating birds of the canopy.",
+  "size": "Amazonian umbrellabirds are 41–51 cm (16–20 in) long, with males larger than females. Males have a big, upright crest that flops forward over the bill and a feathered throat wattle up to about 10 cm long.",
+  "speed": null,
+  "gestation": "Amazonian umbrellabird eggs hatch in about 4 weeks. Females build a loose stick nest in a tree, lay a single egg and raise the chick alone. Breeding behavior in the wild is still poorly studied.",
+  "diet": "Amazonian umbrellabirds eat mainly fruit, especially palm fruits, which they swallow whole and later regurgitate the seeds. They also catch large insects, lizards, frogs and other small animals in the canopy.",
+  "habitat": "Amazonian umbrellabirds live in tropical rainforest, especially along rivers, on forested river islands and in forest edges. They are found in lowland Amazonia and the lower eastern slopes of the Andes.",
+  "conservation": "No. The Amazonian umbrellabird is Least Concern on the IUCN Red List thanks to its huge range, but its numbers are decreasing with deforestation. Two related umbrellabirds in Central America and Ecuador are more threatened."
+ },
+ "funFacts": [
+  "The male's crest can spread like an open umbrella over its head and bill.",
+  "Males gather at display sites called leks, where they boom to attract females.",
+  "Umbrellabirds are among the largest perching birds in South America.",
+  "The long throat wattle may help amplify the male's deep booming call.",
+  "Umbrellabirds help spread palm seeds through the rainforest."
+ ],
+ "relatedAnimals": [
+  "resplendent-quetzal",
+  "toco-toucan",
+  "scarlet-macaw",
+  "common-raven",
+  "peacock"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why is it called an umbrellabird?",
+   "answer": "The name comes from the male's large crest of feathers, which spreads forward over the head and bill like an open umbrella. When the bird displays, the crest becomes even larger and more striking."
+  },
+  {
+   "question": "Where do umbrellabirds live?",
+   "answer": "The Amazonian umbrellabird lives in rainforests across the Amazon basin and Andean foothills. Two other species live elsewhere: the bare-necked umbrellabird in Costa Rica and Panama, and the long-wattled umbrellabird in Colombia and Ecuador."
+  },
+  {
+   "question": "What sound does an umbrellabird make?",
+   "answer": "Male umbrellabirds make a deep, booming call, often compared to a distant bull or a low hoot. They lean forward, inflate the throat wattle and spread the crest while calling."
+  },
+  {
+   "question": "Are umbrellabirds endangered?",
+   "answer": "The Amazonian umbrellabird is Least Concern, but its numbers are falling because of forest loss. The bare-necked umbrellabird of Central America is Endangered, and the long-wattled umbrellabird is Vulnerable."
+  }
+ ],
+ "meta": {
+  "title": "Amazonian Umbrellabird Facts: Crest, Size & Diet",
+  "description": "Amazonian umbrellabirds weigh 320–570 g and grow 41–51 cm long, with a huge crest and throat wattle. Diet, booming call, habitat and status.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amazonian_umbrellabird"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Cephalopterus%20ornatus&searchType=species"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

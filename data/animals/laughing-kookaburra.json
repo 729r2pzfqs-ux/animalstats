@@ -1,0 +1,135 @@
+{
+ "slug": "laughing-kookaburra",
+ "commonName": "Laughing Kookaburra",
+ "scientificName": "Dacelo novaeguineae",
+ "alternateNames": [
+  "Kookaburra",
+  "Laughing jackass"
+ ],
+ "nameSingular": "laughing kookaburra",
+ "namePlural": "laughing kookaburras",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Coraciiformes",
+  "family": "Alcedinidae",
+  "genus": "Dacelo",
+  "species": "D. novaeguineae"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "in the wild; over 20 in captivity",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 300,
+   "max": 465,
+   "unit": "g",
+   "context": "adults",
+   "display": "300–465 g (11–16 oz)"
+  },
+  "height": {
+   "min": 39,
+   "max": 47,
+   "unit": "cm",
+   "label": "Length",
+   "display": "39–47 cm (15–19 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 24,
+   "max": 26,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "24–26 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Insects, worms, crustaceans, lizards, snakes, frogs, mice and small birds, caught by pouncing from a perch and beaten against a branch before swallowing.",
+  "habitat": [
+   "Eucalyptus forest",
+   "Woodland",
+   "Parks",
+   "Suburbs"
+  ],
+  "range": "Eastern Australia from Cape York to Victoria; introduced to southwestern Australia, Tasmania, Kangaroo Island and New Zealand.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The laughing kookaburra is a large Australian kingfisher famous for its loud call that sounds like hysterical human laughter. Family groups laugh together at dawn and dusk to mark territory. It is a stocky bird with a big head, a heavy bill, brown and cream plumage and a dark eye stripe. Unlike many kingfishers, it rarely eats fish, instead pouncing on insects, lizards, snakes and mice from a perch. Kookaburras live in family groups in which older young help raise chicks.",
+ "answers": {
+  "lifespan": "Laughing kookaburras live about 15–20 years in the wild, and over 20 years in captivity. Pairs often stay together for life and keep the same territory for many years, helped by grown offspring.",
+  "weight": "Laughing kookaburras weigh about 300–465 g (11–16 oz), making them among the heaviest kingfishers in the world. Females are usually slightly larger than males, and birds in the south of the range tend to be bigger than those in the north.",
+  "size": "Laughing kookaburras are 39–47 cm (15–19 in) long, with a large head and a strong bill about 8–10 cm long. They are cream below and brown on the back, with a dark brown stripe through each eye and blue flecks on the wings.",
+  "speed": null,
+  "gestation": "Laughing kookaburra eggs hatch after about 24–26 days. Pairs lay two or three white eggs in a tree hollow or a burrow dug into a termite nest. Older siblings from earlier broods help incubate and feed the chicks.",
+  "diet": "Laughing kookaburras eat insects, worms, crustaceans, lizards, snakes, frogs, mice and small birds. They wait on a perch, swoop down, then beat larger prey against a branch to kill and soften it before swallowing.",
+  "habitat": "Laughing kookaburras live in eucalyptus forests and open woodland and have adapted well to parks, farms and suburbs. They need trees with hollows for nesting and open ground for hunting.",
+  "conservation": "No. The laughing kookaburra is Least Concern on the IUCN Red List and is common in eastern Australia. It has been introduced to other areas, where it can prey on native lizards and birds."
+ },
+ "funFacts": [
+  "The kookaburra's laugh is one of the most recognizable bird calls in the world.",
+  "Kookaburra calls are often used in films set in jungles, though the birds live only in Australia and New Guinea.",
+  "Kookaburras are kingfishers but rarely eat fish, hunting mostly on land.",
+  "Young kookaburras sometimes kill a sibling in the nest when food is scarce.",
+  "A kookaburra was one of the mascots of the Sydney 2000 Olympics."
+ ],
+ "relatedAnimals": [
+  "toco-toucan",
+  "common-raven",
+  "koala",
+  "emu",
+  "budgerigar"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why do kookaburras laugh?",
+   "answer": "Kookaburras laugh to tell other kookaburras that a territory is occupied. Family members call together in a rising chorus, mostly at dawn and dusk, and neighboring groups answer. It is a territorial call, not an expression of amusement."
+  },
+  {
+   "question": "Do kookaburras eat snakes?",
+   "answer": "Yes. Laughing kookaburras eat small snakes, including venomous ones. They grab the snake behind the head, then fly up and drop it or beat it against a branch until it is dead."
+  },
+  {
+   "question": "Is it okay to feed kookaburras?",
+   "answer": "Feeding kookaburras mince or bread is discouraged because it lacks calcium and can cause bone problems in chicks. Kookaburras that get used to handouts may also snatch food from people's plates."
+  },
+  {
+   "question": "Are kookaburras kingfishers?",
+   "answer": "Yes. Kookaburras are tree kingfishers in the family Alcedinidae. The laughing kookaburra is one of the largest kingfishers in the world, but unlike many relatives it mainly hunts on land."
+  }
+ ],
+ "meta": {
+  "title": "Laughing Kookaburra Facts: Size, Call, Diet & Lifespan",
+  "description": "Laughing kookaburras weigh 300–465 g, grow 39–47 cm long and live 15–20 years. Why kookaburras laugh, what they eat and where they live in Australia.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Laughing_kookaburra"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Dacelo%20novaeguineae&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Dacelo_novaeguineae/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Dacelo_novaeguineae"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

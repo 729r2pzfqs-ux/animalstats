@@ -1,0 +1,128 @@
+{
+ "slug": "resplendent-quetzal",
+ "commonName": "Resplendent Quetzal",
+ "scientificName": "Pharomachrus mocinno",
+ "alternateNames": [
+  "Quetzal"
+ ],
+ "nameSingular": "resplendent quetzal",
+ "namePlural": "resplendent quetzals",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Trogoniformes",
+  "family": "Trogonidae",
+  "genus": "Pharomachrus",
+  "species": "P. mocinno"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 20,
+   "unit": "years",
+   "context": "rough estimate; little data",
+   "display": "uncertain, perhaps 10–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 180,
+   "max": 225,
+   "unit": "g",
+   "context": "adults",
+   "display": "180–225 g (6–8 oz)"
+  },
+  "height": {
+   "min": 36,
+   "max": 40,
+   "unit": "cm",
+   "label": "Length",
+   "display": "36–40 cm (14–16 in), plus male tail streamers up to 65 cm"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 17,
+   "max": 19,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "17–19 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Mainly fruits of the laurel family, especially wild avocados swallowed whole; also insects, small frogs, lizards and snails, especially for chicks.",
+  "habitat": [
+   "Cloud forest",
+   "Montane forest"
+  ],
+  "range": "Cloud forests of southern Mexico and Central America, from Chiapas through Guatemala, Honduras and Costa Rica to western Panama.",
+  "conservationStatus": "Near Threatened",
+  "iucnCategory": "NT",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The resplendent quetzal is one of the world's most spectacular birds, with iridescent green plumage, a crimson belly and, in males, twin tail streamers up to about 65 cm long. It lives in cloud forests from southern Mexico to Panama and feeds mostly on wild avocados and related fruits, swallowing them whole. The quetzal was sacred to the Maya and Aztecs, is the national bird of Guatemala and gives its name to the Guatemalan currency.",
+ "answers": {
+  "lifespan": "The lifespan of wild resplendent quetzals is not well known; estimates of roughly 10–20 years are based on related birds. They rarely survive in captivity, which is why few zoos have ever kept them. Many eggs and chicks are lost to predators.",
+  "weight": "Resplendent quetzals weigh about 180–225 g (6–8 oz), about the weight of a small pigeon. Males and females are similar in body weight, although males look larger because of their long tail streamers.",
+  "size": "Resplendent quetzals are 36–40 cm (14–16 in) long without the streamers. Breeding males grow two green tail streamers up to about 65 cm (26 in), making them about 1 m long in total.",
+  "speed": null,
+  "gestation": "Resplendent quetzal eggs hatch after 17–19 days. Pairs dig nest holes in rotting tree trunks and lay two pale blue eggs. Both parents incubate, and the male's long tail often sticks out of the hole.",
+  "diet": "Resplendent quetzals eat mainly fruit, especially wild avocados and other laurel-family fruits, which they pluck in flight and swallow whole before regurgitating the stone. Chicks are fed insects, frogs, lizards and snails.",
+  "habitat": "Resplendent quetzals live in humid, moss-covered cloud forests between about 1,200 and 3,000 m. They move up and down the mountains with the fruiting seasons of their favorite trees, and need old trees with rotting trunks for nesting.",
+  "conservation": "The resplendent quetzal is listed as Near Threatened on the IUCN Red List. Clearing of cloud forest for farming and pasture is the main threat, and its numbers are decreasing in many areas."
+ },
+ "funFacts": [
+  "The quetzal is Guatemala's national bird, and the country's currency is called the quetzal.",
+  "Maya and Aztec rulers wore quetzal tail feathers, and killing the bird was forbidden.",
+  "Quetzals help plant wild avocado trees by spreading the seeds.",
+  "A legend says the quetzal does not sing in captivity and dies if caged.",
+  "The male's tail streamers are actually long upper tail covert feathers, not true tail feathers."
+ ],
+ "relatedAnimals": [
+  "toco-toucan",
+  "scarlet-macaw",
+  "hummingbird",
+  "peacock",
+  "amazonian-umbrellabird"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Where can you see a resplendent quetzal?",
+   "answer": "Costa Rica's Monteverde and San Gerardo de Dota are among the best places, especially from March to June during nesting. Quetzals are also seen in the cloud forests of Guatemala, Honduras and Panama's Boquete region."
+  },
+  {
+   "question": "Why is the quetzal important to Guatemala?",
+   "answer": "The quetzal is Guatemala's national symbol and appears on its flag and coat of arms. The national currency has been called the quetzal since 1925, reflecting the bird's sacred status in Maya culture."
+  },
+  {
+   "question": "Is the resplendent quetzal endangered?",
+   "answer": "It is listed as Near Threatened, one step below Vulnerable. Loss of cloud forest is the main threat. Reserves such as Monteverde and Sierra de las Minas protect important populations."
+  },
+  {
+   "question": "What does a quetzal eat?",
+   "answer": "Quetzals mainly eat small wild avocados and other fruits of the laurel family, swallowing them whole and regurgitating the seeds. They also eat insects, frogs and lizards, which are especially important for chicks."
+  }
+ ],
+ "meta": {
+  "title": "Resplendent Quetzal Facts: Size, Tail, Diet & Habitat",
+  "description": "Resplendent quetzals weigh 180–225 g and males grow 65 cm tail streamers. Lifespan, avocado diet, cloud forest habitat and why it is Guatemala's symbol.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Resplendent_quetzal"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Pharomachrus%20mocinno&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Pharomachrus_mocinno/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

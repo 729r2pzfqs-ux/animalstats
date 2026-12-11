@@ -1,0 +1,127 @@
+{
+ "slug": "indri",
+ "commonName": "Indri",
+ "scientificName": "Indri indri",
+ "alternateNames": [
+  "Babakoto"
+ ],
+ "nameSingular": "indri",
+ "namePlural": "indris",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Primates",
+  "family": "Indriidae",
+  "genus": "Indri",
+  "species": "I. indri"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "estimated; never successfully kept long in captivity",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 6,
+   "max": 9.5,
+   "unit": "kg",
+   "context": "adults",
+   "display": "6–9.5 kg (13–21 lb)"
+  },
+  "height": {
+   "min": 64,
+   "max": 72,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "64–72 cm (25–28 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 120,
+   "max": 150,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 4–5 months"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Young leaves, plus seeds, fruits and flowers from many rainforest trees; indris also eat soil, possibly to neutralize plant toxins.",
+  "habitat": [
+   "Tropical rainforest"
+  ],
+  "range": "Eastern rainforests of Madagascar, from the Anosibe An'ala area north to the Marojejy massif.",
+  "conservationStatus": "Critically Endangered",
+  "iucnCategory": "CR",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The indri is the largest living lemur, a black-and-white tree dweller of Madagascar's eastern rainforests. It has a teddy-bear face, long legs and almost no tail. Indris are famous for their loud, haunting songs, which family groups sing together every morning and can be heard about 2 km away. They live in small family groups, leap between tree trunks and never survive long in captivity. Logging and hunting have made the indri Critically Endangered.",
+ "answers": {
+  "lifespan": "Indris are thought to live about 15–20 years in the wild. Females give birth only every two to three years, so populations recover slowly. No zoo has successfully kept indris long term, so captive lifespans are unknown.",
+  "weight": "Adult indris weigh about 6–9.5 kg (13–21 lb), making them the heaviest living lemurs. Females are often slightly larger than males and are dominant in the group, as in many lemurs.",
+  "size": "Indris are 64–72 cm (25–28 in) long, with a stub tail of only about 5 cm, unusual for a lemur. Standing upright they reach about 1.2 m. The fur is black and white in varying patterns.",
+  "speed": null,
+  "gestation": "Indri pregnancy lasts about 4–5 months. Females give birth to a single baby every two to three years, usually in May or June. The baby clings to its mother's belly at first and later rides on her back.",
+  "diet": "Indris eat mostly young leaves, plus seeds, fruits and flowers from dozens of tree species. They sometimes come to the ground to eat soil, which may help neutralize toxins in leaves or supply minerals.",
+  "habitat": "Indris live in lowland and mountain rainforest in eastern Madagascar, up to about 1,800 m. They need large, connected forest and spend almost all their time in the trees, clinging upright to trunks.",
+  "conservation": "Yes. The indri is listed as Critically Endangered on the IUCN Red List. Slash-and-burn farming, logging, mining and hunting have shrunk its forest, and its slow breeding makes recovery difficult."
+ },
+ "funFacts": [
+  "Indri songs can carry for about 2 km through the rainforest.",
+  "Singing indris coordinate their notes, and young indris show a rhythm unusual among non-human animals.",
+  "Indris can leap about 10 m between tree trunks.",
+  "In Malagasy legend, the indri is an ancestor of people, and hunting it was taboo.",
+  "The indri is the largest lemur alive today; extinct lemurs were as big as gorillas."
+ ],
+ "relatedAnimals": [
+  "ring-tailed-lemur",
+  "chimpanzee",
+  "bonobo",
+  "orangutan",
+  "bald-uakari"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why are indris endangered?",
+   "answer": "Indri forests are being cleared for farming, charcoal, logging and mining, and in some areas indris are hunted despite traditional taboos. They breed slowly and cannot be kept in zoos, so protecting forests is essential."
+  },
+  {
+   "question": "Why do indris sing?",
+   "answer": "Indri families sing to mark their territory and keep in touch with neighbors and their own group. Songs often start in the morning, with family members joining in a chorus of wails and howls."
+  },
+  {
+   "question": "Where can you see indris?",
+   "answer": "The easiest place to see indris is Andasibe-Mantadia National Park and the nearby Analamazaotra reserve in eastern Madagascar, a few hours from the capital. Guides lead visitors to habituated family groups."
+  },
+  {
+   "question": "What is the largest lemur?",
+   "answer": "The indri is the largest living lemur, weighing up to about 9.5 kg. The diademed sifaka is similar in weight. Some extinct giant lemurs of Madagascar weighed more than 150 kg."
+  }
+ ],
+ "meta": {
+  "title": "Indri Facts: The Largest Lemur, Song, Size & Diet",
+  "description": "Indris weigh 6–9.5 kg, are the largest living lemurs and live about 15–20 years. Their songs carry about 2 km. Diet, habitat and why they are endangered.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Indri"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Indri%20indri&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Indri_indri/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

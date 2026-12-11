@@ -1,0 +1,135 @@
+{
+ "slug": "american-cockroach",
+ "commonName": "American Cockroach",
+ "scientificName": "Periplaneta americana",
+ "alternateNames": [
+  "Palmetto bug",
+  "Water bug",
+  "Cockroach"
+ ],
+ "nameSingular": "American cockroach",
+ "namePlural": "American cockroaches",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Blattodea",
+  "family": "Blattidae",
+  "genus": "Periplaneta",
+  "species": "P. americana"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 1,
+   "max": 2,
+   "unit": "years",
+   "context": "as an adult; about 2–3 years including nymph stages",
+   "display": "1–2 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 0.8,
+   "max": 1.5,
+   "unit": "g",
+   "context": "adults",
+   "display": "0.8–1.5 g (0.03–0.05 oz)"
+  },
+  "height": {
+   "min": 29,
+   "max": 53,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "29–53 mm (1.1–2.1 in)"
+  },
+  "speed": {
+   "min": 5.4,
+   "max": 5.4,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "about 1.5 m per second",
+   "display": "5.4 km/h (3.4 mph)"
+  },
+  "gestationPeriod": {
+   "min": 24,
+   "max": 38,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 24–38 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Almost anything organic: food scraps, crumbs, decaying plants, dead insects, paper, glue, hair and leather, plus water every few days.",
+  "habitat": [
+   "Sewers",
+   "Basements",
+   "Steam tunnels",
+   "Buildings"
+  ],
+  "range": "Native to tropical Africa; spread worldwide by ships and now common in warm cities, sewers and buildings on every inhabited continent.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The American cockroach is the largest common house cockroach, a reddish-brown insect up to about 5 cm long with a pale band behind the head. Despite its name it came from Africa, reaching the Americas on ships by the 1600s. It thrives in warm, damp places such as sewers, basements, boiler rooms and restaurants, and is often called a palmetto bug or water bug in the southern US. It is one of the fastest-running insects and can glide or fly short distances in warm weather.",
+ "answers": {
+  "lifespan": "American cockroaches live about 1–2 years as adults, and 2–3 years in total including the nymph stages. Females produce egg cases throughout adult life. Warmth speeds development, while cool conditions slow it.",
+  "weight": "An adult American cockroach weighs about 0.8–1.5 g (0.03–0.05 oz). It is the heaviest of the common indoor cockroaches, several times heavier than the German cockroach, and adult females, which carry egg cases, are usually a little heavier than males.",
+  "size": "Adult American cockroaches are 29–53 mm (1.1–2.1 in) long, making them the largest common pest cockroach. They are shiny reddish-brown, with a yellowish band around the shield behind the head and long antennae.",
+  "speed": "American cockroaches can run about 1.5 m per second, or about 5.4 km/h (3.4 mph). For their size that is among the fastest of any running insect, roughly 50 body lengths every second.",
+  "gestation": "American cockroach eggs develop for about 24–38 days inside a hard, purse-shaped case holding about 14–16 eggs. Females drop or glue the cases in hidden spots and can produce one every week or so. Nymphs take months to mature.",
+  "diet": "American cockroaches eat almost anything: food waste, crumbs, decaying plants, dead insects, paper, glue, soap, hair and leather. They need water often and can survive weeks without food but only days without water.",
+  "habitat": "American cockroaches live in warm, damp places: sewers, drains, steam tunnels, basements, boiler rooms, restaurants and food stores. In the southern US they also live outdoors in trees, mulch and palm fronds.",
+  "conservation": "No. The American cockroach has not been evaluated by the IUCN and is abundant worldwide. It is a pest that contaminates food, triggers allergies and asthma and can carry bacteria such as Salmonella on its body."
+ },
+ "funFacts": [
+  "American cockroaches can run about 50 body lengths every second.",
+  "A headless cockroach can live for days because it breathes through holes in its body.",
+  "Despite the name, American cockroaches originally came from tropical Africa, not America.",
+  "In the southern US they are often called palmetto bugs.",
+  "Cockroach allergens are a major trigger of asthma in city homes."
+ ],
+ "relatedAnimals": [
+  "german-cockroach",
+  "house-centipede",
+  "eastern-subterranean-termite",
+  "housefly",
+  "house-cricket"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Can American cockroaches fly?",
+   "answer": "Yes. Adult American cockroaches have full wings and can fly short distances or glide, especially in hot weather above about 29 °C. Most of the time they run rather than fly."
+  },
+  {
+   "question": "What is the difference between an American cockroach and a German cockroach?",
+   "answer": "American cockroaches are about 4 cm long, reddish-brown and live mostly in sewers, basements and drains. German cockroaches are about 1.3 cm, light brown with two dark stripes behind the head, and live in kitchens and bathrooms."
+  },
+  {
+   "question": "Are American cockroaches dangerous?",
+   "answer": "They do not bite people in normal circumstances, but they can spread bacteria to food and surfaces and their droppings and shed skins trigger allergies and asthma. They are mainly a hygiene problem."
+  },
+  {
+   "question": "Why are American cockroaches in my house?",
+   "answer": "They usually come in from sewers, drains, crawl spaces or outdoors, looking for food, water and warmth. Sealing gaps, fixing leaks, covering drains and keeping food sealed reduces them."
+  }
+ ],
+ "meta": {
+  "title": "American Cockroach Facts: Size, Lifespan & Speed",
+  "description": "American cockroaches grow 29–53 mm long, live 1–2 years as adults and run 1.5 m per second. Can they fly? Diet, eggs and German vs American roaches.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/American_cockroach"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Periplaneta_americana/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "slug": "bed-bug",
+ "commonName": "Bed Bug",
+ "scientificName": "Cimex lectularius",
+ "alternateNames": [
+  "Bedbug",
+  "Common bed bug"
+ ],
+ "nameSingular": "bed bug",
+ "namePlural": "bed bugs",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Hemiptera",
+  "family": "Cimicidae",
+  "genus": "Cimex",
+  "species": "C. lectularius"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 4,
+   "max": 12,
+   "unit": "months",
+   "context": "as an adult; longer in cool conditions",
+   "display": "4–12 months"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 4,
+   "max": 7,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "4–7 mm (0.16–0.28 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 6,
+   "max": 10,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 6–10 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Blood only, almost always from people, taken at night in a feed lasting 3–10 minutes; bats, birds and pets are fed on occasionally.",
+  "habitat": [
+   "Homes",
+   "Hotels",
+   "Mattresses",
+   "Furniture"
+  ],
+  "range": "Worldwide in human buildings, especially beds, hotels, apartments and dormitories; originally a parasite of bats in caves.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Increasing"
+ },
+ "description": "The bed bug is a small, flat, reddish-brown insect that feeds on human blood, usually at night while people sleep. Adults are about the size of an apple seed and hide in mattress seams, bed frames, furniture and cracks near beds. Bed bugs do not fly or jump but spread easily in luggage, furniture and clothing. Nearly eliminated in rich countries after the 1950s, they have returned worldwide since the late 1990s, helped by travel and insecticide resistance.",
+ "answers": {
+  "lifespan": "Adult bed bugs usually live about 4–12 months, and longer in cool rooms. They can survive several months without a meal, and some have lived more than a year without feeding in cool conditions, which is why empty rooms can stay infested.",
+  "weight": null,
+  "size": "Adult bed bugs are 4–7 mm (0.16–0.28 in) long, about the size of an apple seed. Unfed bugs are flat and brown; after feeding they swell and turn reddish. Nymphs are smaller and pale, and eggs are about 1 mm long and white.",
+  "speed": null,
+  "gestation": "Bed bug eggs hatch in about 6–10 days at room temperature. A female lays around one to seven eggs a day and hundreds in her lifetime. Nymphs need a blood meal before each of their five molts and reach adulthood in about five weeks.",
+  "diet": "Bed bugs feed only on blood, almost always from people. They usually feed at night, piercing the skin and drinking for 3–10 minutes, then return to hiding. They can survive long periods between meals.",
+  "habitat": "Bed bugs live wherever people sleep: beds, sofas, hotels, apartments, dormitories, shelters and public transport. They hide in mattress seams, box springs, headboards, furniture joints, outlets and wall cracks, usually within a few meters of a bed.",
+  "conservation": "No. The bed bug has not been assessed by the IUCN and is a widespread pest. Infestations have increased worldwide since the late 1990s, driven by international travel and resistance to common insecticides."
+ },
+ "funFacts": [
+  "Bed bugs are thought to have switched from bats to humans when people lived in caves.",
+  "A bed bug can drink several times its own weight in blood in one feeding.",
+  "Bed bugs are attracted to the carbon dioxide and body heat of sleeping people.",
+  "Trained dogs can sniff out bed bugs in hotels and homes.",
+  "Heating a room or items above about 50 °C kills bed bugs and their eggs."
+ ],
+ "relatedAnimals": [
+  "cat-flea",
+  "deer-tick",
+  "mosquito",
+  "american-cockroach",
+  "housefly"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do bed bugs spread disease?",
+   "answer": "Bed bugs are not known to spread disease to people. Their bites can cause itchy welts, allergic reactions and skin infections from scratching, and infestations often cause anxiety and sleep loss."
+  },
+  {
+   "question": "How do you know if you have bed bugs?",
+   "answer": "Look for small rust-colored or black spots on sheets and mattress seams, shed skins, tiny white eggs and live bugs. Itchy bites in lines or clusters after sleeping are another sign, though some people do not react to bites."
+  },
+  {
+   "question": "Can bed bugs fly or jump?",
+   "answer": "No. Bed bugs have no working wings and cannot jump. They crawl, fairly quickly, and spread mainly by hitchhiking in luggage, clothing, used furniture and bags."
+  },
+  {
+   "question": "What is the difference between bed bugs and fleas?",
+   "answer": "Bed bugs are flat, oval and do not jump, live in beds and furniture and feed mostly on people. Fleas are narrow, jump well, live on pets and bite mostly around ankles. Flea bites are usually on legs, bed bug bites on exposed skin while asleep."
+  }
+ ],
+ "meta": {
+  "title": "Bed Bug Facts: Size, Lifespan, Bites & Eggs",
+  "description": "Bed bugs are 4–7 mm long, live 4–12 months and can survive months without feeding. What they eat, eggs, signs of bed bugs and bed bug vs flea.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cimex_lectularius"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q940337"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

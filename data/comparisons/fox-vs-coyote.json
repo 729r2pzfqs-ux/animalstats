@@ -1,0 +1,55 @@
+{
+  "slug": "fox-vs-coyote",
+  "summary": "The main difference between a fox and a coyote is size: coyotes weigh about 7–21 kg and stand 58–66 cm tall, roughly twice the size of a red fox at 3–11 kg. Red foxes have rusty-orange fur, black legs and a white-tipped tail, while coyotes are grey-brown with a black-tipped tail. Coyotes are more closely related to wolves and dogs than foxes are.",
+  "differences": [
+    {
+      "title": "Size",
+      "text": "Coyotes stand about 58–66 cm at the shoulder and weigh 7–21 kg, about the size of a medium dog. Red foxes stand 35–50 cm and weigh 3–11 kg, closer to a large house cat in height."
+    },
+    {
+      "title": "Color and tail",
+      "text": "Red foxes are bright rusty-orange with black lower legs, black-backed ears and a bushy tail with a white tip. Coyotes are grizzled grey, tan and brown with a black-tipped tail that they carry low."
+    },
+    {
+      "title": "Face and build",
+      "text": "Foxes have a narrow, pointed muzzle, a slender body and short legs relative to their bushy tail. Coyotes have longer legs, a broader head and a more dog-like build."
+    },
+    {
+      "title": "Family relationships",
+      "text": "Coyotes belong to the genus Canis with wolves, jackals and dogs, and can interbreed with them. Red foxes belong to the genus Vulpes and cannot interbreed with coyotes or dogs."
+    },
+    {
+      "title": "Diet and hunting",
+      "text": "Red foxes hunt mainly mice, voles, rabbits and birds, famously pouncing on rodents under snow. Coyotes take similar prey but also larger animals such as deer fawns, and sometimes hunt in pairs or family groups."
+    }
+  ],
+  "similarities": "Foxes and coyotes are both wild members of the dog family, Canidae, and are common in North America, including cities and suburbs. Both are adaptable omnivores that eat rodents, rabbits, fruit and human food waste, are mostly active at dawn, dusk and night, and raise pups in dens in spring.",
+  "howToTell": [
+    "Look at the size: dog-sized means coyote, cat-sized means fox.",
+    "Check the tail tip: white means red fox, black means coyote.",
+    "Look at the legs: black stockings point to a red fox.",
+    "Listen: coyotes yip and howl in groups; foxes give single screams and barks."
+  ],
+  "faq": [
+    {
+      "question": "Do coyotes kill foxes?",
+      "answer": "Yes. Coyotes often kill red foxes, mainly to remove competitors rather than to eat them. Where coyotes are common, foxes tend to live near houses or on the edges of coyote territories to avoid them."
+    },
+    {
+      "question": "Can a fox and a coyote breed?",
+      "answer": "No. Foxes and coyotes belong to different genera, Vulpes and Canis, and cannot produce offspring together. Coyotes can breed with wolves and domestic dogs, producing hybrids sometimes called coywolves and coydogs."
+    },
+    {
+      "question": "Which is more dangerous to pets, a fox or a coyote?",
+      "answer": "Coyotes pose a greater risk to small dogs and cats because they are larger and sometimes hunt in pairs. Foxes rarely attack cats or dogs, though they can take chickens and rabbits."
+    },
+    {
+      "question": "What sound does a coyote make compared with a fox?",
+      "answer": "Coyotes yip, bark and howl, often in excited group choruses at night. Red foxes make a single, high-pitched scream and short, hoarse barks, especially during the winter breeding season."
+    }
+  ],
+  "meta": {
+    "title": "Fox vs Coyote: Size, Color, Tail & Behavior Compared",
+    "description": "Coyotes weigh 7–21 kg with a black-tipped tail; red foxes weigh 3–11 kg, are rusty-orange and have a white tail tip. Full fox vs coyote comparison."
+  }
+}

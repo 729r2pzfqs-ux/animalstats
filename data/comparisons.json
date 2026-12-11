@@ -30,5 +30,15 @@
   {"slug": "octopus-vs-squid", "a": "common-octopus", "b": "giant-squid", "title": "Octopus vs Squid"},
   {"slug": "rat-vs-mouse", "a": "brown-rat", "b": "house-mouse", "title": "Rat vs Mouse"},
   {"slug": "sheep-vs-goat", "a": "sheep", "b": "goat", "title": "Sheep vs Goat"},
-  {"slug": "emu-vs-ostrich", "a": "emu", "b": "ostrich", "title": "Emu vs Ostrich"}
+  {"slug": "emu-vs-ostrich", "a": "emu", "b": "ostrich", "title": "Emu vs Ostrich"},
+  {"slug": "hornet-vs-wasp", "a": "european-hornet", "b": "common-wasp", "title": "Hornet vs Wasp"},
+  {"slug": "bobcat-vs-lynx", "a": "bobcat", "b": "canada-lynx", "title": "Bobcat vs Lynx"},
+  {"slug": "centipede-vs-millipede", "a": "house-centipede", "b": "american-giant-millipede", "title": "Centipede vs Millipede"},
+  {"slug": "fox-vs-coyote", "a": "red-fox", "b": "coyote", "title": "Fox vs Coyote"},
+  {"slug": "grasshopper-vs-cricket", "a": "differential-grasshopper", "b": "house-cricket", "title": "Grasshopper vs Cricket"},
+  {"slug": "termite-vs-ant", "a": "eastern-subterranean-termite", "b": "black-garden-ant", "title": "Termite vs Ant"},
+  {"slug": "gorilla-vs-bear", "a": "gorilla", "b": "grizzly-bear", "title": "Gorilla vs Bear"},
+  {"slug": "shrimp-vs-prawn", "a": "whiteleg-shrimp", "b": "giant-tiger-prawn", "title": "Shrimp vs Prawn"},
+  {"slug": "bumblebee-vs-honey-bee", "a": "bumblebee", "b": "honey-bee", "title": "Bumblebee vs Honey Bee"},
+  {"slug": "crayfish-vs-lobster", "a": "red-swamp-crayfish", "b": "american-lobster", "title": "Crayfish vs Lobster"}
 ]

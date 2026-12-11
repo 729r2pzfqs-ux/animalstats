@@ -1,0 +1,127 @@
+{
+ "slug": "blue-crab",
+ "commonName": "Blue Crab",
+ "scientificName": "Callinectes sapidus",
+ "alternateNames": [
+  "Atlantic blue crab",
+  "Chesapeake blue crab"
+ ],
+ "nameSingular": "blue crab",
+ "namePlural": "blue crabs",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Malacostraca",
+  "classSlug": "invertebrates",
+  "order": "Decapoda",
+  "family": "Portunidae",
+  "genus": "Callinectes",
+  "species": "C. sapidus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 1,
+   "max": 3,
+   "unit": "years",
+   "context": "most; a few reach 4–5 years",
+   "display": "1–3 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 0.4,
+   "max": 0.9,
+   "unit": "kg",
+   "context": "large adults",
+   "display": "0.4–0.9 kg (0.9–2 lb)"
+  },
+  "height": {
+   "min": 18,
+   "max": 23,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "18–23 cm (7–9 in) shell width"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 14,
+   "max": 17,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 2 weeks"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Clams, mussels, snails, worms, fish, smaller crabs, dead animals and plant matter; blue crabs are also cannibals that eat young crabs.",
+  "habitat": [
+   "Estuaries",
+   "Bays",
+   "Salt marshes",
+   "Coastal waters"
+  ],
+  "range": "Western Atlantic from Nova Scotia to Argentina, including the Gulf of Mexico; introduced to Europe and the Mediterranean.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The blue crab is the famous crab of Chesapeake Bay and the US Gulf and Atlantic coasts, named for the bright blue on its claws. Its last pair of legs is flattened into paddles, making it a fast, strong swimmer. Adults have a shell up to about 23 cm wide and live in estuaries, where females migrate to saltier water to release their eggs. Blue crabs support major fisheries for hard-shell and soft-shell crab and have recently become invasive in the Mediterranean.",
+ "answers": {
+  "lifespan": "Blue crabs usually live 1–3 years, though a few reach 4 or 5. They mature in 12–18 months. Females mate only once, during their final molt, while males can mate many times. Heavy fishing and predators mean most crabs die young.",
+  "weight": "Large adult blue crabs weigh about 0.4–0.9 kg (0.9–2 lb). Males, called jimmies, grow larger than females, called sooks. Most crabs caught commercially weigh well under 0.5 kg, and weight drops sharply right after a molt, when the new shell is still soft.",
+  "size": "Adult blue crabs have a shell 18–23 cm (7–9 in) wide from point to point, and the largest males exceed 23 cm. Males have bright blue claws; mature females have red tips on their claws.",
+  "speed": null,
+  "gestation": "Blue crab eggs hatch in about two weeks. A female carries 2–8 million orange to brown eggs in a spongy mass under her abdomen and releases the larvae near the mouth of the bay, where they drift in the ocean for about a month.",
+  "diet": "Blue crabs are omnivores and scavengers. They eat clams, oysters, mussels, snails, worms, fish, dead animals and plants, and they readily eat smaller blue crabs, especially freshly molted ones. Cannibalism is a major cause of death for young crabs.",
+  "habitat": "Blue crabs live in estuaries, bays, salt marshes and shallow coastal waters, from nearly fresh water to the open sea. Young crabs shelter in seagrass beds and marshes; mated females move to saltier water to spawn.",
+  "conservation": "No. The blue crab has not been assessed by the IUCN and is common, but Chesapeake Bay numbers have swung sharply, and fishing is tightly managed. In the Mediterranean it has become an invasive pest."
+ },
+ "funFacts": [
+  "The blue crab's scientific name means beautiful savory swimmer.",
+  "Soft-shell crabs are blue crabs caught just after molting, before the new shell hardens.",
+  "Blue crabs swim sideways using paddle-shaped back legs.",
+  "Females mate only once in their lives, yet can store sperm and spawn more than once.",
+  "In Italy and Tunisia, invasive blue crabs are now caught and sold to reduce damage to fisheries."
+ ],
+ "relatedAnimals": [
+  "american-lobster",
+  "japanese-spider-crab",
+  "caribbean-hermit-crab",
+  "red-swamp-crayfish",
+  "whiteleg-shrimp"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why are blue crabs blue?",
+   "answer": "Blue crab shells contain several pigments, and the blue color on the claws comes from a protein-bound pigment. When cooked, heat releases the red pigment astaxanthin, so blue crabs turn bright orange-red."
+  },
+  {
+   "question": "What is the difference between a male and female blue crab?",
+   "answer": "Males have a narrow, T-shaped abdomen, sometimes called the Washington Monument, and blue claw tips. Mature females have a wide, rounded abdomen, often compared to the Capitol dome, and red claw tips."
+  },
+  {
+   "question": "How long does it take a blue crab to grow?",
+   "answer": "Blue crabs grow by molting about 20 times and reach legal harvest size of around 13 cm in about 12–18 months in warm water. Growth stops in winter, when crabs bury in mud."
+  },
+  {
+   "question": "Can blue crabs live in fresh water?",
+   "answer": "Blue crabs tolerate very low salinity, and young crabs and males often move far up rivers into nearly fresh water. Females need salty water near the bay mouth or ocean to release their eggs."
+  }
+ ],
+ "meta": {
+  "title": "Blue Crab Facts: Size, Lifespan, Diet & Habitat",
+  "description": "Blue crabs live 1–3 years, grow a shell 18–23 cm wide and weigh up to 0.9 kg. Diet, eggs, molting, Chesapeake Bay habitat and male vs female.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Callinectes_sapidus"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Callinectes_sapidus/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

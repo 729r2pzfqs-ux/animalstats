@@ -1,0 +1,134 @@
+{
+ "slug": "zebrafish",
+ "commonName": "Zebrafish",
+ "scientificName": "Danio rerio",
+ "alternateNames": [
+  "Zebra danio"
+ ],
+ "nameSingular": "zebrafish",
+ "namePlural": "zebrafish",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Actinopterygii",
+  "classSlug": "fish",
+  "order": "Cypriniformes",
+  "family": "Danionidae",
+  "genus": "Danio",
+  "species": "D. rerio"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 3,
+   "unit": "years",
+   "context": "typical in aquariums; up to about 5",
+   "display": "2–3 years, up to 5"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 0.5,
+   "max": 1,
+   "unit": "g",
+   "context": "adults",
+   "display": "0.5–1 g (0.02–0.04 oz)"
+  },
+  "height": {
+   "min": 3,
+   "max": 4,
+   "unit": "cm",
+   "label": "Length",
+   "display": "3–4 cm (1.2–1.6 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 2,
+   "max": 3,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 2–3 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Small insects and their larvae, zooplankton, worms and algae in the wild; flakes and live or frozen foods in aquariums and labs.",
+  "habitat": [
+   "Streams",
+   "Rice paddies",
+   "Ponds",
+   "Floodplains"
+  ],
+  "range": "Shallow freshwaters of South Asia: India, Bangladesh, Nepal, Bhutan and Pakistan, especially the Ganges and Brahmaputra basins.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Unknown"
+ },
+ "description": "The zebrafish, or zebra danio, is a small striped minnow from South Asia that is both a popular aquarium fish and one of the most important animals in biology. Its embryos are transparent and develop outside the mother, so scientists can watch organs form in real time. Zebrafish can regrow damaged hearts, fins and spinal cords, which makes them valuable in medical research. Hardy and active, they are also a common beginner aquarium fish, including genetically modified glowing varieties.",
+ "answers": {
+  "lifespan": "Zebrafish usually live about 2–3 years in aquariums and laboratories, with some reaching about 5. In the wild they are thought to live around a year, because of predators and seasonal changes in their shallow habitats.",
+  "weight": "Adult zebrafish weigh about 0.5–1 g (0.02–0.04 oz). Females are heavier and rounder than males, especially when full of eggs, while males are slimmer and often show a more golden tint between the stripes.",
+  "size": "Zebrafish grow about 3–4 cm (1.2–1.6 in) long. They have five dark blue horizontal stripes along each side that extend onto the tail and anal fins, giving them their name. Long-finned and leopard-spotted forms are bred too.",
+  "speed": null,
+  "gestation": "Zebrafish eggs hatch in about 2–3 days at about 28 °C. A female can lay 100–200 or more eggs every few days. The transparent embryos develop a heartbeat within about 24 hours.",
+  "diet": "Zebrafish are omnivores that eat small insects and larvae, zooplankton, worms and algae in the wild. In aquariums and labs they eat flake food, pellets and live foods such as brine shrimp.",
+  "habitat": "Wild zebrafish live in shallow, slow-moving or still water such as streams, ponds, rice paddies, irrigation ditches and floodplain pools in South Asia, often with plants and silty bottoms. Monsoon floods connect these waters each year, and zebrafish spawn as the floodwaters rise.",
+  "conservation": "No. The zebrafish is Least Concern on the IUCN Red List and is common in South Asia. Millions are bred for aquariums and research, so wild collection is no longer needed."
+ },
+ "funFacts": [
+  "Zebrafish can regenerate parts of their heart, fins, retina and spinal cord.",
+  "About 70 percent of human genes have a counterpart in the zebrafish.",
+  "Zebrafish embryos are transparent, letting scientists watch organs develop.",
+  "GloFish, sold as pets, were first created from zebrafish with fluorescent protein genes.",
+  "Zebrafish have been to space, including studies aboard the International Space Station."
+ ],
+ "relatedAnimals": [
+  "neon-tetra",
+  "x-ray-tetra",
+  "guppy",
+  "goldfish",
+  "betta"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are zebrafish good for beginners?",
+   "answer": "Yes. Zebrafish are hardy, active and tolerate a range of temperatures and water conditions. They should be kept in groups of at least five in a tank with a lid, since they are fast swimmers and can jump."
+  },
+  {
+   "question": "Why are zebrafish used in research?",
+   "answer": "Zebrafish are small, cheap, breed quickly and share many genes with people. Their see-through embryos develop outside the body in days, and they can regrow damaged organs, making them ideal for studying development and disease."
+  },
+  {
+   "question": "What are GloFish?",
+   "answer": "GloFish are brightly colored fluorescent pet fish, first developed from zebrafish by adding genes for fluorescent proteins from jellyfish and corals. Other GloFish species such as tetras and barbs were developed later."
+  },
+  {
+   "question": "Can zebrafish live with other fish?",
+   "answer": "Zebrafish are peaceful and do well with other small, active fish such as tetras, rasboras and corydoras. They may nip the long fins of slow fish like bettas or guppies, especially if kept in small groups."
+  }
+ ],
+ "meta": {
+  "title": "Zebrafish Facts: Size, Lifespan, Care & Research",
+  "description": "Zebrafish grow 3–4 cm long, weigh under 1 g and live 2–3 years. Diet, habitat, why scientists use them, organ regrowth and zebrafish as pets.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zebrafish"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Danio%20rerio&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Danio_rerio/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Danio_rerio"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

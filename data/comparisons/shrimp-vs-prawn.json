@@ -1,0 +1,55 @@
+{
+  "slug": "shrimp-vs-prawn",
+  "summary": "The words shrimp and prawn overlap, and in shops the difference is mostly size and regional habit: prawn often means a large shrimp, especially in Britain and Australia. Biologically, true prawns (Dendrobranchiata) have branching gills and claws on three pairs of legs, and true shrimp (Caridea) have plate-like gills and claws on two pairs. The whiteleg shrimp and giant tiger prawn compared here are actually both penaeid prawns in the biological sense.",
+  "differences": [
+    {
+      "title": "Biology",
+      "text": "Scientists separate prawns, suborder Dendrobranchiata, from shrimp, infraorder Caridea. Prawns have branching gills and release eggs into the water. Shrimp have plate-like gills and females carry their eggs under the tail. Both commercial species here belong to the prawn family Penaeidae."
+    },
+    {
+      "title": "Body shape",
+      "text": "In caridean shrimp, the second body segment overlaps the segments in front and behind it, giving a sharp bend. In prawns each segment overlaps the one behind it, so the body is straighter. Prawns also tend to have longer legs."
+    },
+    {
+      "title": "Size",
+      "text": "Whiteleg shrimp reach about 15–23 cm and usually sell at 15–30 g. Giant tiger prawns reach 25–33 cm and over 100 g, and they are among the largest prawns sold for food."
+    },
+    {
+      "title": "Appearance and color",
+      "text": "Whiteleg shrimp are translucent grey-white and turn pink when cooked. Giant tiger prawns are dark with black and pale bands across the tail and turn bright red-orange with stripes when cooked."
+    },
+    {
+      "title": "Names in different countries",
+      "text": "In the United States, shrimp is used for almost everything. In the UK, Ireland, Australia and India, prawn is used for most medium and large species, and shrimp for small ones. The same whiteleg shrimp may be sold under either name."
+    }
+  ],
+  "similarities": "Shrimp and prawns are both decapod crustaceans with ten legs, a long muscular tail, long antennae and a shell they molt as they grow. Both live in fresh or salt water, eat small animals and organic debris, and are farmed and fished on a huge scale. In cooking, they can be used interchangeably and taste very similar.",
+  "howToTell": [
+    "In shops, size and local naming usually decide whether it is called shrimp or prawn.",
+    "Look at the side of the tail: an overlapping second segment means a caridean shrimp.",
+    "Count claws: claws on three pairs of legs suggest a prawn.",
+    "Dark bands across a big raw tail usually mean a tiger prawn."
+  ],
+  "faq": [
+    {
+      "question": "Are prawns just big shrimp?",
+      "answer": "In everyday language, often yes. Prawn is commonly used for larger shrimp, especially outside the US. Biologically, though, prawns and shrimp are different groups, and some small species are prawns while some large ones are shrimp."
+    },
+    {
+      "question": "Do shrimp and prawns taste different?",
+      "answer": "Not much. Taste depends more on species, diet, freshness and where they were raised than on whether they are shrimp or prawns. Many people find larger prawns slightly sweeter and meatier."
+    },
+    {
+      "question": "Is a tiger prawn a shrimp?",
+      "answer": "In US English, tiger prawns are usually called tiger shrimp or black tiger shrimp. Biologically, the giant tiger prawn is a penaeid prawn, the same family as the whiteleg shrimp sold in most supermarkets."
+    },
+    {
+      "question": "Which is healthier, shrimp or prawns?",
+      "answer": "They are nutritionally very similar: high in protein, low in fat, and rich in selenium, iodine and vitamin B12. Both contain dietary cholesterol. How they are farmed and cooked matters more than the name."
+    }
+  ],
+  "meta": {
+    "title": "Shrimp vs Prawn: The Real Difference Explained",
+    "description": "Prawns and shrimp differ in gills, claws and body shape, but in shops prawn often just means a big shrimp. Whiteleg shrimp vs giant tiger prawn compared."
+  }
+}

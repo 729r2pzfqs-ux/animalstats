@@ -1,0 +1,135 @@
+{
+ "slug": "turkey-vulture",
+ "commonName": "Turkey Vulture",
+ "scientificName": "Cathartes aura",
+ "alternateNames": [
+  "Turkey buzzard",
+  "Buzzard"
+ ],
+ "nameSingular": "turkey vulture",
+ "namePlural": "turkey vultures",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Cathartiformes",
+  "family": "Cathartidae",
+  "genus": "Cathartes",
+  "species": "C. aura"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 20,
+   "unit": "years",
+   "context": "typical in the wild; records exceed 20 years",
+   "display": "10–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 0.8,
+   "max": 2.3,
+   "unit": "kg",
+   "context": "adults",
+   "display": "0.8–2.3 kg (1.8–5 lb)"
+  },
+  "height": {
+   "min": 1.6,
+   "max": 1.8,
+   "unit": "m",
+   "label": "Wingspan",
+   "display": "1.6–1.8 m (5.3–6 ft)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 28,
+   "max": 41,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "28–41 days"
+  }
+ },
+ "ecology": {
+  "diet": "Scavenger",
+  "dietDetails": "Almost only carrion, from small rodents and roadkill to large mammals, found by smell; occasionally rotting fruit, vegetables or insects.",
+  "habitat": [
+   "Open country",
+   "Woodland",
+   "Farmland",
+   "Roadsides"
+  ],
+  "range": "From southern Canada through the United States, Mexico and Central America to the southern tip of South America.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Increasing"
+ },
+ "description": "The turkey vulture is the most widespread vulture in the Americas, a large dark bird with a small, bare red head and pale flight feathers. It soars for hours with wings held in a shallow V, rocking side to side, and finds carcasses by smell, unusually for a bird. Turkey vultures clean up dead animals, and strong stomach acid destroys most dangerous bacteria. They roost in groups, often on towers and dead trees, and northern birds migrate to Central and South America.",
+ "answers": {
+  "lifespan": "Turkey vultures usually live 10–20 years in the wild. The oldest known turkey vultures have lived more than 20 years. They have few natural predators as adults; collisions with vehicles and poisoning are common causes of death.",
+  "weight": "Turkey vultures weigh about 0.8–2.3 kg (1.8–5 lb). Despite their large wingspan they are light for their size, which lets them soar on weak air currents with very few wingbeats.",
+  "size": "Turkey vultures have a wingspan of 1.6–1.8 m (5.3–6 ft) and a body length of 62–81 cm. Adults have dark brown-black feathers, silvery flight feathers seen from below and a bare red head.",
+  "speed": null,
+  "gestation": "Turkey vulture eggs hatch in 28–41 days. Pairs lay one to three eggs without building a nest, on the floor of caves, hollow logs, rock ledges or old buildings. Both parents incubate and feed the chicks by regurgitation.",
+  "diet": "Turkey vultures eat carrion, from mice and roadkill to deer and livestock. They find carcasses by smell, detecting the gas ethyl mercaptan given off by decay, often under a forest canopy where other scavengers cannot see.",
+  "habitat": "Turkey vultures live in open and partly wooded country, farmland, roadsides, deserts and suburbs. They need open areas for foraging and sheltered roosting sites such as large trees, cliffs and towers.",
+  "conservation": "No. The turkey vulture is Least Concern on the IUCN Red List and its numbers are increasing. Lead poisoning from ammunition in carcasses and collisions with vehicles remain threats, and in the US the species is protected under the Migratory Bird Treaty Act."
+ },
+ "funFacts": [
+  "Turkey vultures can smell a carcass from more than 1.5 km away.",
+  "Gas companies once found pipeline leaks by watching where turkey vultures circled.",
+  "Turkey vultures urinate on their own legs to cool off, a behavior called urohidrosis.",
+  "When threatened, they vomit foul-smelling food to scare off predators.",
+  "Their bald heads stay clean while feeding inside carcasses."
+ ],
+ "relatedAnimals": [
+  "andean-condor",
+  "bald-eagle",
+  "red-tailed-hawk",
+  "common-raven",
+  "wild-turkey"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are turkey vultures dangerous?",
+   "answer": "No. Turkey vultures have weak feet and do not kill healthy animals or attack people or pets. They eat only dead animals and help prevent disease by cleaning up carcasses."
+  },
+  {
+   "question": "Why are turkey vultures bald?",
+   "answer": "A featherless head stays cleaner when a vulture feeds inside a carcass, and sunlight and air dry it out, helping to kill bacteria. Bare skin may also help vultures shed heat in hot weather."
+  },
+  {
+   "question": "What is the difference between a turkey vulture and a black vulture?",
+   "answer": "Turkey vultures have red heads, longer tails and two-toned wings, and they soar with a wobbly V. Black vultures have grey heads, short tails, white wingtips and flap more. Black vultures find food by sight and often follow turkey vultures."
+  },
+  {
+   "question": "Is a buzzard the same as a vulture?",
+   "answer": "In America, buzzard is a common nickname for turkey vultures. In Europe, buzzard means a hawk in the genus Buteo, such as the common buzzard, which is not a vulture at all."
+  }
+ ],
+ "meta": {
+  "title": "Turkey Vulture Facts: Wingspan, Smell, Lifespan & Diet",
+  "description": "Turkey vultures have a 1.6–1.8 m wingspan, weigh 0.8–2.3 kg and live 10–20 years. How they smell carrion, why they are bald and turkey vs black vulture.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Turkey_vulture"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Cathartes%20aura&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Cathartes_aura/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Cathartes_aura"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

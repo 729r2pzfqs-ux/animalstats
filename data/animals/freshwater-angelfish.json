@@ -1,0 +1,124 @@
+{
+ "slug": "freshwater-angelfish",
+ "commonName": "Freshwater Angelfish",
+ "scientificName": "Pterophyllum scalare",
+ "alternateNames": [
+  "Angelfish",
+  "Scalare"
+ ],
+ "nameSingular": "angelfish",
+ "namePlural": "angelfish",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Actinopterygii",
+  "classSlug": "fish",
+  "order": "Cichliformes",
+  "family": "Cichlidae",
+  "genus": "Pterophyllum",
+  "species": "P. scalare"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 12,
+   "unit": "years",
+   "context": "in aquariums with good care",
+   "display": "10–12 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 15,
+   "max": 15,
+   "unit": "cm",
+   "label": "Length",
+   "display": "about 15 cm (6 in) long and 20–25 cm (8–10 in) tall"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 2,
+   "max": 3,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 2–3 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Small fish, insect larvae and small crustaceans in the wild; in aquariums, flakes, pellets and live or frozen foods such as bloodworms and brine shrimp.",
+  "habitat": [
+   "Rivers",
+   "Floodplains",
+   "Flooded forest"
+  ],
+  "range": "The Amazon basin of Peru, Colombia and Brazil, plus rivers of the Guianas, in slow-moving, plant-rich water.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Unknown"
+ },
+ "description": "The freshwater angelfish is a tall, disc-shaped cichlid from the Amazon basin and one of the most popular aquarium fish in the world. Its long, triangular fins make it taller than it is long. Wild fish are silver with dark vertical bars that hide them among reeds and roots, while breeders have produced many colors and fin types. Angelfish form pairs that clean a flat surface, lay eggs and guard their young. They are peaceful with similar-sized fish but will eat small tetras.",
+ "answers": {
+  "lifespan": "Freshwater angelfish live about 10–12 years in aquariums with good water quality, enough space and a varied diet, and some live longer. Poor water and small tanks often shorten their lives to only a few years.",
+  "weight": null,
+  "size": "Freshwater angelfish grow to about 15 cm (6 in) long, but their tall fins make them about 20–25 cm (8–10 in) from fin tip to fin tip. They need a tall tank of at least about 110 liters for a small group.",
+  "speed": null,
+  "gestation": "Freshwater angelfish eggs hatch in about 2–3 days at around 27 °C. A pair cleans a leaf, rock or pipe and lays 100 to over 1,000 eggs. The parents fan the eggs and guard the wrigglers until they swim freely.",
+  "diet": "Freshwater angelfish are omnivores that eat small fish, insect larvae and small crustaceans in the wild. In aquariums they eat flakes, pellets and frozen or live foods such as bloodworms, brine shrimp and daphnia.",
+  "habitat": "Wild freshwater angelfish live in slow-moving, plant-rich rivers, floodplain lakes and flooded forests of the Amazon basin, among reeds, roots and submerged branches. The water is usually soft, warm and slightly acidic.",
+  "conservation": "No. The freshwater angelfish is Least Concern on the IUCN Red List and is widespread in the Amazon. Almost all angelfish in the aquarium trade are captive-bred, so collection has little effect on wild fish."
+ },
+ "funFacts": [
+  "Freshwater angelfish are cichlids, related to oscars and discus, not to marine angelfish.",
+  "Angelfish pairs often stay together and breed repeatedly.",
+  "Their vertical stripes help them blend in among reeds and roots.",
+  "Angelfish have been bred in captivity since the early 1900s.",
+  "Breeders have developed varieties such as koi, marble, black, platinum and veil-tail angelfish."
+ ],
+ "relatedAnimals": [
+  "neon-tetra",
+  "x-ray-tetra",
+  "betta",
+  "guppy",
+  "goldfish"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Can angelfish live with neon tetras?",
+   "answer": "Adult angelfish often eat neon tetras, which are small enough to swallow. If they are raised together from young the risk is lower, but many keepers choose larger tank mates such as rummy-nose tetras, corydoras or rasboras."
+  },
+  {
+   "question": "Are freshwater angelfish aggressive?",
+   "answer": "Angelfish are usually peaceful but become territorial when pairing and spawning. They may chase each other or tank mates and can nip long-finned fish. A larger tank with plants and hiding spaces reduces aggression."
+  },
+  {
+   "question": "How many angelfish should be kept together?",
+   "answer": "Angelfish can be kept alone, in a pair or in a group of five or more in a big tank. Groups of two or three often lead to bullying. A bonded pair is a popular choice for medium tanks."
+  },
+  {
+   "question": "What is the difference between freshwater and marine angelfish?",
+   "answer": "Freshwater angelfish are South American cichlids. Marine angelfish are unrelated reef fish in the family Pomacanthidae. They share a name because of their tall, colorful bodies and flowing fins."
+  }
+ ],
+ "meta": {
+  "title": "Freshwater Angelfish Facts: Lifespan, Size & Care",
+  "description": "Freshwater angelfish live 10–12 years, grow about 15 cm long and 20–25 cm tall. Diet, breeding, tank mates, aggression and Amazon habitat facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pterophyllum_scalare"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Pterophyllum%20scalare&searchType=species"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q827441"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

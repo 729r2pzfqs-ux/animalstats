@@ -1,0 +1,130 @@
+{
+ "slug": "common-nightingale",
+ "commonName": "Common Nightingale",
+ "scientificName": "Luscinia megarhynchos",
+ "alternateNames": [
+  "Nightingale",
+  "Rufous nightingale"
+ ],
+ "nameSingular": "nightingale",
+ "namePlural": "nightingales",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Passeriformes",
+  "family": "Muscicapidae",
+  "genus": "Luscinia",
+  "species": "L. megarhynchos"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 2,
+   "unit": "years",
+   "context": "typical in the wild; the record is nearly 11",
+   "display": "about 2 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 18,
+   "max": 27,
+   "unit": "g",
+   "context": "adults; heavier before migration",
+   "display": "18–27 g (0.6–1 oz)"
+  },
+  "height": {
+   "min": 15,
+   "max": 16.5,
+   "unit": "cm",
+   "label": "Length",
+   "display": "15–16.5 cm (6 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 13,
+   "max": 14,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "13–14 days"
+  }
+ },
+ "ecology": {
+  "diet": "Insectivore",
+  "dietDetails": "Beetles, ants, caterpillars, spiders, worms and other invertebrates taken from leaf litter, plus berries in late summer and autumn.",
+  "habitat": [
+   "Woodland",
+   "Thickets",
+   "Scrub"
+  ],
+  "range": "Breeds across Europe, North Africa, Turkey and Central Asia; winters in sub-Saharan Africa south of the Sahara.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The common nightingale is a plain brown songbird famous across Europe for its rich, powerful song, which males sing by night as well as by day. It is slightly larger than a robin, with a reddish-brown tail and pale underparts, and it hides in dense thickets where it is far easier to hear than to see. Nightingales migrate each year between Europe and tropical Africa. Their song has inspired poets and composers for centuries, from Keats to Stravinsky.",
+ "answers": {
+  "lifespan": "Common nightingales typically live about 2 years in the wild, and the oldest known wild bird was nearly 11. Many die on their long migration across the Sahara or in their first winter in Africa.",
+  "weight": "Common nightingales weigh about 18–27 g (0.6–1 oz). They gain fat before migration, when they can be noticeably heavier than in the breeding season. Males and females are similar in size and look alike.",
+  "size": "Common nightingales are 15–16.5 cm (6 in) long, slightly larger than a European robin, with a wingspan of about 23–26 cm. They are warm brown above, with a rich reddish tail and pale grey-buff underparts.",
+  "speed": null,
+  "gestation": "Common nightingale eggs hatch after about 13–14 days. The female lays four or five olive-brown eggs in a cup nest of leaves built on or near the ground in dense cover, and the chicks fledge after about 11 days.",
+  "diet": "Common nightingales eat beetles, ants, caterpillars, spiders, worms and other invertebrates, hopping on the ground among leaf litter under bushes. In late summer and autumn they also eat berries to fuel migration.",
+  "habitat": "Common nightingales breed in dense thickets, woodland edges, coppiced woods and scrub with plenty of ground cover. In winter they live in scrub, thickets and forest edges in sub-Saharan Africa, mostly in the belt of savanna and woodland south of the Sahara.",
+  "conservation": "No. The common nightingale is Least Concern on the IUCN Red List, with a large population across Europe and Asia. In Britain, however, numbers have fallen by more than 90 percent since the 1960s."
+ },
+ "funFacts": [
+  "Unmated male nightingales sing through the night; once paired they mostly sing by day.",
+  "A male nightingale can sing over 200 different song types.",
+  "Nightingale song can reach about 90 decibels, as loud as a lawnmower.",
+  "Florence Nightingale was named after the city of Florence, not the bird directly.",
+  "In 1924, cellist Beatrice Harrison played duets with a nightingale in the first live BBC outdoor broadcast."
+ ],
+ "relatedAnimals": [
+  "american-robin",
+  "domestic-canary",
+  "zebra-finch",
+  "eurasian-magpie",
+  "common-swift"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why do nightingales sing at night?",
+   "answer": "Unpaired male nightingales sing at night to attract females migrating overhead. Once a male finds a mate, his night singing largely stops, and he sings mostly at dawn and during the day to defend territory."
+  },
+  {
+   "question": "What does a nightingale look like?",
+   "answer": "A nightingale is a plain, warm brown bird about the size of a robin, with a reddish tail and pale underside. It has no bright markings and often hides in thick bushes, so it is usually heard rather than seen."
+  },
+  {
+   "question": "Do nightingales live in America?",
+   "answer": "No. Common nightingales live in Europe, North Africa and western Asia and winter in Africa. Birds in America called nightingales, such as the nightingale-thrushes of Central America, are different species."
+  },
+  {
+   "question": "Why are nightingales declining in Britain?",
+   "answer": "British nightingales have declined sharply because of loss of dense scrub and coppiced woodland, browsing by growing deer numbers and problems along migration routes and in African wintering grounds."
+  }
+ ],
+ "meta": {
+  "title": "Nightingale Facts: Song, Size, Lifespan & Migration",
+  "description": "Common nightingales weigh 18–27 g, grow 15–16.5 cm long and live about 2 years in the wild. Why they sing at night, diet, migration and habitat.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Common_nightingale"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Luscinia%20megarhynchos&searchType=species"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Luscinia_megarhynchos"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

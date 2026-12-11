@@ -1,0 +1,142 @@
+{
+ "slug": "golden-jackal",
+ "commonName": "Golden Jackal",
+ "scientificName": "Canis aureus",
+ "alternateNames": [
+  "Jackal",
+  "Common jackal"
+ ],
+ "nameSingular": "golden jackal",
+ "namePlural": "golden jackals",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Canidae",
+  "genus": "Canis",
+  "species": "C. aureus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 8,
+   "max": 9,
+   "unit": "years",
+   "context": "in the wild; up to about 19 in captivity",
+   "display": "8–9 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 6,
+   "max": 14,
+   "unit": "kg",
+   "context": "adults; males are larger",
+   "display": "6–14 kg (13–31 lb)"
+  },
+  "height": {
+   "min": 38,
+   "max": 50,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "38–50 cm (15–20 in)"
+  },
+  "speed": {
+   "min": 40,
+   "max": 50,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "estimated",
+   "display": "40–50 km/h (25–31 mph)"
+  },
+  "gestationPeriod": {
+   "min": 60,
+   "max": 63,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 60–63 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Rodents, hares, birds, reptiles, insects, fruit, carrion and human waste; jackals hunt alone or in pairs and scavenge widely.",
+  "habitat": [
+   "Grassland",
+   "Farmland",
+   "Scrub",
+   "Wetlands"
+  ],
+  "range": "Southeastern and central Europe, the Middle East, Central Asia and South Asia to Thailand; spreading north and west through Europe.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Increasing"
+ },
+ "description": "The golden jackal is a medium-sized wild dog of southeastern Europe and Asia, with a yellowish to tawny coat and a bushy, black-tipped tail. It is a highly adaptable omnivore that hunts small animals, eats fruit and scavenges around villages. Pairs mate for life and defend territories, yipping and howling at dusk. Golden jackals are spreading fast through Europe and have reached Finland, Denmark and the Netherlands. Genetic studies showed that African populations are a separate species, the African golden wolf.",
+ "answers": {
+  "lifespan": "Golden jackals live about 8–9 years in the wild and up to about 19 years in captivity. Many young die in their first year, from disease, larger predators such as wolves, or traffic.",
+  "weight": "Adult golden jackals weigh about 6–14 kg (13–31 lb), with males around 10–15 percent heavier than females. They are larger than a red fox but much smaller than a gray wolf, and European jackals tend to be heavier than those in South Asia.",
+  "size": "Golden jackals stand 38–50 cm (15–20 in) at the shoulder and are 70–105 cm long, plus a 20–30 cm tail. The coat is yellowish to golden brown, darker on the back, with a black-tipped tail.",
+  "speed": "Golden jackals can run at roughly 40–50 km/h (25–31 mph) over short distances and can trot steadily for long periods. They are agile hunters that pounce on rodents in tall grass.",
+  "gestation": "Golden jackal pregnancy lasts about 60–63 days. A female usually gives birth to one to nine pups in a den, and both parents, sometimes helped by older offspring, bring food and guard the young.",
+  "diet": "Golden jackals are omnivores. They eat rodents, hares, birds, eggs, reptiles, frogs, fish, insects and fruit, scavenge carcasses and feed at garbage dumps. They sometimes kill young livestock, and in India they also eat crops such as corn, sugarcane and coffee berries.",
+  "habitat": "Golden jackals live in open country with cover: grassland, scrub, wetlands, river valleys and farmland, often close to villages. They avoid deep snow, which may limit how far north they spread.",
+  "conservation": "No. The golden jackal is Least Concern on the IUCN Red List and is increasing. It has spread rapidly across Europe since the 1950s, helped by changes in farming, fewer wolves and milder winters."
+ },
+ "funFacts": [
+  "Golden jackals have spread from the Balkans to as far as Finland, Denmark and France.",
+  "Pairs mate for life and defend territories together.",
+  "Jackal families howl together, especially at dusk, in a high, wailing chorus.",
+  "African golden jackals turned out to be a separate species, now called the African golden wolf.",
+  "Jackals can interbreed with domestic dogs and wolves."
+ ],
+ "relatedAnimals": [
+  "coyote",
+  "gray-wolf",
+  "red-fox",
+  "african-wild-dog",
+  "spotted-hyena"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a jackal and a coyote?",
+   "answer": "Golden jackals and coyotes look alike and fill similar roles, but jackals live in Europe and Asia and coyotes in the Americas. Coyotes are usually larger, at 9–23 kg, while golden jackals weigh about 6–14 kg."
+  },
+  {
+   "question": "Are jackals dangerous to humans?",
+   "answer": "Golden jackals are shy and rarely attack people. They can carry rabies, which is the main risk. In some areas they kill lambs, poultry and young goats, causing conflict with farmers."
+  },
+  {
+   "question": "Are jackals dogs?",
+   "answer": "Yes. Jackals belong to the dog family, Canidae, and the golden jackal is in the same genus, Canis, as wolves, coyotes and domestic dogs. They can even interbreed with dogs."
+  },
+  {
+   "question": "Do jackals live in the UK?",
+   "answer": "No. Golden jackals have not reached Britain, which is separated by the sea. They have spread to many parts of continental Europe, including Germany, the Netherlands, Denmark and France."
+  }
+ ],
+ "meta": {
+  "title": "Golden Jackal Facts: Size, Lifespan, Diet & Range",
+  "description": "Golden jackals weigh 6–14 kg, stand 38–50 cm tall and live 8–9 years in the wild. Diet, howling, spread across Europe and jackal vs coyote.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Golden_jackal"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Canis%20aureus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Canis_aureus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Canis_aureus"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

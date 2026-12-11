@@ -1,0 +1,127 @@
+{
+ "slug": "whiteleg-shrimp",
+ "commonName": "Whiteleg Shrimp",
+ "scientificName": "Penaeus vannamei",
+ "alternateNames": [
+  "Pacific white shrimp",
+  "Shrimp"
+ ],
+ "nameSingular": "whiteleg shrimp",
+ "namePlural": "whiteleg shrimp",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Malacostraca",
+  "classSlug": "invertebrates",
+  "order": "Decapoda",
+  "family": "Penaeidae",
+  "genus": "Penaeus",
+  "species": "P. vannamei"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 1,
+   "max": 2,
+   "unit": "years",
+   "context": "in the wild; farmed shrimp are harvested at a few months",
+   "display": "1–2 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 20,
+   "max": 45,
+   "unit": "g",
+   "context": "adults; farmed shrimp are harvested at 15–30 g",
+   "display": "20–45 g (0.7–1.6 oz)"
+  },
+  "height": {
+   "min": 15,
+   "max": 23,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "15–23 cm (6–9 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 0.5,
+   "max": 1,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "under 1 day"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "In the wild, small worms, crustaceans, algae and detritus on the seabed; on farms, pelleted feed plus algae and plankton in the ponds.",
+  "habitat": [
+   "Coastal waters",
+   "Estuaries",
+   "Mangroves",
+   "Aquaculture ponds"
+  ],
+  "range": "Eastern Pacific coast from Mexico to Peru; farmed worldwide, especially in China, Ecuador, India, Vietnam and Indonesia.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The whiteleg shrimp, or Pacific white shrimp, is the most farmed crustacean in the world and the shrimp most people eat. Native to the Pacific coast of Latin America, it now makes up most of global farmed shrimp production. Adults grow to about 23 cm and live on muddy bottoms offshore, while young shrimp grow up in estuaries and mangrove lagoons. The species grows fast, tolerates a wide range of salinity and is harvested on farms after about three to six months.",
+ "answers": {
+  "lifespan": "Whiteleg shrimp live about 1–2 years in the wild. On farms they are harvested much younger, usually at three to six months old, once they reach market size. Eggs hatch in less than a day and pass through several larval stages in about two weeks.",
+  "weight": "Adult whiteleg shrimp weigh about 20–45 g (0.7–1.6 oz), with females larger than males. Farmed shrimp are typically harvested at 15–30 g, which is where the counts per pound on shrimp packaging come from.",
+  "size": "Whiteleg shrimp grow to about 15–23 cm (6–9 in) long including the tail. They are translucent greyish white with pale legs, which gives them their name, and turn pink or orange only when cooked.",
+  "speed": null,
+  "gestation": "Whiteleg shrimp eggs hatch in less than a day, about 14–16 hours after spawning in warm water. A female can release 100,000–250,000 eggs at once, and the floating larvae go through nauplius, zoea and mysis stages.",
+  "diet": "Whiteleg shrimp are omnivores that feed on the seabed on small worms, crustaceans, algae and organic debris. On farms they eat pelleted feed along with algae and plankton that grow naturally in the ponds.",
+  "habitat": "Adult whiteleg shrimp live on muddy seabeds in coastal Pacific waters down to about 70 m. Juveniles grow up in estuaries, lagoons and mangroves. Farms raise them in coastal ponds, tanks and even inland freshwater-adapted systems.",
+  "conservation": "No. The whiteleg shrimp has not been assessed by the IUCN, and farms produce millions of tonnes a year. Shrimp farming has, however, caused large losses of mangrove forest in some countries, which affects other wildlife."
+ },
+ "funFacts": [
+  "Whiteleg shrimp make up most of the farmed shrimp sold worldwide.",
+  "Raw whiteleg shrimp are greyish; the pink color appears when heat releases a pigment called astaxanthin.",
+  "Shrimp have their heart in their head, inside the head-chest section called the cephalothorax.",
+  "Farmers can raise whiteleg shrimp in water from nearly fresh to fully salty.",
+  "A single female can release more than 100,000 eggs at one spawning."
+ ],
+ "relatedAnimals": [
+  "giant-tiger-prawn",
+  "red-swamp-crayfish",
+  "american-lobster",
+  "blue-crab",
+  "japanese-spider-crab"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between shrimp and prawns?",
+   "answer": "Biologically, true prawns are a different suborder with branching gills and claws on three pairs of legs. In shops the words are used loosely, and whiteleg shrimp are often sold as prawns. Size, not species, usually decides the label."
+  },
+  {
+   "question": "Where do most shrimp come from?",
+   "answer": "Most shrimp eaten worldwide are farmed whiteleg shrimp. The biggest producers are China, Ecuador, India, Vietnam and Indonesia. Wild-caught shrimp are mainly other species, such as Gulf brown and white shrimp."
+  },
+  {
+   "question": "Do shrimp feel pain?",
+   "answer": "Scientific reviews have found evidence that decapod crustaceans, including shrimp, can likely feel pain, and the United Kingdom recognized them as sentient in law in 2022. This has led to calls for more humane slaughter methods."
+  },
+  {
+   "question": "Why is shrimp grey before cooking?",
+   "answer": "The pigment astaxanthin in shrimp shells is bound to a protein that masks its color. Heat breaks the bond, releasing the red-orange pigment, so grey raw shrimp turn pink when cooked."
+  }
+ ],
+ "meta": {
+  "title": "Whiteleg Shrimp Facts: Lifespan, Size & Diet",
+  "description": "Whiteleg shrimp live 1–2 years, grow 15–23 cm and weigh 20–45 g. The world's most farmed shrimp: diet, eggs, habitat and shrimp vs prawn facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Whiteleg_shrimp"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q3002564"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

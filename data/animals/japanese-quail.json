@@ -1,0 +1,134 @@
+{
+ "slug": "japanese-quail",
+ "commonName": "Japanese Quail",
+ "scientificName": "Coturnix japonica",
+ "alternateNames": [
+  "Quail",
+  "Coturnix quail"
+ ],
+ "nameSingular": "Japanese quail",
+ "namePlural": "Japanese quail",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Coturnix",
+  "species": "C. japonica"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 3,
+   "unit": "years",
+   "context": "in captivity; up to about 6",
+   "display": "2–3 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 90,
+   "max": 150,
+   "unit": "g",
+   "context": "wild type; meat breeds reach 300 g",
+   "display": "90–150 g (3.2–5 oz)"
+  },
+  "height": {
+   "min": 15,
+   "max": 20,
+   "unit": "cm",
+   "label": "Length",
+   "display": "15–20 cm (6–8 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 16,
+   "max": 18,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "16–18 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Seeds, grain, leaves and insects in the wild; farmed quail eat high-protein game bird feed.",
+  "habitat": [
+   "Grassland",
+   "Farmland",
+   "Scrub"
+  ],
+  "range": "Breeds in eastern Russia, Mongolia, northern China, Korea and Japan; winters in southern China and Southeast Asia. Farmed worldwide.",
+  "conservationStatus": "Near Threatened",
+  "iucnCategory": "NT",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The Japanese quail is a small, plump, brown game bird from East Asia and the quail most farmed for eggs and meat worldwide. Domesticated in Japan centuries ago, it is easy to keep and very fast-growing: chicks hatch in about 17 days and hens start laying at six to eight weeks, producing around 250–300 speckled eggs a year. It is also widely used in research. Wild populations in East Asia have declined, and the species is listed as Near Threatened.",
+ "answers": {
+  "lifespan": "Japanese quail usually live about 2–3 years in captivity, and some reach 6. Laying hens are productive mainly in their first year. Wild birds are thought to live shorter lives because of predators and migration.",
+  "weight": "Wild-type Japanese quail weigh about 90–150 g (3–5 oz), with females a little heavier than males. Meat breeds selected for size can reach around 300 g, roughly twice the weight of wild birds.",
+  "size": "Japanese quail are 15–20 cm (6–8 in) long, with a round body, short tail and short, rounded wings. They are mottled brown with pale streaks. Males have a rusty-brown breast, while females have a paler, spotted breast.",
+  "speed": null,
+  "gestation": "Japanese quail eggs hatch in about 16–18 days, one of the shortest incubation periods among farmed birds. The speckled eggs weigh about 10 g, and chicks are fully feathered within a few weeks.",
+  "diet": "Japanese quail eat seeds, grain, green leaves and insects in the wild. Farmed and pet quail eat high-protein game bird or turkey starter feed, plus greens, with extra calcium for laying hens.",
+  "habitat": "Wild Japanese quail live in grassland, meadows, crop fields and scrub, nesting on the ground in dense grass. Northern birds migrate south for winter. Domestic quail are kept in cages, aviaries and backyard pens.",
+  "conservation": "The wild Japanese quail is listed as Near Threatened on the IUCN Red List because of declines in its East Asian range. Domestic Japanese quail are very common and kept by the millions for eggs and meat."
+ },
+ "funFacts": [
+  "A Japanese quail hen can lay an egg almost every day from about six weeks old.",
+  "Quail eggs are about one-fifth the size of chicken eggs.",
+  "Japanese quail embryos developed in space aboard the Mir space station in 1990.",
+  "Male quail crow with a short, harsh call that sounds like a sneeze.",
+  "Each hen's eggs have a speckle pattern that can be recognized as hers."
+ ],
+ "relatedAnimals": [
+  "chicken",
+  "wild-turkey",
+  "peacock",
+  "pigeon",
+  "budgerigar"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are quail good pets?",
+   "answer": "Japanese quail are quiet compared with chickens, need less space and lay many eggs, making them popular backyard birds. They do best in small groups with a secure, covered pen, since they startle easily and fly straight up."
+  },
+  {
+   "question": "How many eggs does a quail lay?",
+   "answer": "A Japanese quail hen can lay about 250–300 eggs a year, close to one a day, once she starts laying at six to eight weeks. Laying slows with age and shorter daylight."
+  },
+  {
+   "question": "Are quail eggs healthier than chicken eggs?",
+   "answer": "Quail eggs are similar to chicken eggs by weight, with slightly more fat, iron and vitamin B12. Because they are tiny, about five equal one chicken egg. They are a delicacy rather than a superfood."
+  },
+  {
+   "question": "What is the difference between a quail and a partridge?",
+   "answer": "Quail are smaller, about 15–20 cm, while partridges are larger, around 30 cm. Both are ground-dwelling game birds in the pheasant family, and the names are sometimes used loosely for related species."
+  }
+ ],
+ "meta": {
+  "title": "Japanese Quail Facts: Size, Eggs, Lifespan & Care",
+  "description": "Japanese quail weigh 90–150 g, live 2–3 years and lay about 250–300 eggs a year from six weeks old. Diet, eggs, habitat and quail as pets.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_quail"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Coturnix%20japonica&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Coturnix_japonica/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Coturnix_japonica"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

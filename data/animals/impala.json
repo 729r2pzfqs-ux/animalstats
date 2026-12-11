@@ -1,0 +1,140 @@
+{
+ "slug": "impala",
+ "commonName": "Impala",
+ "scientificName": "Aepyceros melampus",
+ "alternateNames": [
+  "Rooibok"
+ ],
+ "nameSingular": "impala",
+ "namePlural": "impala",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Artiodactyla",
+  "family": "Bovidae",
+  "genus": "Aepyceros",
+  "species": "A. melampus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 12,
+   "max": 15,
+   "unit": "years",
+   "context": "in the wild; up to about 25 in captivity",
+   "display": "12–15 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 40,
+   "max": 76,
+   "unit": "kg",
+   "context": "females 40–53 kg, males 53–76 kg",
+   "display": "40–76 kg (88–170 lb)"
+  },
+  "height": {
+   "min": 70,
+   "max": 92,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "70–92 cm (28–36 in)"
+  },
+  "speed": {
+   "min": 80,
+   "max": 90,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "short sprints",
+   "display": "80–90 km/h (50–56 mph)"
+  },
+  "gestationPeriod": {
+   "min": 194,
+   "max": 200,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 6.5 months (194–200 days)"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Grasses in the wet season and leaves, shoots, flowers, seeds and fruits of shrubs and trees in the dry season, switching with what is available.",
+  "habitat": [
+   "Savanna",
+   "Woodland",
+   "Grassland"
+  ],
+  "range": "Eastern and southern Africa, from Kenya and Uganda south to South Africa, plus a separate population in Angola and Namibia.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The impala is a graceful, reddish-brown antelope of eastern and southern African savannas, and one of the most common grazing animals on safari. Males carry long, lyre-shaped horns. Impala live in herds and can leap up to 3 m high and 10 m long, often bounding in all directions to confuse predators. They both graze and browse, which lets them stay in one area year-round. Impala are a key prey species for lions, leopards, cheetahs, wild dogs and hyenas.",
+ "answers": {
+  "lifespan": "Impala live about 12–15 years in the wild, and up to about 25 years in captivity. Most die younger because they are a favorite prey of many predators, especially leopards and wild dogs.",
+  "weight": "Male impala weigh about 53–76 kg (117–168 lb) and females 40–53 kg (88–117 lb). Males are larger and heavier and lose condition during the rut, when they spend more time fighting than eating.",
+  "size": "Impala stand 70–92 cm (28–36 in) at the shoulder. Males have ridged, lyre-shaped horns 45–92 cm long; females have no horns. Both sexes have black stripes on the rump and tail and black tufts above the back hooves.",
+  "speed": "Impala can sprint at about 80–90 km/h (50–56 mph) over short distances. They are better known for leaping: bounds can reach about 3 m high and 10 m long, often over bushes or other impala.",
+  "gestation": "Impala pregnancy lasts about 194–200 days, roughly six and a half months. In southern Africa most young are born within a few weeks in early summer, flooding predators with newborns so more survive.",
+  "diet": "Impala graze on fresh grasses in the wet season and browse leaves, shoots, flowers, seeds and pods in the dry season. This flexible diet lets them thrive in areas where grazers or browsers alone would struggle.",
+  "habitat": "Impala live in open woodland and savanna, especially at the boundary between grassland and bush, near reliable water. They avoid very dense forest and open plains far from cover, and herds move between grassland and woodland as the seasons change.",
+  "conservation": "No. The impala is Least Concern on the IUCN Red List, with about 2 million animals, many of them in protected areas and private game reserves. The black-faced impala of Angola and Namibia is rarer and listed as Vulnerable."
+ },
+ "funFacts": [
+  "Impala can leap about 10 m in a single bound.",
+  "Herds sometimes scatter in high, springing jumps to confuse predators.",
+  "Impala groom each other in turns, nibbling ticks off each other's necks.",
+  "In southern Africa most impala calves are born within a few weeks of each other.",
+  "The impala's closest relatives are not gazelles; it is the only species in its own genus."
+ ],
+ "relatedAnimals": [
+  "springbok",
+  "thomsons-gazelle",
+  "blue-wildebeest",
+  "leopard",
+  "african-wild-dog"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "How high can an impala jump?",
+   "answer": "Impala can jump about 3 m high and up to 10 m long. They often leap over bushes or other animals when fleeing, and sometimes jump apparently for no reason, which may show predators they are fit and hard to catch."
+  },
+  {
+   "question": "What is the difference between an impala and a gazelle?",
+   "answer": "Impala are larger, reddish-brown, and only males have long lyre-shaped horns. Gazelles such as Thomson's gazelle are smaller, have a dark side stripe, and females usually carry small horns. Impala belong to their own genus, Aepyceros."
+  },
+  {
+   "question": "What eats impala?",
+   "answer": "Lions, leopards, cheetahs, African wild dogs, spotted hyenas and crocodiles all prey on impala. Pythons and eagles can take newborn calves. Impala are among the most frequently killed antelope in many reserves."
+  },
+  {
+   "question": "Are impala and Chevrolet Impala named after the antelope?",
+   "answer": "Yes. The Chevrolet Impala car, launched in 1958, was named after the African antelope, chosen to suggest speed and grace. The car's badge shows a leaping impala."
+  }
+ ],
+ "meta": {
+  "title": "Impala Facts: Speed, Jump Height, Size & Lifespan",
+  "description": "Impala run 80–90 km/h, leap 10 m and live 12–15 years in the wild. Males weigh up to 76 kg. Diet, horns, habitat and impala vs gazelle facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Impala"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Aepyceros%20melampus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Aepyceros_melampus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Aepyceros_melampus"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

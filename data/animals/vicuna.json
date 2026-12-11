@@ -1,0 +1,139 @@
+{
+ "slug": "vicuna",
+ "commonName": "Vicuña",
+ "scientificName": "Vicugna vicugna",
+ "alternateNames": [
+  "Vicuna"
+ ],
+ "nameSingular": "vicuña",
+ "namePlural": "vicuñas",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Artiodactyla",
+  "family": "Camelidae",
+  "genus": "Vicugna",
+  "species": "V. vicugna"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "in the wild; up to about 30 in captivity",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 35,
+   "max": 65,
+   "unit": "kg",
+   "context": "adults",
+   "display": "35–65 kg (77–140 lb)"
+  },
+  "height": {
+   "min": 75,
+   "max": 90,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "75–90 cm (30–35 in)"
+  },
+  "speed": {
+   "min": 47,
+   "max": 47,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "on high-altitude grassland",
+   "display": "about 47 km/h (29 mph)"
+  },
+  "gestationPeriod": {
+   "min": 330,
+   "max": 350,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 11 months"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Short perennial grasses and herbs of high Andean grassland; its lower incisors keep growing, letting it graze very short, tough vegetation.",
+  "habitat": [
+   "Puna grassland",
+   "Mountains"
+  ],
+  "range": "High Andes of Peru, Bolivia, Argentina and Chile, mostly between 3,200 and 4,800 m; a small population in Ecuador.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Increasing"
+ },
+ "description": "The vicuña is the smallest member of the camel family and the wild ancestor of the alpaca. It lives on high Andean grasslands, mostly above 3,500 m, in family groups led by a male. Its fine, golden-brown wool is among the most expensive natural fibers in the world, and it was reserved for Inca royalty. Poaching reduced vicuñas to about 10,000 by the 1960s, but protection and community shearing programs have brought them back to about 350,000.",
+ "answers": {
+  "lifespan": "Vicuñas live about 15–20 years in the wild and up to about 30 years in captivity. Pumas, Andean foxes and feral dogs prey on them, especially on young animals, and harsh winters also take a toll.",
+  "weight": "Adult vicuñas weigh about 35–65 kg (77–143 lb), making them the smallest member of the camel family. Males and females are similar in size. Alpacas, their domestic descendants, are about twice as heavy.",
+  "size": "Vicuñas stand 75–90 cm (30–35 in) at the shoulder, with a long, slender neck and legs. They have golden-brown wool on the back and a long white bib on the chest. Their fibers are only about 12 microns thick.",
+  "speed": "Vicuñas can run at about 47 km/h (29 mph), even at altitudes over 4,000 m. Their blood has a high oxygen-carrying capacity, helping them run in thin mountain air where most animals tire quickly.",
+  "gestation": "Vicuña pregnancy lasts about 11 months, roughly 330–350 days. A female gives birth to a single young, called a cria, usually in February or March, and the baby can stand and walk within 15 minutes.",
+  "diet": "Vicuñas graze short perennial grasses and herbs on the high Andean puna. Their lower front teeth grow continuously, like rodent teeth, letting them crop very short, tough grass. They drink daily from streams and springs.",
+  "habitat": "Vicuñas live on the puna, the high, cold, dry grasslands of the central Andes, usually between 3,200 and 4,800 m. They need open plains for grazing and access to water, and sleep on higher slopes at night.",
+  "conservation": "No. The vicuña is Least Concern on the IUCN Red List after a remarkable recovery from about 10,000 animals in the 1960s. Wild vicuñas are rounded up and sheared alive in community programs, which gives locals a reason to protect them."
+ },
+ "funFacts": [
+  "Vicuña wool is one of the most expensive natural fibers, and a vicuña coat can cost tens of thousands of dollars.",
+  "In Inca times, only royalty could wear clothing made from vicuña wool.",
+  "The vicuña appears on the coat of arms of Peru.",
+  "Vicuñas are the wild ancestor of the alpaca, while guanacos are the ancestor of the llama.",
+  "A vicuña can be sheared only about every three years."
+ ],
+ "relatedAnimals": [
+  "alpaca",
+  "llama",
+  "dromedary-camel",
+  "bactrian-camel",
+  "andean-condor"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a vicuña and an alpaca?",
+   "answer": "The vicuña is the wild ancestor of the alpaca. Vicuñas are smaller and slender, with short golden-brown wool and a white bib. Alpacas were bred from vicuñas for wool and come in many colors with thicker fleece."
+  },
+  {
+   "question": "Why is vicuña wool so expensive?",
+   "answer": "Vicuña fiber is extremely fine, about 12 microns, and each animal gives only about 250 g every three years. Vicuñas are wild and protected, so shearing is limited and carefully controlled, keeping supply tiny."
+  },
+  {
+   "question": "Is vicuña endangered?",
+   "answer": "No longer. Vicuñas were close to extinction in the 1960s, but protection under international trade rules and community management helped them recover to about 350,000, and they are now listed as Least Concern."
+  },
+  {
+   "question": "Where do vicuñas live?",
+   "answer": "Vicuñas live in the high Andes of Peru, Bolivia, Argentina and Chile, with a small reintroduced population in Ecuador. Peru has the largest number, including in the Pampa Galeras reserve."
+  }
+ ],
+ "meta": {
+  "title": "Vicuña Facts: Size, Wool, Lifespan & Habitat",
+  "description": "Vicuñas weigh 35–65 kg, live 15–20 years and run 47 km/h at over 4,000 m. The alpaca's wild ancestor: famous wool, diet, habitat and recovery.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vicuña"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Vicugna%20vicugna&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Vicugna_vicugna/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Vicugna_vicugna"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

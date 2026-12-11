@@ -1,0 +1,135 @@
+{
+ "slug": "scarlet-ibis",
+ "commonName": "Scarlet Ibis",
+ "scientificName": "Eudocimus ruber",
+ "alternateNames": [
+  "Red ibis",
+  "Ibis"
+ ],
+ "nameSingular": "scarlet ibis",
+ "namePlural": "scarlet ibises",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Pelecaniformes",
+  "family": "Threskiornithidae",
+  "genus": "Eudocimus",
+  "species": "E. ruber"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "in the wild; over 30 in captivity",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 0.65,
+   "max": 1.4,
+   "unit": "kg",
+   "context": "adults; males are larger",
+   "display": "0.65–1.4 kg (1.4–3.1 lb)"
+  },
+  "height": {
+   "min": 55,
+   "max": 63,
+   "unit": "cm",
+   "label": "Length",
+   "display": "55–63 cm (22–25 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 19,
+   "max": 23,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "19–23 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Crabs, shrimp, crayfish and other crustaceans, plus insects, worms, small fish and mollusks probed from mud with its long curved bill.",
+  "habitat": [
+   "Mangroves",
+   "Mudflats",
+   "Estuaries",
+   "Swamps"
+  ],
+  "range": "Northern South America and Trinidad and Tobago, from Colombia and Venezuela to the Guianas and northeastern Brazil.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The scarlet ibis is a brilliant red wading bird of northern South America, with a long down-curved bill and black wingtips. Its color comes from pigments in the crabs and shrimp it eats; chicks are grey-brown and turn red over about two years. Scarlet ibises live in large flocks in mangroves, mudflats and marshes, and they roost and nest in huge colonies. The scarlet ibis is a national bird of Trinidad and Tobago, where flocks returning to the Caroni Swamp at dusk are a famous sight.",
+ "answers": {
+  "lifespan": "Scarlet ibises live about 15–20 years in the wild and over 30 years in captivity. Young birds face predators such as caimans, snakes and birds of prey, and adults are sometimes hunted for meat and feathers.",
+  "weight": "Scarlet ibises weigh about 0.65–1.4 kg (1.4–3.1 lb), with males larger and heavier than females and also having longer bills. They are light for their size because of their slender build.",
+  "size": "Scarlet ibises are 55–63 cm (22–25 in) long, with a wingspan of about 90 cm and a long, down-curved bill. Adults are entirely scarlet except for black tips on the outer wing feathers.",
+  "speed": null,
+  "gestation": "Scarlet ibis eggs hatch after about 19–23 days. Pairs build flimsy stick nests in mangroves within large colonies and usually lay two or three greenish eggs. Both parents incubate and feed the chicks.",
+  "diet": "Scarlet ibises eat crabs, shrimp, crayfish and other crustaceans, along with insects, worms, small fish and mollusks. They probe mud and shallow water with their long bills, finding prey by touch.",
+  "habitat": "Scarlet ibises live in coastal mangroves, mudflats, estuaries, swamps and flooded grasslands. They feed in shallow water by day and fly to roost and nest in dense mangroves or trees in large colonies.",
+  "conservation": "No. The scarlet ibis is Least Concern on the IUCN Red List, although numbers are decreasing in some areas because of hunting, egg collecting and destruction of mangroves. It is protected in Trinidad and Tobago."
+ },
+ "funFacts": [
+  "Scarlet ibises get their red color from carotenoid pigments in crabs and shrimp.",
+  "Chicks are grey and brown and take about two years to turn fully red.",
+  "Zoos add pigments to the food of scarlet ibises to keep their color.",
+  "The scarlet ibis appears on Trinidad and Tobago's coat of arms.",
+  "Flocks of thousands return to roost in the Caroni Swamp each evening."
+ ],
+ "relatedAnimals": [
+  "greater-flamingo",
+  "brown-pelican",
+  "scarlet-macaw",
+  "osprey",
+  "toco-toucan"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why is the scarlet ibis red?",
+   "answer": "Scarlet ibises get their red color from carotenoid pigments in the crabs, shrimp and other crustaceans they eat. Without these pigments their feathers fade, so zoo birds are given food with added color."
+  },
+  {
+   "question": "What is the difference between a scarlet ibis and a flamingo?",
+   "answer": "Scarlet ibises are smaller, deep red and have long, thin, down-curved bills for probing mud. Flamingos are larger, pink, have very long legs and necks, and bent bills used upside down to filter water."
+  },
+  {
+   "question": "Where can you see scarlet ibises?",
+   "answer": "The most famous place is the Caroni Swamp in Trinidad, where thousands fly in to roost at dusk. They are also common along the coasts of Venezuela, the Guianas and northeastern Brazil."
+  },
+  {
+   "question": "Is the scarlet ibis endangered?",
+   "answer": "No. The scarlet ibis is listed as Least Concern, though some local populations have declined because of hunting and mangrove loss. It is protected by law in many countries."
+  }
+ ],
+ "meta": {
+  "title": "Scarlet Ibis Facts: Color, Size, Diet & Habitat",
+  "description": "Scarlet ibises weigh 0.65–1.4 kg, grow 55–63 cm long and live 15–20 years. Why they are red, what they eat, where they live and ibis vs flamingo.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scarlet_ibis"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Eudocimus%20ruber&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Eudocimus_ruber/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Eudocimus_ruber"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

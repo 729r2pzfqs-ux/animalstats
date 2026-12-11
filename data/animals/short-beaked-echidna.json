@@ -1,0 +1,141 @@
+{
+ "slug": "short-beaked-echidna",
+ "commonName": "Short-Beaked Echidna",
+ "scientificName": "Tachyglossus aculeatus",
+ "alternateNames": [
+  "Echidna",
+  "Spiny anteater"
+ ],
+ "nameSingular": "short-beaked echidna",
+ "namePlural": "short-beaked echidnas",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Monotremata",
+  "family": "Tachyglossidae",
+  "genus": "Tachyglossus",
+  "species": "T. aculeatus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 10,
+   "unit": "years",
+   "context": "average in the wild; up to 40 recorded",
+   "display": "about 10 years on average"
+  },
+  "lifespanCaptivity": {
+   "min": 30,
+   "max": 50,
+   "unit": "years",
+   "context": "the record is about 50 years",
+   "display": "up to about 50 years"
+  },
+  "weight": {
+   "min": 2,
+   "max": 7,
+   "unit": "kg",
+   "context": "adults",
+   "display": "2–7 kg (4.4–15 lb)"
+  },
+  "height": {
+   "min": 30,
+   "max": 45,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "30–45 cm (12–18 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 10,
+   "max": 11,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "about 10–11 days in the pouch"
+  }
+ },
+ "ecology": {
+  "diet": "Insectivore",
+  "dietDetails": "Ants and termites licked up with a long sticky tongue, plus beetle larvae, worms and other soil invertebrates dug from logs and the ground.",
+  "habitat": [
+   "Forest",
+   "Woodland",
+   "Grassland",
+   "Desert"
+  ],
+  "range": "Throughout Australia, including Tasmania and Kangaroo Island, and lowland New Guinea; one of Australia's most widespread mammals.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The short-beaked echidna is a spiny, egg-laying mammal found across almost all of Australia and in New Guinea. Along with the platypus it is one of the only living monotremes, mammals that lay eggs. It has a coat of sharp spines mixed with fur, a slender snout and a long sticky tongue for licking up ants and termites. Powerful claws let it dig fast, and when threatened it burrows straight down or curls into a spiny ball. Echidnas are slow-living and very long-lived.",
+ "answers": {
+  "lifespan": "Short-beaked echidnas live about 10 years on average in the wild, but individuals up to 40 years old have been recorded. In captivity they have lived around 50 years, making them one of the longest-lived mammals for their size.",
+  "weight": "Adult short-beaked echidnas weigh about 2–7 kg (4.4–15 lb). Males are usually a little larger than females. Echidnas in cooler southern areas, including Tasmania, tend to be heavier and furrier.",
+  "size": "Short-beaked echidnas are 30–45 cm (12–18 in) long, with a 7 cm snout. The body is covered in cream spines up to 5 cm long, mixed with brown or black fur. Each foot has strong, flat digging claws.",
+  "speed": null,
+  "gestation": "Short-beaked echidna eggs hatch about 10–11 days after being laid. After a pregnancy of about three weeks, the female lays one leathery egg directly into a temporary pouch, where the baby, called a puggle, grows and drinks milk.",
+  "diet": "Short-beaked echidnas eat mainly ants and termites, licked up with a sticky tongue that can extend about 18 cm. They also eat beetle larvae, worms and moth larvae. They have no teeth and grind food between the tongue and mouth roof.",
+  "habitat": "Short-beaked echidnas live in almost every habitat in Australia, from forests and woodland to grassland, deserts and snowy mountains. They shelter in hollow logs, burrows, rock crevices and dense vegetation.",
+  "conservation": "No. The short-beaked echidna is Least Concern on the IUCN Red List and is widespread in Australia. Cars, dogs and foxes kill many, and the subspecies in New Guinea is less secure because of hunting."
+ },
+ "funFacts": [
+  "Echidnas and the platypus are the only living mammals that lay eggs.",
+  "A baby echidna is called a puggle and is born the size of a jellybean.",
+  "Echidnas have no nipples; milk seeps from patches of skin in the pouch.",
+  "Male echidnas follow a female in single file in a mating train that can last weeks.",
+  "Echidnas can dig straight down so fast that they seem to sink into the ground."
+ ],
+ "relatedAnimals": [
+  "platypus",
+  "hedgehog",
+  "giant-anteater",
+  "numbat",
+  "armadillo"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Is an echidna a hedgehog or a porcupine?",
+   "answer": "Neither. Echidnas look similar because of their spines, but they are monotremes, egg-laying mammals related to the platypus. Hedgehogs and porcupines are placental mammals that give birth to live young."
+  },
+  {
+   "question": "Do echidnas lay eggs?",
+   "answer": "Yes. A female echidna lays a single soft-shelled egg about the size of a grape directly into a pouch on her belly. It hatches after about 10 days, and the puggle stays in the pouch until its spines start to grow."
+  },
+  {
+   "question": "Are echidnas dangerous?",
+   "answer": "No. Echidnas are shy and harmless. Their only defense is their spines; they curl up or dig in rather than attack. Males have a spur on the hind legs, but unlike the platypus it is not venomous."
+  },
+  {
+   "question": "How many species of echidna are there?",
+   "answer": "There are four living species: the short-beaked echidna and three long-beaked echidnas found only in New Guinea. The long-beaked species are larger and Critically Endangered, while the short-beaked echidna is common."
+  }
+ ],
+ "meta": {
+  "title": "Echidna Facts: Lifespan, Eggs, Size & Diet",
+  "description": "Short-beaked echidnas weigh 2–7 kg, live about 10 years in the wild (up to 50 in zoos) and lay eggs. Diet, spines, puggles and echidna habitat facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Short-beaked_echidna"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Tachyglossus%20aculeatus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Tachyglossus_aculeatus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Tachyglossus_aculeatus"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

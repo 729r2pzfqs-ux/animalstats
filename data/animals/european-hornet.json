@@ -1,0 +1,115 @@
+{
+ "slug": "european-hornet",
+ "commonName": "European Hornet",
+ "scientificName": "Vespa crabro",
+ "alternateNames": [
+  "Hornet",
+  "Brown hornet"
+ ],
+ "nameSingular": "European hornet",
+ "namePlural": "European hornets",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Hymenoptera",
+  "family": "Vespidae",
+  "genus": "Vespa",
+  "species": "V. crabro"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 1,
+   "max": 1,
+   "unit": "years",
+   "context": "queens; workers live a few weeks",
+   "display": "about 1 year"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 18,
+   "max": 35,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "18–35 mm (0.7–1.4 in)"
+  },
+  "speed": null,
+  "gestationPeriod": null
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Adults hunt insects such as wasps, flies, bees, moths and grasshoppers to feed their larvae, and drink tree sap, nectar and juice from fallen fruit themselves.",
+  "habitat": [
+   "Woodland",
+   "Parks",
+   "Orchards",
+   "Gardens"
+  ],
+  "range": "Europe and western Asia; introduced to eastern North America in the 1800s, where it is now widespread.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The European hornet is the largest social wasp in Europe and North America, brown and yellow rather than black and yellow, with a queen up to 35 mm long. Colonies of a few hundred workers build papery nests in hollow trees, wall cavities and attics. Hornets hunt other insects to feed their young and, unlike most wasps, are often active at night. Despite their size and reputation, they are less aggressive than common yellowjackets and usually sting only when the nest is disturbed.",
+ "answers": {
+  "lifespan": "A European hornet colony lasts one year. The queen lives about a year, overwintering alone before founding a nest in spring, while workers live only a few weeks in summer. New queens mate in autumn; the old queen, workers and males all die by early winter.",
+  "weight": null,
+  "size": "European hornet workers are about 18–25 mm (0.7–1 in) long and queens reach 35 mm (1.4 in), making them the largest wasps in Europe and North America. They are brown, reddish and yellow, with a broader head than a yellowjacket.",
+  "speed": null,
+  "gestation": null,
+  "diet": "European hornets hunt insects, including flies, bees, wasps, moths, grasshoppers and caterpillars, which they chew into a paste for their larvae. Adults themselves mainly drink tree sap, nectar, fallen fruit juice and a sugary liquid the larvae give back.",
+  "habitat": "European hornets live in woodland edges, parks, orchards, farmland and gardens. They nest in dark, sheltered cavities such as hollow trees, barns, attics and wall voids, building a brown paper nest from chewed wood.",
+  "conservation": "No. The European hornet has not been assessed by the IUCN and is common across most of its range. It is protected in parts of Germany, and in North America it is an introduced species that has spread from New York since about 1840."
+ },
+ "funFacts": [
+  "European hornets are among the few wasps that fly and hunt at night, and are often drawn to lit windows.",
+  "Hornet stings contain more acetylcholine than other wasp stings, which can make them feel more painful.",
+  "A hornet nest is built entirely from chewed wood fibers mixed with saliva.",
+  "Hornets strip bark from lilac and other shrubs, both to drink sap and to collect nest material.",
+  "Only mated queens survive the winter; every nest is abandoned by the end of autumn."
+ ],
+ "relatedAnimals": [
+  "common-wasp",
+  "asian-giant-hornet",
+  "honey-bee",
+  "bumblebee",
+  "praying-mantis"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are European hornets aggressive?",
+   "answer": "European hornets are generally less aggressive than yellowjackets and rarely sting away from the nest. They defend the nest strongly, though, and a sting is painful. People allergic to insect venom should treat any hornet sting seriously."
+  },
+  {
+   "question": "What is the difference between a hornet and a wasp?",
+   "answer": "Hornets are wasps: the name is used for the larger species in the genus Vespa. European hornets are bigger than yellowjackets, brown and yellow rather than black and yellow, and have a broader head behind the eyes."
+  },
+  {
+   "question": "Do hornets die after they sting?",
+   "answer": "No. Hornets have a smooth stinger and can sting more than once without dying. Only honey bee workers usually die after stinging, because their barbed stinger tears out of the body."
+  },
+  {
+   "question": "When are hornets most active?",
+   "answer": "European hornets are most active from late summer into early autumn, when colonies are largest. Unlike most wasps, they keep foraging after dark on warm nights, so they often fly into lit rooms."
+  }
+ ],
+ "meta": {
+  "title": "European Hornet Facts: Size, Sting, Nest & Lifespan",
+  "description": "European hornets are 18–35 mm long, the largest wasps in Europe and North America. Colony lifespan, sting, diet, nests and hornet vs wasp facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_hornet"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q30258"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

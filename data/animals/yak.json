@@ -1,0 +1,130 @@
+{
+ "slug": "yak",
+ "commonName": "Yak",
+ "scientificName": "Bos grunniens",
+ "alternateNames": [
+  "Domestic yak",
+  "Grunting ox"
+ ],
+ "nameSingular": "yak",
+ "namePlural": "yaks",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Artiodactyla",
+  "family": "Bovidae",
+  "genus": "Bos",
+  "species": "B. grunniens"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 20,
+   "max": 25,
+   "unit": "years",
+   "context": "domestic yaks; the wild yak is a separate species",
+   "display": "20–25 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 350,
+   "max": 580,
+   "unit": "kg",
+   "context": "domestic adults; females are much lighter",
+   "display": "350–580 kg (770–1,300 lb)"
+  },
+  "height": {
+   "min": 1.1,
+   "max": 1.4,
+   "unit": "m",
+   "label": "Shoulder height",
+   "display": "1.1–1.4 m (3.6–4.6 ft)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 257,
+   "max": 270,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 8.5–9 months"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Grasses, sedges, herbs and lichens on high mountain pastures; in winter, dry grass dug from under snow and hay provided by herders.",
+  "habitat": [
+   "Mountains",
+   "Alpine grassland",
+   "Cold desert"
+  ],
+  "range": "Tibetan Plateau and Himalaya of China, Nepal, Bhutan and India, plus Mongolia and Central Asian mountains; mostly above 3,000 m.",
+  "conservationStatus": "Domesticated",
+  "iucnCategory": "DOM",
+  "populationTrend": "Stable"
+ },
+ "description": "The domestic yak is a long-haired ox of the Himalaya and Tibetan Plateau, kept by herders for milk, meat, wool, transport and fuel from dried dung. It was domesticated from the wild yak several thousand years ago and is adapted to thin air and bitter cold, with large lungs, thick fur and few sweat glands. There are about 14–16 million domestic yaks. The wild yak is a larger, separate species listed as Vulnerable. Yaks grunt rather than moo.",
+ "answers": {
+  "lifespan": "Domestic yaks typically live about 20–25 years, though working animals are usually slaughtered younger. Females usually first calve at three to four years old and produce a calf every one to two years.",
+  "weight": "Domestic yak bulls weigh about 350–580 kg (770–1,280 lb) and cows about 225–255 kg (500–560 lb). Wild yaks are much larger, with bulls reaching about 1,000 kg, and hybrids with cattle, called dzo, fall in between.",
+  "size": "Domestic yaks stand about 1.1–1.4 m (3.6–4.6 ft) at the shoulder, with a hump over the shoulders and long hair hanging like a skirt from the belly. Wild yak bulls stand about 1.6–2.2 m at the shoulder.",
+  "speed": null,
+  "gestation": "Yak pregnancy lasts about 257–270 days, roughly eight and a half to nine months. Calves are usually born in spring and early summer, when pastures turn green after the long winter.",
+  "diet": "Yaks graze on grasses, sedges, herbs and lichens of high mountain pastures. In winter they dig through snow with hooves and muzzle to reach dry grass, and herders may give them hay. They need less food than cattle of similar size.",
+  "habitat": "Yaks live in high mountains, alpine grasslands and cold deserts, mostly between 3,000 and 5,000 m. They tolerate temperatures down to about −40 °C but struggle in heat and at low altitudes.",
+  "conservation": "The domestic yak is not endangered: there are about 14–16 million, mostly in China. Its wild ancestor, the wild yak, is listed as Vulnerable, with roughly 10,000 adults left on the Tibetan Plateau."
+ },
+ "funFacts": [
+  "The yak's scientific name, Bos grunniens, means grunting ox.",
+  "Yaks can live at altitudes higher than any other domestic mammal, up to about 6,000 m.",
+  "Dried yak dung is a major fuel on the treeless Tibetan Plateau.",
+  "Yak milk is used to make butter for Tibetan butter tea.",
+  "Yak racing and yak skiing are traditional sports in parts of the Himalaya."
+ ],
+ "relatedAnimals": [
+  "american-bison",
+  "cow",
+  "african-buffalo",
+  "snow-leopard",
+  "bactrian-camel"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a yak and a bison?",
+   "answer": "Yaks are Asian high-mountain cattle with very long hair hanging to the ground, while American bison are prairie animals with shaggy front halves and short hair on the back half. Both are in the cattle family, Bovidae."
+  },
+  {
+   "question": "Can yaks live in hot weather?",
+   "answer": "Yaks struggle in heat because they have few sweat glands and thick coats. They suffer above about 15 °C and do best in cold, high places. Low-altitude zoos and farms provide shade and cooling."
+  },
+  {
+   "question": "What is a yak used for?",
+   "answer": "Herders use yaks for milk, butter, cheese, meat, wool and leather, and as pack and riding animals. Their dried dung is burned for heating and cooking where there are no trees."
+  },
+  {
+   "question": "How many wild yaks are left?",
+   "answer": "Roughly 10,000 adult wild yaks remain, mainly on the northern Tibetan Plateau. They are listed as Vulnerable, threatened by hunting, competition with livestock and crossbreeding with domestic yaks."
+  }
+ ],
+ "meta": {
+  "title": "Yak Facts: Size, Weight, Lifespan & Altitude",
+  "description": "Domestic yaks weigh 350–580 kg (bulls), stand 1.1–1.4 m tall and live 20–25 years at altitudes up to 6,000 m. Diet, uses, wild yak and yak vs bison.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Yak"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Bos_grunniens/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Bos_grunniens"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

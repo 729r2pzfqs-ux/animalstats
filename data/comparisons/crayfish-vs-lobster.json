@@ -1,0 +1,55 @@
+{
+  "slug": "crayfish-vs-lobster",
+  "summary": "The main difference between crayfish and lobsters is habitat and size: crayfish live in fresh water and are usually under 12 cm long, while clawed lobsters live in the sea and grow to 20–60 cm or more. Otherwise they look strikingly similar, with large front claws, a hard shell and a fan-shaped tail. A red swamp crayfish weighs about 20–50 g; an American lobster usually 0.5–4 kg.",
+  "differences": [
+    {
+      "title": "Habitat",
+      "text": "Crayfish live in freshwater streams, ponds, swamps and rice fields, and some burrow on land. American lobsters live on the rocky and sandy seabed of the cold North Atlantic, from shallow water to depths of several hundred meters."
+    },
+    {
+      "title": "Size",
+      "text": "Red swamp crayfish are about 5.5–12 cm long and weigh 20–50 g. American lobsters are commonly 20–60 cm long and weigh 0.5–4 kg, and the largest on record weighed about 20 kg."
+    },
+    {
+      "title": "Lifespan",
+      "text": "Red swamp crayfish usually live 2–5 years. American lobsters grow slowly and are estimated to live 30–50 years or more, molting less often as they age."
+    },
+    {
+      "title": "Color",
+      "text": "Live red swamp crayfish are dark red with bright red bumps on the claws. Live American lobsters are greenish-brown to blue-black, and only turn bright red when cooked."
+    },
+    {
+      "title": "Taxonomy",
+      "text": "Both are decapod crustaceans in the infraorder Astacidea. Crayfish such as the red swamp crayfish belong to the family Cambaridae, while clawed lobsters belong to Nephropidae. Crayfish evolved from marine lobster-like ancestors."
+    }
+  ],
+  "similarities": "Crayfish and lobsters are close relatives with the same basic body plan: ten legs, the front pair enlarged into claws, a hard shell, long antennae and a muscular tail that flips backward for a quick escape. Both are omnivorous scavengers, molt to grow, carry eggs under the tail and turn red when cooked.",
+  "howToTell": [
+    "Ask where it came from: fresh water means crayfish, the sea means lobster.",
+    "Check the size: anything over about 15 cm is almost certainly a lobster.",
+    "Look at the live color: dark red suggests red swamp crayfish; greenish-brown or blue-black suggests lobster.",
+    "Crayfish are sold by the pound in boils; lobsters are sold one at a time."
+  ],
+  "faq": [
+    {
+      "question": "Are crayfish baby lobsters?",
+      "answer": "No. Crayfish are a separate group of freshwater crustaceans and never grow into lobsters. Baby lobsters live in the sea and are tiny larvae and juveniles. The two look alike because they share common ancestors."
+    },
+    {
+      "question": "Do crayfish and lobster taste the same?",
+      "answer": "They taste similar: both have sweet, mild white tail meat. Lobster meat is firmer and there is much more of it. Crayfish meat is softer, and much of the flavor in a crawfish boil comes from the seasoned head fat."
+    },
+    {
+      "question": "Can crayfish live in salt water?",
+      "answer": "Most crayfish cannot survive in full seawater, although the red swamp crayfish tolerates slightly brackish water. Lobsters, in turn, cannot live in fresh water. Salinity is the clearest dividing line between them."
+    },
+    {
+      "question": "Is crawfish the same as crayfish?",
+      "answer": "Yes. Crawfish, crayfish and crawdad are names for the same freshwater crustaceans. Crawfish is common in Louisiana and the southern US, where red swamp crayfish are farmed and boiled."
+    }
+  ],
+  "meta": {
+    "title": "Crayfish vs Lobster: Size, Habitat, Taste & Lifespan",
+    "description": "Crayfish live in fresh water and grow 5.5–12 cm; lobsters live in the sea and reach 20–60 cm and 0.5–4 kg. Size, lifespan, taste and habitat compared."
+  }
+}

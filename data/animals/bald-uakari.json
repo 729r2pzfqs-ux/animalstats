@@ -1,0 +1,129 @@
+{
+ "slug": "bald-uakari",
+ "commonName": "Bald Uakari",
+ "scientificName": "Cacajao calvus",
+ "alternateNames": [
+  "Uakari",
+  "Red uakari"
+ ],
+ "nameSingular": "bald uakari",
+ "namePlural": "bald uakaris",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Primates",
+  "family": "Pitheciidae",
+  "genus": "Cacajao",
+  "species": "C. calvus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "estimated in the wild; over 30 in captivity",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 2.7,
+   "max": 3.5,
+   "unit": "kg",
+   "context": "adults; males are heavier",
+   "display": "2.7–3.5 kg (6–8 lb)"
+  },
+  "height": {
+   "min": 36,
+   "max": 57,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "36–57 cm (14–22 in) plus a 14–18 cm tail"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 180,
+   "max": 180,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 6 months"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Mainly seeds from unripe fruits, cracked open with strong teeth; also fruit pulp, flowers, leaves and some insects, depending on the season.",
+  "habitat": [
+   "Flooded rainforest",
+   "Varzea forest"
+  ],
+  "range": "Seasonally flooded forests of the western Amazon basin in Brazil and Peru.",
+  "conservationStatus": "Vulnerable",
+  "iucnCategory": "VU",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The bald uakari is an Amazon monkey with a bright red, hairless face and long, shaggy fur, and one of the only short-tailed monkeys in the Americas. It lives in seasonally flooded forests of the western Amazon, where it spends most of its time high in the trees, coming down to the ground in the dry season. A red face signals good health; pale faces may indicate disease such as malaria. Uakaris live in large groups and are threatened by hunting and habitat loss.",
+ "answers": {
+  "lifespan": "Bald uakaris are estimated to live 15–20 years in the wild, though data are limited. In captivity they have lived more than 30 years. They breed slowly, with females giving birth to one baby every two years or so.",
+  "weight": "Adult bald uakaris weigh about 2.7–3.5 kg (6–7.7 lb), with males heavier than females. Their long, shaggy coat makes them look bigger than they are, and they are among the heavier members of the saki and uakari family.",
+  "size": "Bald uakaris are 36–57 cm (14–22 in) long, with a short tail of about 14–18 cm, unusually short for a New World monkey. The face and head are bald and bright red, and the coat ranges from white to reddish-orange.",
+  "speed": null,
+  "gestation": "Bald uakari pregnancy lasts about 6 months. Females give birth to a single baby, usually every second year, timed so that young are weaned when food is most plentiful. Babies cling to their mother's belly and later ride on her back.",
+  "diet": "Bald uakaris mainly eat seeds from unripe fruits, cracking hard shells with strong teeth and jaws. They also eat ripe fruit pulp, flowers, young leaves and occasional insects, coming to the ground in the dry season to look for seedlings.",
+  "habitat": "Bald uakaris live in varzea, seasonally flooded forests along rivers and lakes in the western Amazon. For several months each year the forest floor is under several meters of water, so they stay in the canopy.",
+  "conservation": "Yes. The bald uakari is listed as Vulnerable on the IUCN Red List. Its small range, hunting for meat and bait, and loss of flooded forest threaten it, although large parts of its habitat are inside protected areas."
+ },
+ "funFacts": [
+  "A bald uakari's bright red face is a sign of good health and may help attract mates.",
+  "Uakaris are the only short-tailed monkeys in the Americas.",
+  "Groups of bald uakaris can include more than 100 monkeys.",
+  "For months each year their forest floor is under deep floodwater.",
+  "In Peru, the red face led locals to nickname uakaris English monkeys, after sunburned tourists."
+ ],
+ "relatedAnimals": [
+  "mandrill",
+  "japanese-macaque",
+  "chimpanzee",
+  "ring-tailed-lemur",
+  "scarlet-macaw"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why is the bald uakari's face red?",
+   "answer": "The uakari's face has very little pigment and many blood vessels just under the skin, so blood makes it look bright red. Sick monkeys, for example with malaria, turn pale, so a red face may signal health to mates."
+  },
+  {
+   "question": "Where do bald uakaris live?",
+   "answer": "Bald uakaris live only in seasonally flooded forests of the western Amazon in Brazil and Peru. They are rarely seen because these forests are remote and flooded for much of the year."
+  },
+  {
+   "question": "Are bald uakaris endangered?",
+   "answer": "The bald uakari is listed as Vulnerable, one step below Endangered. Hunting and logging of flooded forests are the main threats. Reserves such as Mamirauá in Brazil protect important populations."
+  },
+  {
+   "question": "What is a uakari?",
+   "answer": "Uakaris are four species of New World monkeys in the genus Cacajao, all found in the Amazon. The bald uakari has a red face, while the black-headed uakaris have black faces and fur."
+  }
+ ],
+ "meta": {
+  "title": "Bald Uakari Facts: Red Face, Size, Diet & Habitat",
+  "description": "Bald uakaris weigh 2.7–3.5 kg, live in flooded Amazon forest and may reach 15–20 years. Why their faces are red, diet, habitat and conservation.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bald_uakari"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Cacajao%20calvus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Cacajao_calvus/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

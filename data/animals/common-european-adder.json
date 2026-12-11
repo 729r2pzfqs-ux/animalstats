@@ -1,0 +1,131 @@
+{
+ "slug": "common-european-adder",
+ "commonName": "Common European Adder",
+ "scientificName": "Vipera berus",
+ "alternateNames": [
+  "Adder",
+  "Common viper"
+ ],
+ "nameSingular": "adder",
+ "namePlural": "adders",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Reptilia",
+  "classSlug": "reptiles",
+  "order": "Squamata",
+  "family": "Viperidae",
+  "genus": "Vipera",
+  "species": "V. berus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 15,
+   "unit": "years",
+   "context": "in the wild; up to about 20",
+   "display": "10–15 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 50,
+   "max": 180,
+   "unit": "g",
+   "context": "adults",
+   "display": "50–180 g (1.8–6 oz)"
+  },
+  "height": {
+   "min": 50,
+   "max": 65,
+   "unit": "cm",
+   "label": "Length",
+   "display": "50–65 cm (20–26 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 90,
+   "max": 120,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 3–4 months (live birth)"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Voles, mice, shrews, lizards, frogs and ground-nesting birds, killed with a venomous bite and tracked by scent before swallowing.",
+  "habitat": [
+   "Heathland",
+   "Moorland",
+   "Woodland edges",
+   "Grassland"
+  ],
+  "range": "Most of Europe and northern Asia, from Britain and France east to Russia's Pacific coast, and north beyond the Arctic Circle.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The common European adder is a small, thick-bodied viper with a dark zigzag stripe down its back, and the only venomous snake in Britain and much of northern Europe. It lives farther north than any other snake, beyond the Arctic Circle in Scandinavia. Adders bask in sunny spots on heaths, moors and woodland edges and give birth to live young. Their venom is rarely dangerous to healthy adults, and bites are uncommon, usually happening when a snake is stepped on or picked up.",
+ "answers": {
+  "lifespan": "Common European adders live about 10–15 years in the wild, and some reach about 20. They grow slowly, maturing at three to four years, and females in cold regions may breed only every two or three years.",
+  "weight": "Adult adders weigh about 50–180 g (2–6 oz). Females are heavier and longer than males, and pregnant females can be noticeably bulky before giving birth in late summer. Adults lose weight during their long winter hibernation.",
+  "size": "Common European adders are usually 50–65 cm (20–26 in) long, rarely over 80 cm. Males are grey or cream with a black zigzag; females are brown or reddish with a darker brown zigzag. All-black adders also occur.",
+  "speed": null,
+  "gestation": "Common European adders give birth to live young after a pregnancy of about 3–4 months. In late summer a female has about 3 to 20 babies, each about 15–20 cm long, fully venomous and independent.",
+  "diet": "Adders eat voles, mice, shrews, lizards, frogs, newts and the chicks of ground-nesting birds. They strike, release the prey and follow its scent trail until the venom takes effect, then swallow it whole.",
+  "habitat": "Common European adders live on heathland, moorland, open woodland, woodland edges, grassland, bogs and rocky hillsides. They need sunny spots to bask, dense cover to hide in and frost-free holes to hibernate.",
+  "conservation": "The adder is Least Concern on the IUCN Red List overall, but it has declined sharply in Britain and parts of Europe because of habitat loss, disturbance and isolation of small populations. It is protected in many countries."
+ },
+ "funFacts": [
+  "The adder is the only venomous snake native to Britain.",
+  "It lives farther north than any other snake, inside the Arctic Circle in Scandinavia.",
+  "Male adders perform a dance in spring, rising up and wrestling for access to females.",
+  "Adders give birth to live young instead of laying eggs.",
+  "Fully black adders are fairly common in some regions, especially in the north."
+ ],
+ "relatedAnimals": [
+  "rattlesnake",
+  "king-cobra",
+  "corn-snake",
+  "indian-cobra",
+  "black-mamba"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "How dangerous is an adder bite?",
+   "answer": "Adder bites are painful and can cause swelling, nausea and dizziness, but deaths are extremely rare. Only about a dozen deaths have been recorded in Britain in over a century. Anyone bitten should still seek medical help immediately."
+  },
+  {
+   "question": "What is the difference between an adder and a grass snake?",
+   "answer": "Adders are short and thick with a dark zigzag down the back and vertical pupils. Grass snakes are longer and slimmer, olive green, with a yellow and black collar and round pupils. Grass snakes are not venomous."
+  },
+  {
+   "question": "Are adders protected?",
+   "answer": "Yes, in many places. In Britain it is illegal to kill, injure or sell adders. They are protected in several other European countries, and conservationists monitor declining populations."
+  },
+  {
+   "question": "Is an adder a viper?",
+   "answer": "Yes. The common European adder is a viper, in the family Viperidae, and its scientific name is Vipera berus. In some regions it is simply called the common viper."
+  }
+ ],
+ "meta": {
+  "title": "Adder Facts: Bite, Size, Lifespan & Habitat",
+  "description": "Common European adders grow 50–65 cm long, live 10–15 years and are Britain's only venomous snake. How dangerous bites are, diet and adder vs grass snake.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adder"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Vipera%20berus&searchType=species"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Vipera_berus"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

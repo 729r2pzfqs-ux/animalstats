@@ -1,0 +1,134 @@
+{
+ "slug": "alpine-ibex",
+ "commonName": "Alpine Ibex",
+ "scientificName": "Capra ibex",
+ "alternateNames": [
+  "Ibex",
+  "Steinbock"
+ ],
+ "nameSingular": "Alpine ibex",
+ "namePlural": "Alpine ibex",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Artiodactyla",
+  "family": "Bovidae",
+  "genus": "Capra",
+  "species": "C. ibex"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 14,
+   "max": 18,
+   "unit": "years",
+   "context": "in the wild; up to about 20",
+   "display": "14–18 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 35,
+   "max": 117,
+   "unit": "kg",
+   "context": "females 35–50 kg, males 67–117 kg",
+   "display": "35–117 kg (77–260 lb)"
+  },
+  "height": {
+   "min": 65,
+   "max": 101,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "65–101 cm (26–40 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 167,
+   "max": 167,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 5.5 months (167 days)"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Alpine grasses, herbs, leaves, shoots and lichens; in winter, dry grass and twigs on wind-swept slopes. Ibex lick rocks and dam walls for salt.",
+  "habitat": [
+   "Mountains",
+   "Alpine meadows",
+   "Cliffs"
+  ],
+  "range": "The European Alps of France, Switzerland, Italy, Austria, Germany and Slovenia, mostly between 1,800 and 3,300 m.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Increasing"
+ },
+ "description": "The Alpine ibex is a wild mountain goat of the European Alps, famous for the huge, ridged, backward-curving horns of the males and for climbing near-vertical cliffs. By 1820 hunting had reduced it to about 100 animals in one Italian valley. Protected there, the ibex was later reintroduced across the Alps and now numbers over 50,000. Ibex live in herds that split by sex most of the year, with males fighting by clashing horns during the winter rut.",
+ "answers": {
+  "lifespan": "Alpine ibex usually live about 14–18 years in the wild, and some reach about 20. Females tend to outlive males, which age faster after years of rutting. Hard winters with deep snow and avalanches are a major cause of death.",
+  "weight": "Male Alpine ibex weigh 67–117 kg (150–260 lb), roughly twice as much as females at 35–50 kg (77–110 lb). Males are heaviest in autumn before the rut and lose weight over winter.",
+  "size": "Alpine ibex stand 65–101 cm (26–40 in) at the shoulder, with males much larger. Male horns can reach about 1 m along the curve and weigh up to 15 kg, while female horns are short, thin and slightly curved.",
+  "speed": null,
+  "gestation": "Alpine ibex pregnancy lasts about 167 days, roughly five and a half months. Mating takes place in December and January, and single kids are born in late May or June on steep, safe ledges.",
+  "diet": "Alpine ibex graze on alpine grasses and herbs in summer and browse shrubs, twigs, mosses and lichens in winter. They lick salt from rocks, and in Italy they famously climb near-vertical dam walls to lick minerals.",
+  "habitat": "Alpine ibex live on steep, rocky mountainsides and alpine meadows above the tree line, usually between 1,800 and 3,300 m. They move lower in winter and spring to sunny, south-facing slopes where snow melts first.",
+  "conservation": "No. The Alpine ibex is Least Concern on the IUCN Red List. Once reduced to about 100 animals, it now numbers over 50,000 thanks to protection and reintroduction, although low genetic diversity remains a concern."
+ },
+ "funFacts": [
+  "Every Alpine ibex alive today descends from about 100 survivors in Italy's Gran Paradiso area.",
+  "Ibex can climb almost vertical dam walls in Italy to lick salt off the stones.",
+  "The horn rings of a male ibex can be counted to estimate its age.",
+  "Ibex are the inspiration for the zodiac sign Capricorn.",
+  "Kids can climb steep rocks within hours of birth."
+ ],
+ "relatedAnimals": [
+  "goat",
+  "sheep",
+  "red-deer",
+  "snow-leopard",
+  "golden-eagle"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "How do ibex climb so well?",
+   "answer": "Ibex hooves have a hard outer rim and soft, rubbery inner pads that grip rock, and the two toes can spread apart. Combined with strong legs and excellent balance, this lets them stand on ledges only a few centimeters wide."
+  },
+  {
+   "question": "What is the difference between an ibex and a goat?",
+   "answer": "The ibex is a wild goat in the same genus, Capra, as the domestic goat. Male ibex have much larger, thick, ridged horns that curve backward, and ibex are larger and more muscular than most domestic goats."
+  },
+  {
+   "question": "How big are ibex horns?",
+   "answer": "Male Alpine ibex horns can grow to about 1 m along the curve and weigh up to about 15 kg. They grow every year, leaving ridges and growth rings, while female horns stay short, under about 35 cm."
+  },
+  {
+   "question": "What eats ibex?",
+   "answer": "Adult ibex have few predators apart from wolves and lynx, which have returned to parts of the Alps. Golden eagles can take young kids. Avalanches, rockfall and severe winters kill more ibex than predators do."
+  }
+ ],
+ "meta": {
+  "title": "Alpine Ibex Facts: Horns, Size, Lifespan & Climbing",
+  "description": "Alpine ibex males weigh up to 117 kg with horns about 1 m long; ibex live 14–18 years. How they climb cliffs, diet, habitat and comeback from 100.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alpine_ibex"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Capra%20ibex&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Capra_ibex/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Capra_ibex"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

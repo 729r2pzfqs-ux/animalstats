@@ -11,7 +11,7 @@ import re
 import shutil
 import subprocess
 import sys
-from collections import OrderedDict
+from collections import Counter, OrderedDict
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
@@ -363,10 +363,45 @@ def main():
     for a in ordered:
         letters.setdefault(a["commonName"][0].upper(), []).append(a)
     crumbs = [("Home", "/"), ("All Animals", "/animals/")]
-    render("animals.html", "/animals/", "pages", 0.6, letters=letters, crumbs=crumbs,
+    render("animals.html", "/animals/", "pages", 0.6, letters=letters, az_letters=list(letters), crumbs=crumbs,
            schema=[crumbs_schema(crumbs), itemlist("All animals", ordered)],
            title="All Animals A–Z — Facts & Stats Index",
            description=f"A–Z index of all {len(animals)} animals on AnimalStats, each with lifespan, weight, size, speed, diet, habitat and conservation status.")
+    # ---- "animals that start with" letter pages (common name, plus unambiguous alternate names)
+    alt_count = Counter(n.lower() for a in ordered for n in a.get("alternateNames", []))
+    common = {a["commonName"].lower() for a in ordered}
+    az = OrderedDict((ch, []) for ch in "ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+    for a in ordered:
+        seen = {a["commonName"][0].upper()}
+        az[a["commonName"][0].upper()].append({"name": a["commonName"], "animal": a, "alt": False})
+        genus = a["scientificName"].split()[0].lower()
+        for n in a.get("alternateNames", []):
+            k = n[0].upper()
+            if (k in seen or k not in az or alt_count[n.lower()] > 1 or n.lower() in common
+                    or (len(n.split()) > 1 and n.split()[0].lower() == genus) or any(c.isdigit() for c in n)
+                    or (len(n.split()) == 2 and n.split()[0].lower() == n.split()[1])):
+                continue
+            seen.add(k)
+            az[k].append({"name": n[0].upper() + n[1:], "animal": a, "alt": True})
+    az = OrderedDict((k, sorted(v, key=lambda e: e["name"].lower())) for k, v in az.items() if v)
+    for ch, items in az.items():
+        path = f"/animals-that-start-with-{ch.lower()}/"
+        crumbs = [("Home", "/"), ("All Animals", "/animals/"), (f"Animals That Start With {ch}", path)]
+        names = [e["name"] for e in items if not e["alt"]] + [e["name"] for e in items if e["alt"]]
+        sample = ", ".join(names[:3])
+        shown = names[:6]
+        listed = shown[0] if len(shown) == 1 else ", ".join(shown[:-1]) + " and " + shown[-1]
+        faq = [{"question": f"What animals start with the letter {ch}?",
+                "answer": (f"AnimalStats has {len(items)} animal{'s' if len(items) != 1 else ''} starting with {ch}, "
+                           f"including {listed}. Each links to a profile with lifespan, weight, size, diet and "
+                           f"conservation status.")}]
+        render("az.html", path, "pages", 0.6, letter=ch, items=items, az=az, crumbs=crumbs, faq=faq,
+               schema=[crumbs_schema(crumbs), faq_schema(faq),
+                       itemlist(f"Animals that start with {ch}", [e["animal"] for e in items])],
+               title=f"Animals That Start With {ch}: {len(items)} Animal{'s' if len(items) != 1 else ''} & Facts",
+               description=(f"{len(items)} animals that start with {ch}, including {sample}. Each with lifespan, "
+                            f"weight, size, diet and conservation status.")[:158])
+
     crumbs = [("Home", "/"), ("Search", "/search/")]
     render("search.html", "/search/", crumbs=crumbs, schema=[crumbs_schema(crumbs)], noindex=True)
     for slug, name, prio in (("about", "About", 0.3), ("privacy", "Privacy", 0.2), ("terms", "Terms", 0.2)):

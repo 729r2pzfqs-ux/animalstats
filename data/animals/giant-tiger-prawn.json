@@ -1,0 +1,127 @@
+{
+ "slug": "giant-tiger-prawn",
+ "commonName": "Giant Tiger Prawn",
+ "scientificName": "Penaeus monodon",
+ "alternateNames": [
+  "Black tiger shrimp",
+  "Tiger prawn"
+ ],
+ "nameSingular": "giant tiger prawn",
+ "namePlural": "giant tiger prawns",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Malacostraca",
+  "classSlug": "invertebrates",
+  "order": "Decapoda",
+  "family": "Penaeidae",
+  "genus": "Penaeus",
+  "species": "P. monodon"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 1.5,
+   "max": 2,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "1.5–2 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 100,
+   "max": 300,
+   "unit": "g",
+   "context": "large adults; farmed prawns are harvested at 20–40 g",
+   "display": "100–300 g (3.5–11 oz)"
+  },
+  "height": {
+   "min": 25,
+   "max": 33,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "25–33 cm (10–13 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 0.5,
+   "max": 1,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "under 1 day"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Small crustaceans, worms, mollusks, algae and organic detritus picked from muddy and sandy bottoms, mostly at night.",
+  "habitat": [
+   "Coastal waters",
+   "Estuaries",
+   "Mangroves",
+   "Aquaculture ponds"
+  ],
+  "range": "Indo-West Pacific, from East Africa and the Red Sea through South and Southeast Asia to Japan and northern Australia.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The giant tiger prawn, also sold as black tiger shrimp, is one of the largest commercial prawns, with females reaching about 33 cm and over 300 g. Dark stripes across the tail give it the tiger name. It lives in the Indian and western Pacific oceans, where young prawns grow up in estuaries and mangroves before moving offshore. Once the leading farmed shrimp in Asia, it has largely been replaced on farms by the faster-growing whiteleg shrimp but is still widely farmed and fished.",
+ "answers": {
+  "lifespan": "Giant tiger prawns live about 1.5–2 years in the wild. Females grow larger and may live longer than males. On farms they are harvested at four to six months, long before they reach full size.",
+  "weight": "Large giant tiger prawns weigh 100–300 g (3.5–10.6 oz), making them among the heaviest commercially caught prawns. Most farmed tiger prawns are harvested at 20–40 g, much smaller than wild adults.",
+  "size": "Giant tiger prawns reach 25–33 cm (10–13 in) long, with females larger than males. They are dark green-brown to black with pale and dark bands across the tail, and turn bright red-orange with stripes when cooked.",
+  "speed": null,
+  "gestation": "Giant tiger prawn eggs hatch in less than a day after spawning in offshore water. A large female can produce several hundred thousand eggs. The larvae drift and develop for about two to three weeks before settling in coastal nurseries.",
+  "diet": "Giant tiger prawns eat small crustaceans, worms, mollusks, algae and decaying organic matter. They forage on the bottom mostly at night and bury themselves in sand or mud during the day.",
+  "habitat": "Adult giant tiger prawns live on muddy or sandy seabeds in coastal waters down to about 150 m. Juveniles live in estuaries, mangroves and seagrass beds. Farms raise them in brackish coastal ponds.",
+  "conservation": "No. The giant tiger prawn has not been assessed by the IUCN and is common across its wide range. It has become invasive in the Gulf of Mexico and southeastern US, likely from farm escapes."
+ },
+ "funFacts": [
+  "Giant tiger prawns are among the largest prawns sold for food.",
+  "They bury themselves in the seabed during the day and come out to feed at night.",
+  "Invasive giant tiger prawns have been found along the US Atlantic and Gulf coasts since 2006.",
+  "Biologically, the giant tiger prawn is a penaeid shrimp despite its common name.",
+  "Wild females can carry several hundred thousand eggs."
+ ],
+ "relatedAnimals": [
+  "whiteleg-shrimp",
+  "american-lobster",
+  "red-swamp-crayfish",
+  "blue-crab",
+  "japanese-spider-crab"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between shrimp and prawns?",
+   "answer": "In everyday use, prawn often just means a large shrimp. The giant tiger prawn is biologically a shrimp in the family Penaeidae, the same family as the whiteleg shrimp. True prawns in the strict scientific sense differ in gill and leg structure."
+  },
+  {
+   "question": "Are tiger prawns invasive?",
+   "answer": "Yes, outside their native range. Giant tiger prawns have been caught along the US southeast and Gulf of Mexico coasts since about 2006. Scientists worry they could compete with native shrimp and spread disease."
+  },
+  {
+   "question": "How big can tiger prawns get?",
+   "answer": "Giant tiger prawns can reach about 33 cm long and weigh over 300 g, with females bigger than males. Most sold in shops are farmed and far smaller, usually 20–40 g each."
+  },
+  {
+   "question": "Are tiger prawns farmed?",
+   "answer": "Yes. Giant tiger prawns were the main farmed shrimp in Asia until the early 2000s. Many farms switched to whiteleg shrimp, which grow faster and resist disease better, but tiger prawns are still farmed in several countries."
+  }
+ ],
+ "meta": {
+  "title": "Giant Tiger Prawn Facts: Size, Lifespan & Diet",
+  "description": "Giant tiger prawns grow up to 33 cm and 300 g and live 1.5–2 years. Range, diet, farming and how tiger prawns differ from whiteleg shrimp.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Penaeus_monodon"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Penaeus_monodon/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

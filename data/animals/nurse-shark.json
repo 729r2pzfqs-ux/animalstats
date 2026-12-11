@@ -1,0 +1,130 @@
+{
+ "slug": "nurse-shark",
+ "commonName": "Nurse Shark",
+ "scientificName": "Ginglymostoma cirratum",
+ "alternateNames": [
+  "Atlantic nurse shark"
+ ],
+ "nameSingular": "nurse shark",
+ "namePlural": "nurse sharks",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Chondrichthyes",
+  "classSlug": "fish",
+  "order": "Orectolobiformes",
+  "family": "Ginglymostomatidae",
+  "genus": "Ginglymostoma",
+  "species": "G. cirratum"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 25,
+   "max": 35,
+   "unit": "years",
+   "context": "estimated in the wild",
+   "display": "25–35 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 75,
+   "max": 120,
+   "unit": "kg",
+   "context": "adults; large individuals heavier",
+   "display": "75–120 kg (170–260 lb)"
+  },
+  "height": {
+   "min": 2.2,
+   "max": 3,
+   "unit": "m",
+   "label": "Length",
+   "display": "2.2–3 m (7–10 ft)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 180,
+   "max": 180,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 6 months"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Bottom-dwelling animals such as crabs, lobsters, shrimp, sea urchins, octopus, squid and sleeping fish, sucked out of crevices with powerful suction.",
+  "habitat": [
+   "Coral reefs",
+   "Mangroves",
+   "Seagrass beds",
+   "Sandy flats"
+  ],
+  "range": "Warm shallow waters of the western Atlantic from Rhode Island to Brazil, including the Gulf of Mexico and Caribbean, plus West Africa and the eastern Pacific.",
+  "conservationStatus": "Vulnerable",
+  "iucnCategory": "VU",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The nurse shark is a slow, bottom-dwelling shark of warm Atlantic and eastern Pacific coasts, often seen resting in piles under reef ledges by day. It is brown, with a broad head, small eyes and two fleshy barbels below the nostrils for sensing prey. At night it hunts crabs, lobsters, octopus and sleeping fish, sucking them from crevices with powerful suction. Usually docile, it is one of the sharks divers see most often, but it can bite hard if grabbed or harassed.",
+ "answers": {
+  "lifespan": "Nurse sharks are estimated to live about 25–35 years in the wild. In captivity they have lived more than 25 years. They grow slowly and do not mature until about 15–20 years old, which makes populations slow to recover.",
+  "weight": "Adult nurse sharks typically weigh about 75–120 kg (165–265 lb), and the largest can exceed 150 kg. Females are generally larger than males. They are heavy-bodied sharks built for life on the seabed.",
+  "size": "Nurse sharks usually grow to about 2.2–3 m (7–10 ft) long, with exceptional individuals reaching around 3 m or more. They have a broad, flat head, small mouth, two barbels and a long upper tail lobe.",
+  "speed": null,
+  "gestation": "Nurse shark pregnancy lasts about 6 months. Eggs hatch inside the mother, and she gives birth to about 20–30 pups, each about 30 cm long. Females usually breed only every other year.",
+  "diet": "Nurse sharks eat crabs, lobsters, shrimp, sea urchins, octopus, squid and fish, often caught while sleeping. They suck prey out of crevices with strong suction made by expanding the throat, then crush shells with small, serrated teeth.",
+  "habitat": "Nurse sharks live in warm, shallow coastal waters, usually less than 12 m deep: coral reefs, rocky ledges, mangroves, seagrass beds and sandy flats. They rest in caves and under ledges by day, often in groups.",
+  "conservation": "Yes. The IUCN lists the nurse shark as Vulnerable because of fishing and habitat loss, with steep declines in parts of its range. In the US, populations are protected under fisheries management and are stable."
+ },
+ "funFacts": [
+  "Nurse sharks can pump water over their gills, so they can rest motionless on the seabed.",
+  "They can suck in prey with some of the strongest suction measured in fish.",
+  "Nurse sharks often pile on top of each other while resting in caves.",
+  "The name may come from the sucking sound they make while feeding, or an old word for shark, nusse.",
+  "Nurse shark bites are among the most reported shark bites, mostly when divers touch or grab them."
+ ],
+ "relatedAnimals": [
+  "whale-shark",
+  "tiger-shark",
+  "bull-shark",
+  "great-white-shark",
+  "hammerhead-shark"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are nurse sharks dangerous to humans?",
+   "answer": "Nurse sharks are usually calm and rarely bite unless provoked. Most bites happen when divers or swimmers touch, grab or corner them. Their bite is strong and they may hold on, so they should be left alone."
+  },
+  {
+   "question": "Do nurse sharks have teeth?",
+   "answer": "Yes. Nurse sharks have many rows of small, serrated teeth suited to crushing shells of crabs, lobsters and sea urchins. Like other sharks, they replace teeth throughout their lives."
+  },
+  {
+   "question": "Can nurse sharks breathe without swimming?",
+   "answer": "Yes. Unlike many sharks, nurse sharks can actively pump water over their gills using muscles in their mouth and throat. This lets them rest still on the seabed for hours."
+  },
+  {
+   "question": "How big do nurse sharks get?",
+   "answer": "Nurse sharks usually reach about 2.2–3 m and weigh about 75–120 kg. Some reports describe nurse sharks over 4 m, but most adults are smaller, and very large specimens are rare."
+  }
+ ],
+ "meta": {
+  "title": "Nurse Shark Facts: Size, Lifespan, Diet & Bite",
+  "description": "Nurse sharks grow 2.2–3 m long, weigh 75–120 kg and live about 25–35 years. Are they dangerous? Diet, habitat, teeth and why they rest on the seabed.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nurse_shark"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Ginglymostoma%20cirratum&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Ginglymostoma_cirratum/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

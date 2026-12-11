@@ -1,0 +1,127 @@
+{
+ "slug": "caribbean-hermit-crab",
+ "commonName": "Caribbean Hermit Crab",
+ "scientificName": "Coenobita clypeatus",
+ "alternateNames": [
+  "Hermit crab",
+  "Purple pincher",
+  "Soldier crab"
+ ],
+ "nameSingular": "Caribbean hermit crab",
+ "namePlural": "Caribbean hermit crabs",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Malacostraca",
+  "classSlug": "invertebrates",
+  "order": "Decapoda",
+  "family": "Coenobitidae",
+  "genus": "Coenobita",
+  "species": "C. clypeatus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 15,
+   "unit": "years",
+   "context": "with good care; confirmed to at least 12, with unverified claims up to 40",
+   "display": "10–15+ years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 10,
+   "max": 230,
+   "unit": "g",
+   "context": "adults; varies widely with size",
+   "display": "10–230 g (0.4–8 oz)"
+  },
+  "height": {
+   "min": 2,
+   "max": 15,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "2–15 cm (1–6 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 30,
+   "max": 30,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 1 month"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Scavenges fruit, leaves, rotting wood, dead animals, insects and feces on the forest floor and beach; pets need varied fresh foods, calcium and both fresh and salt water.",
+  "habitat": [
+   "Tropical coasts",
+   "Dry forest",
+   "Beaches"
+  ],
+  "range": "Caribbean islands, the Bahamas, southern Florida, Bermuda and the coasts of Central America and Venezuela.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The Caribbean hermit crab, or purple pincher, is a land hermit crab and the species most often sold as a pet in North America. It lives on land as an adult, carrying a borrowed snail shell to protect its soft abdomen, and must move into larger shells as it grows. It breathes with modified gills that need humid air. Well-kept crabs can live well over a decade, and wild crabs gather in huge numbers to release eggs in the sea, which is why pet hermit crabs cannot be bred at home.",
+ "answers": {
+  "lifespan": "Caribbean hermit crabs have been confirmed to live at least 12 years, and owners report crabs living 20–40 years, though those claims are unverified. Many pet crabs die within a year because of poor humidity, small tanks, painted shells or stress during molting.",
+  "weight": "Caribbean hermit crabs weigh from about 10 g for small pet-shop crabs to over 200 g (7 oz) for large adults. Weight depends heavily on age and the size of the shell they can find.",
+  "size": "Caribbean hermit crabs range from about 2 cm to 15 cm (1–6 in) long. The large purple left claw, used to block the shell opening, can be bigger than the crab's head in large adults.",
+  "speed": null,
+  "gestation": "Caribbean hermit crab eggs take about a month to develop. Females carry them on the abdomen, then walk to the sea to release them, and the larvae drift in the ocean for several weeks before coming ashore in tiny shells.",
+  "diet": "Caribbean hermit crabs are scavengers that eat fruit, leaves, rotting wood, dead animals, insects and other debris. Pets do best on a varied diet of fresh fruit, vegetables, protein and calcium sources such as cuttlebone.",
+  "habitat": "Caribbean hermit crabs live in coastal tropical forests and beaches, sheltering in burrows and under debris by day. They need humid air of about 70–80 percent to breathe and must return to the sea to breed.",
+  "conservation": "No. The Caribbean hermit crab has not been evaluated by the IUCN and is common in the wild. Most pet crabs are collected from the wild, and their survival in captivity is often poor."
+ },
+ "funFacts": [
+  "Hermit crabs must find larger empty shells as they grow, and sometimes queue in size order to swap shells.",
+  "Caribbean hermit crabs breathe through gills that must stay moist even though they live on land.",
+  "They are social and often chirp or croak when stressed.",
+  "Pet hermit crabs cannot breed at home because their larvae need the open sea.",
+  "Molting crabs can stay buried for weeks while they shed and harden their new skin."
+ ],
+ "relatedAnimals": [
+  "blue-crab",
+  "japanese-spider-crab",
+  "american-lobster",
+  "red-swamp-crayfish",
+  "garden-snail"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do hermit crabs make good pets?",
+   "answer": "They can, but they are more demanding than their reputation. Hermit crabs need a large tank with deep, damp sand for molting, warm humid air, spare shells, fresh and salt water, and companions, since they live in groups."
+  },
+  {
+   "question": "Why do hermit crabs change shells?",
+   "answer": "Hermit crabs change shells as they grow, because the shell does not grow with them. They also switch if a shell is damaged or uncomfortable. A crab without a suitable shell is exposed and stressed, so pets need several sizes available."
+  },
+  {
+   "question": "Do hermit crabs pinch?",
+   "answer": "Yes. A frightened hermit crab may pinch hard with its large claw and hold on. The pinch can hurt but is not dangerous. Letting the crab walk onto a flat palm and staying calm usually avoids it."
+  },
+  {
+   "question": "How can you tell if a hermit crab is molting or dead?",
+   "answer": "A molting crab usually buries itself and may stay underground for weeks. A dead crab often smells strongly of rotting fish. If an empty-looking crab body is lying outside the shell without a smell, it is probably a shed skin."
+  }
+ ],
+ "meta": {
+  "title": "Hermit Crab Facts: Lifespan, Care, Size & Diet",
+  "description": "Caribbean hermit crabs can live 12 years or more, grow up to 15 cm and must swap shells as they grow. Diet, habitat and hermit crab pet care facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Caribbean_hermit_crab"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q1183820"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

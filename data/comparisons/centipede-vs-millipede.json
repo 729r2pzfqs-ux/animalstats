@@ -1,0 +1,55 @@
+{
+  "slug": "centipede-vs-millipede",
+  "summary": "The main difference between a centipede and a millipede is that centipedes have one pair of legs per body segment, a flattened body and venomous claws for hunting, while millipedes have two pairs of legs on most segments, a rounded body and eat dead plants. Centipedes are fast predators; millipedes are slow decomposers that curl up when threatened.",
+  "differences": [
+    {
+      "title": "Legs per segment",
+      "text": "Centipedes have one pair of legs on each body segment, sticking out to the sides. Millipedes have two pairs on most segments, tucked beneath the body. House centipedes have 15 pairs in total; large millipedes can have a few hundred legs."
+    },
+    {
+      "title": "Body shape",
+      "text": "Centipedes are flattened from top to bottom, which helps them squeeze into cracks. Millipedes are usually rounded or cylindrical, like a worm with legs, and have a harder, armor-like body."
+    },
+    {
+      "title": "Diet",
+      "text": "Centipedes are predators that eat insects, spiders and other small animals. Millipedes are detritivores that eat dead leaves, rotting wood and fungi, helping to recycle nutrients in soil."
+    },
+    {
+      "title": "Defense",
+      "text": "Centipedes defend themselves by running and biting with venomous front claws called forcipules. Millipedes cannot bite people; they coil into a spiral and release irritating, sometimes smelly chemicals."
+    },
+    {
+      "title": "Speed",
+      "text": "Centipedes are fast: house centipedes can run about 0.4 m per second. Millipedes are slow, moving their many legs in waves and plodding along the ground."
+    }
+  ],
+  "similarities": "Centipedes and millipedes are both myriapods, arthropods with long bodies divided into many segments and lots of legs. Both have antennae, breathe through small openings called spiracles, and need moist places to avoid drying out. Both are often found under logs and leaves and sometimes wander into homes, especially basements.",
+  "howToTell": [
+    "Count legs on one segment: one pair means centipede, two pairs means millipede.",
+    "Watch it move: a fast dash means centipede, a slow wave of legs means millipede.",
+    "Touch it gently with a stick: a millipede usually curls up; a centipede runs away.",
+    "Look at the shape: flat and spidery means centipede, round and worm-like means millipede."
+  ],
+  "faq": [
+    {
+      "question": "Which is more dangerous, a centipede or a millipede?",
+      "answer": "Centipedes can bite and inject venom, which is painful but rarely dangerous except from large tropical species. Millipedes cannot bite; their defensive fluids can irritate skin and eyes. Neither poses a serious risk to most people."
+    },
+    {
+      "question": "Do centipedes have 100 legs and millipedes 1,000?",
+      "answer": "No. Centipedes always have an odd number of leg pairs, from 15 to 191, so never exactly 100. Most millipedes have fewer than 400 legs; only one Australian species, described in 2021, has more than 1,000."
+    },
+    {
+      "question": "Are centipedes and millipedes insects?",
+      "answer": "No. Insects have six legs and three body parts. Centipedes and millipedes are myriapods, a separate group of arthropods with many body segments and legs, more closely related to crustaceans and insects than to spiders."
+    },
+    {
+      "question": "Why do I find millipedes and centipedes in my house?",
+      "answer": "Both come indoors seeking moisture, often in basements and bathrooms. Centipedes also follow insects they hunt. Reducing humidity, sealing gaps and clearing leaf litter near walls makes homes less inviting to both."
+    }
+  ],
+  "meta": {
+    "title": "Centipede vs Millipede: Legs, Bite, Diet & Speed",
+    "description": "Centipedes have one pair of legs per segment, run fast and bite; millipedes have two pairs, move slowly and eat dead plants. How to tell them apart."
+  }
+}

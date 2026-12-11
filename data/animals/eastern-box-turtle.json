@@ -1,0 +1,142 @@
+{
+ "slug": "eastern-box-turtle",
+ "commonName": "Eastern Box Turtle",
+ "scientificName": "Terrapene carolina",
+ "alternateNames": [
+  "Box turtle",
+  "Common box turtle"
+ ],
+ "nameSingular": "eastern box turtle",
+ "namePlural": "eastern box turtles",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Reptilia",
+  "classSlug": "reptiles",
+  "order": "Testudines",
+  "family": "Emydidae",
+  "genus": "Terrapene",
+  "species": "T. carolina"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 40,
+   "max": 50,
+   "unit": "years",
+   "context": "commonly; some exceed 100",
+   "display": "40–50+ years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 300,
+   "max": 600,
+   "unit": "g",
+   "context": "adults",
+   "display": "300–600 g (11–21 oz)"
+  },
+  "height": {
+   "min": 11,
+   "max": 20,
+   "unit": "cm",
+   "label": "Shell length",
+   "display": "11–20 cm (4.5–8 in)"
+  },
+  "speed": {
+   "min": 0.3,
+   "max": 0.3,
+   "unit": "km/h",
+   "verb": "move",
+   "context": "walking pace",
+   "display": "about 0.3 km/h (0.2 mph)"
+  },
+  "gestationPeriod": {
+   "min": 70,
+   "max": 90,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "about 70–90 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Earthworms, slugs, snails, insects, berries, mushrooms, flowers and carrion; young turtles eat more animal food, adults more plants and fungi.",
+  "habitat": [
+   "Deciduous forest",
+   "Meadows",
+   "Forest edges",
+   "Wetlands"
+  ],
+  "range": "Eastern United States from Maine and Michigan south to Florida and west to Texas, Kansas and Illinois, plus a small area of Mexico.",
+  "conservationStatus": "Vulnerable",
+  "iucnCategory": "VU",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The eastern box turtle is a small land turtle of the eastern United States, known for a hinged lower shell that lets it close up completely, like a box. Its high-domed shell is dark with yellow or orange markings, and males often have red eyes. Box turtles wander slowly through forests and meadows, eating worms, slugs, berries and mushrooms. They can live for many decades, often in the same small home range, and their slow breeding makes populations vulnerable to road deaths and collection.",
+ "answers": {
+  "lifespan": "Eastern box turtles commonly live 40–50 years or more in the wild, and some individuals have been documented at over 100 years. They do not breed until about 7–10 years old, and very few eggs survive to adulthood.",
+  "weight": "Adult eastern box turtles weigh about 300–600 g (11–21 oz). Males and females are similar in size, but males have a concave lower shell, thicker tails and often red eyes, while females usually have brown eyes.",
+  "size": "Eastern box turtles have a shell 11–20 cm (4.5–8 in) long, high-domed and dark brown or black with yellow, orange or olive markings. The lower shell has a hinge that lets the turtle seal itself inside.",
+  "speed": "Eastern box turtles walk slowly, at roughly 0.3 km/h (0.2 mph). Most spend their lives in a home range of only a few hectares and will try to return home if moved, sometimes walking long distances.",
+  "gestation": "Eastern box turtle eggs hatch in about 70–90 days. Females lay three to eight eggs in a shallow nest dug in sunny soil in early summer. Temperature determines sex: warm nests produce females and cool nests males.",
+  "diet": "Eastern box turtles eat earthworms, slugs, snails, insects, berries, mushrooms, flowers and carrion. They eat some mushrooms that are poisonous to people, which may make their meat toxic. Young turtles are more carnivorous, while adults eat more plants and fungi.",
+  "habitat": "Eastern box turtles live in deciduous forests, forest edges, meadows and near ponds and streams. They shelter under leaf litter and logs, soak in puddles in hot weather and hibernate underground in winter.",
+  "conservation": "Yes. The IUCN lists the eastern box turtle as Vulnerable. Road deaths, habitat loss, mowing, and collection for the pet trade are the main threats. Because adults live so long but breed slowly, losing even a few adults harms populations."
+ },
+ "funFacts": [
+  "A box turtle can close its hinged shell tightly enough to keep out most predators.",
+  "Box turtles can eat mushrooms that are poisonous to people.",
+  "Moving a box turtle far from home often causes it to wander until it dies trying to return.",
+  "Six US states have the eastern box turtle as their state reptile, including North Carolina and Tennessee.",
+  "Box turtles are not tortoises; they belong to the pond turtle family."
+ ],
+ "relatedAnimals": [
+  "red-eared-slider",
+  "russian-tortoise",
+  "galapagos-tortoise",
+  "sulcata-tortoise",
+  "green-sea-turtle"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do box turtles make good pets?",
+   "answer": "Box turtles are long-lived and need large outdoor-style enclosures, humidity, UV light and varied food, so they are harder pets than many expect. Taking them from the wild is illegal in many states and harms wild populations."
+  },
+  {
+   "question": "Should you move a box turtle across the road?",
+   "answer": "Yes, if it is safe. Carry it across in the direction it was heading and put it down off the road. Never take it home or move it to a different area, because box turtles depend on their home range."
+  },
+  {
+   "question": "Is a box turtle a tortoise?",
+   "answer": "No. Box turtles look like small tortoises and live on land, but they belong to the American pond turtle family. Their closest relatives are aquatic turtles such as sliders and painted turtles."
+  },
+  {
+   "question": "How can you tell how old a box turtle is?",
+   "answer": "Counting growth rings on the shell scutes gives a rough age for young turtles, but rings become unreliable after about 15–20 years as growth slows. Older turtles usually have smoother, worn shells."
+  }
+ ],
+ "meta": {
+  "title": "Eastern Box Turtle Facts: Lifespan, Size & Diet",
+  "description": "Eastern box turtles often live 40–50+ years, some over 100, with a 11–20 cm hinged shell. Diet, habitat, pet care and why moving them is harmful.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eastern_box_turtle"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Terrapene%20carolina&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Terrapene_carolina/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Terrapene_carolina"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

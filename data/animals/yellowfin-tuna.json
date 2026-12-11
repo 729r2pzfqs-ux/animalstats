@@ -1,0 +1,136 @@
+{
+ "slug": "yellowfin-tuna",
+ "commonName": "Yellowfin Tuna",
+ "scientificName": "Thunnus albacares",
+ "alternateNames": [
+  "Ahi",
+  "Ahi tuna"
+ ],
+ "nameSingular": "yellowfin tuna",
+ "namePlural": "yellowfin tuna",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Actinopterygii",
+  "classSlug": "fish",
+  "order": "Scombriformes",
+  "family": "Scombridae",
+  "genus": "Thunnus",
+  "species": "T. albacares"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 6,
+   "max": 7,
+   "unit": "years",
+   "context": "typical; maximum about 9 years",
+   "display": "6–7 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 30,
+   "max": 200,
+   "unit": "kg",
+   "context": "large adults; the record is about 176–193 kg",
+   "display": "up to about 200 kg (440 lb)"
+  },
+  "height": {
+   "min": 1.5,
+   "max": 2.4,
+   "unit": "m",
+   "label": "Length",
+   "display": "1.5–2.4 m (5–8 ft) for large adults"
+  },
+  "speed": {
+   "min": 75,
+   "max": 75,
+   "unit": "km/h",
+   "verb": "swim",
+   "context": "short bursts",
+   "display": "about 75 km/h (47 mph)"
+  },
+  "gestationPeriod": {
+   "min": 1,
+   "max": 1,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 1 day"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Fish such as flying fish, sardines, anchovies and mackerel, plus squid and crustaceans, hunted near the surface, often alongside dolphins.",
+  "habitat": [
+   "Open ocean",
+   "Tropical seas"
+  ],
+  "range": "Tropical and subtropical waters of the Atlantic, Indian and Pacific oceans, mostly between about 40°N and 40°S.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The yellowfin tuna is a large, fast tuna of warm oceans worldwide, named for its long yellow fins and the golden stripe along its side. It is the tuna most often sold as ahi in sushi and steaks, and a major part of canned light tuna. Yellowfin grow fast, reach over 2 m and 175 kg, and swim near the surface, often in schools with dolphins, which has led to dolphin deaths in fishing nets. Heavy fishing has reduced stocks in some oceans.",
+ "answers": {
+  "lifespan": "Yellowfin tuna usually live about 6–7 years, and the maximum known age is about 9 years. They grow fast and mature at two to three years, which helps them withstand fishing better than slower-growing bluefin tuna.",
+  "weight": "Large yellowfin tuna weigh about 30–200 kg (66–440 lb), and the all-tackle angling record is about 193 kg (427 lb). Most commercially caught yellowfin are much smaller, under about 50 kg.",
+  "size": "Large yellowfin tuna reach about 1.5–2.4 m (5–8 ft) long. In big adults the second dorsal and anal fins grow very long and sickle-shaped, and both are bright yellow, as are the small finlets toward the tail.",
+  "speed": "Yellowfin tuna can reach about 75 km/h (47 mph) in short bursts, making them among the fastest fish. They cruise much more slowly and constantly, since tuna must keep swimming to breathe.",
+  "gestation": "Yellowfin tuna eggs hatch in about 1 day in warm tropical water. Females spawn many times a year, releasing millions of tiny floating eggs, and the larvae drift in surface waters while growing.",
+  "diet": "Yellowfin tuna eat fish such as flying fish, sardines, anchovies and mackerel, plus squid and crustaceans. They hunt near the surface in schools, often with dolphins, seabirds or under floating objects.",
+  "habitat": "Yellowfin tuna live in the open ocean in tropical and subtropical waters, mostly in the upper 100 m, where water is warmer than about 18 °C. They sometimes dive deeper and travel long distances.",
+  "conservation": "No. The yellowfin tuna is listed as Least Concern on the IUCN Red List, but stocks are decreasing and some, such as in the Indian Ocean, have been overfished. Fishing is managed by regional fisheries commissions."
+ },
+ "funFacts": [
+  "Yellowfin tuna must keep swimming to push water over their gills.",
+  "In the eastern Pacific, yellowfin often swim with dolphins, which led to dolphin-safe tuna labels.",
+  "Ahi is the Hawaiian name for yellowfin and bigeye tuna.",
+  "Tuna can keep their muscles warmer than the surrounding water.",
+  "Yellowfin can grow from egg to over 1 m long in about two years."
+ ],
+ "relatedAnimals": [
+  "bluefin-tuna",
+  "sailfish",
+  "swordfish",
+  "bottlenose-dolphin",
+  "great-white-shark"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between yellowfin and bluefin tuna?",
+   "answer": "Bluefin tuna are much larger, up to about 3 m and 600 kg or more, live longer and prefer cooler waters. Yellowfin are smaller, grow faster, live in tropical seas and have long yellow fins and a gold side stripe."
+  },
+  {
+   "question": "Is yellowfin tuna the same as ahi?",
+   "answer": "Ahi is the Hawaiian name used for both yellowfin and bigeye tuna, and most ahi sold in restaurants and shops is yellowfin. It is popular raw in sushi and poke, and seared as ahi steak."
+  },
+  {
+   "question": "Is yellowfin tuna high in mercury?",
+   "answer": "Yellowfin has moderate mercury levels, more than skipjack tuna used in most canned light tuna, but less than bigeye, bluefin or swordfish. Health agencies advise limiting how often pregnant women and children eat it."
+  },
+  {
+   "question": "How fast can yellowfin tuna swim?",
+   "answer": "Yellowfin tuna can reach about 75 km/h in short bursts. Their torpedo-shaped bodies, stiff crescent tails and warm muscles make them among the fastest fish in the sea."
+  }
+ ],
+ "meta": {
+  "title": "Yellowfin Tuna (Ahi) Facts: Size, Speed & Lifespan",
+  "description": "Yellowfin tuna grow up to 2.4 m and 200 kg, swim at 75 km/h and live 6–7 years. Diet, habitat, ahi, mercury and yellowfin vs bluefin tuna facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Yellowfin_tuna"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Thunnus%20albacares&searchType=species"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q269781"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}
