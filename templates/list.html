@@ -12,6 +12,14 @@
     </p>
   </header>
 
+  {% if lst.chart %}
+  <figure class="card mt-4 p-4 sm:p-5">
+    <figcaption class="mb-2 text-sm font-semibold text-slate-900">Top {{ [lst.rows|length, 10]|min }} at a glance{% if lst.chart_log %} <span class="font-normal text-slate-500">(log scale)</span>{% endif %}</figcaption>
+    <div class="viz hidden sm:block">{{ lst.chart }}</div>
+    <div class="viz sm:hidden">{{ lst.chart_sm }}</div>
+    <p class="mt-2 text-xs text-slate-500">Solid bars show the typical range; figures and notes for every animal are in the table below.</p>
+  </figure>
+  {% endif %}
   <section aria-label="Ranking" class="card mt-4 overflow-x-auto">
     <table class="tbl">
       <thead><tr><th class="w-10">#</th><th>Animal</th><th>{{ lst.unit }}</th><th>Notes</th></tr></thead>

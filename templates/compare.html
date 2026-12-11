@@ -28,6 +28,19 @@
   </section>
   <p class="mt-2 text-xs text-slate-500">Figures shown are for the {{ A.commonName|lower }} (<em>{{ A.scientificName }}</em>) and the {{ B.commonName|lower }} (<em>{{ B.scientificName }}</em>).</p>
 
+  {% if cmp.charts %}
+  <h2 class="h2">{{ icon('scale', 'w-6 h-6 text-emerald-700') }} {{ A.commonName }} vs {{ B.commonName }} in numbers</h2>
+  <div class="grid gap-3 sm:grid-cols-2">
+    {% for ch in cmp.charts %}
+    <figure class="card p-4">
+      <figcaption class="mb-1 text-sm font-semibold text-slate-900">{{ ch.name }}</figcaption>
+      <div class="viz">{{ ch.svg }}</div>
+    </figure>
+    {% endfor %}
+  </div>
+  <p class="mt-2 text-xs text-slate-500">Solid bars show the typical adult range on a scale starting at zero; the same figures are in the table above.</p>
+  {% endif %}
+
   <h2 class="h2">{{ icon('scale', 'w-6 h-6 text-emerald-700') }} Key differences</h2>
   <div class="space-y-4">
     {% for d in t.differences %}
