@@ -16,6 +16,8 @@ from collections import Counter, OrderedDict
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
 
+from charts import range_bars
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "output")
 DATA = os.path.join(ROOT, "data")
@@ -86,6 +88,18 @@ def compile_css():
 
 def cap(s):
     return s[:1].upper() + s[1:]
+
+
+FACT_KEY = {"speed": "speed", "gestation": "gestationPeriod", "height": "height", "weight": "weight",
+            "lifespan": "lifespan", "longevity": "lifespan"}
+
+
+def norm_range(metric, fact):
+    """(low, high) of a fact in the metric's normalised unit (km/h, days, m, kg, years)."""
+    conv = {"weight": lambda u: TO_KG[u], "height": lambda u: TO_M[u], "lifespan": lambda u: TO_YEARS[u],
+            "longevity": lambda u: TO_YEARS[u]}.get(metric, lambda u: 1)
+    k = conv(fact["unit"])
+    return fact["min"] * k, fact["max"] * k
 
 
 def enrich(a):
@@ -174,23 +188,32 @@ def build_lists(defs, animals, classes):
             if flt.get("labels") and fact.get("label") not in flt["labels"]:
                 continue
             value, display, note = a["n"][d["metric"]], fact["display"], fact.get("context") or fact.get("label") or ""
+            used = fact
             if d["metric"] == "longevity":
                 capt = f.get("lifespanCaptivity")
                 if capt and capt["max"] * TO_YEARS[capt["unit"]] > a["n"]["lifespan"]:
-                    display, note = capt["display"], capt.get("context", "in human care")
+                    display, note, used = capt["display"], capt.get("context", "in human care"), capt
             if d["metric"] == "height":
                 note = fact["label"].lower()
             if value is None:
                 continue
-            rows.append((value, a, display, note))
+            rows.append((value, a, display, note, None, norm_range(d["metric"], used)))
         if d["metric"] != "curated":
             rows.sort(key=lambda r: (-r[0] if d["order"] == "desc" else r[0], r[1]["commonName"]))
         rows = rows[:d.get("limit", 25)]
         if len(rows) < 5:
             continue
         item = dict(d, url=f"/lists/{d['slug']}/", rows=[{"rank": i + 1, "animal": r[1], "display": r[2], "note": r[3],
-                                                         "detail": r[4] if len(r) > 4 else None}
+                                                         "detail": r[4] if len(r) > 4 else None,
+                                                         "range": r[5] if len(r) > 5 else None}
                                                         for i, r in enumerate(rows)])
+        if item["rows"][0]["range"]:
+            top = item["rows"][:10]
+            bars = [{"label": r["animal"]["commonName"], "href": r["animal"]["url"], "lo": r["range"][0], "hi": r["range"][1],
+                     "text": r["display"].split(" (")[0]} for r in top]
+            title = f"Bar chart of the top {len(top)}: {d['title'].lower()}"
+            item["chart"], item["chart_log"] = range_bars(bars, d["metric"], title)
+            item["chart_sm"], _ = range_bars(bars, d["metric"], title, stacked=True, log=item["chart_log"])
         out.append(item)
         for r in item["rows"]:
             r["animal"]["appearsInLists"].append({"title": d["title"], "url": item["url"], "rank": r["rank"]})
@@ -233,6 +256,25 @@ def main():
             text = json.load(open(path, encoding="utf-8"))
             comparisons.append(dict(c, text=text, A=animals[c["a"]], B=animals[c["b"]], url=f"/compare/{c['slug']}/"))
     for c in comparisons:
+        c["charts"] = []
+        for metric, key, name in (("weight", "weight", "Weight"), ("height", "height", "Size"),
+                                  ("lifespan", "lifespan", "Lifespan"), ("speed", "speed", "Top speed")):
+            fa, fb = c["A"]["facts"].get(key), c["B"]["facts"].get(key)
+            if not fa or not fb:
+                continue
+            bars = []
+            for an, fx in ((c["A"], fa), (c["B"], fb)):
+                lo, hi = norm_range(metric, fx)
+                bars.append({"label": an["commonName"], "lo": lo, "hi": hi, "text": fx["display"].split(" (")[0]})
+            if metric == "height":
+                same = fa["label"] == fb["label"]
+                name = fa["label"] if same else "Size"
+                if not same:
+                    for b, fx in zip(bars, (fa, fb)):
+                        b["text"] += f" ({fx['label'].lower()})"
+            svg, _ = range_bars(bars, metric, f"{name}: {c['A']['commonName']} vs {c['B']['commonName']}",
+                                colors=[0, 1], stacked=True, log=False)
+            c["charts"].append({"name": name, "svg": svg})
         for k in ("A", "B"):
             c[k].setdefault("comparisons", []).append(c)
 

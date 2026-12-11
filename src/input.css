@@ -43,3 +43,8 @@
 
   .ad-slot { @apply my-8 min-h-[280px] overflow-hidden text-center; }
 }
+
+@layer components {
+  .viz .viz-row:hover rect[fill="transparent"] { fill: #f8fafc; }
+  .viz .viz-label:hover { fill: #047857; text-decoration: underline; }
+}
