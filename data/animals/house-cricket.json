@@ -1,0 +1,127 @@
+{
+ "slug": "house-cricket",
+ "commonName": "House Cricket",
+ "scientificName": "Acheta domesticus",
+ "alternateNames": [
+  "Cricket",
+  "Feeder cricket"
+ ],
+ "nameSingular": "house cricket",
+ "namePlural": "house crickets",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Orthoptera",
+  "family": "Gryllidae",
+  "genus": "Acheta",
+  "species": "A. domesticus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 3,
+   "unit": "months",
+   "context": "as an adult; about 3 months from egg to death in warmth",
+   "display": "2–3 months"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 0.3,
+   "max": 0.5,
+   "unit": "g",
+   "context": "adults",
+   "display": "0.3–0.5 g (0.01–0.02 oz)"
+  },
+  "height": {
+   "min": 16,
+   "max": 21,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "16–21 mm (0.6–0.8 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 11,
+   "max": 14,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "11–14 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Plant material, seeds, fruit, fungi and dead insects; indoors they nibble crumbs, fabrics and paper, and farmed crickets eat grain-based feed.",
+  "habitat": [
+   "Houses",
+   "Garbage dumps",
+   "Grassland",
+   "Farms"
+  ],
+  "range": "Probably native to southwest Asia and North Africa; now worldwide, living wild in warm regions and in buildings elsewhere.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The house cricket is the light brown cricket sold as pet food and farmed for human food, and the species that has chirped in homes for centuries. Adults are about 16–21 mm long, with long antennae and powerful back legs, and males sing by rubbing their wings together. Native to warm parts of Asia and North Africa, house crickets spread with people and live outdoors in warm places and indoors elsewhere. They mature in about two months in warmth and live only a few months.",
+ "answers": {
+  "lifespan": "House crickets live about 2–3 months as adults, and roughly 3 months in total in warm conditions. Eggs hatch in about two weeks, and nymphs go through eight to ten molts in six to eight weeks. Cool temperatures slow development and lengthen life.",
+  "weight": "An adult house cricket weighs about 0.3–0.5 g (0.01–0.02 oz). Females are slightly heavier than males because of their eggs. Farmers raise them in enormous numbers as protein-rich food for reptiles and, increasingly, for people.",
+  "size": "Adult house crickets are 16–21 mm (0.6–0.8 in) long, light yellowish-brown with three dark bands across the head. Females have a long, needle-like ovipositor at the rear for laying eggs in soil.",
+  "speed": null,
+  "gestation": "House cricket eggs hatch in about 11–14 days at warm temperatures around 30 °C. A female lays up to about 100 eggs, pushing them singly into damp soil or sand with her ovipositor.",
+  "diet": "House crickets are omnivores. They eat plants, seeds, fruit, fungi and dead or weak insects, including other crickets. Indoors they feed on crumbs and can chew holes in wool, silk and paper.",
+  "habitat": "House crickets live wherever it is warm: homes, bakeries, garbage dumps and greenhouses, and outdoors in warm climates. In cooler regions they survive mainly indoors, often near heat sources such as boilers and kitchens.",
+  "conservation": "No. The house cricket has not been assessed by the IUCN and is extremely common. Billions are farmed each year for pet food and human food, although wild populations in Europe have declined in some areas."
+ },
+ "funFacts": [
+  "Only male crickets chirp, by rubbing a scraper on one wing against a file on the other.",
+  "Crickets hear through ear membranes on their front legs.",
+  "Chirping speed rises with temperature, so crickets can roughly serve as thermometers.",
+  "The house cricket is one of the insects approved as food in the European Union.",
+  "A cricket virus wiped out many North American cricket farms in 2009–2010."
+ ],
+ "relatedAnimals": [
+  "differential-grasshopper",
+  "american-cockroach",
+  "praying-mantis",
+  "ladybug",
+  "leopard-gecko"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a cricket and a grasshopper?",
+   "answer": "Crickets have long, thread-like antennae, are mostly active at night and sing by rubbing their wings. Grasshoppers have short antennae, are active by day and usually sing by rubbing their legs against their wings."
+  },
+  {
+   "question": "Why do crickets chirp at night?",
+   "answer": "Male crickets chirp to attract females and warn rival males. They sing at night because they are active then and it hides them from daytime predators such as birds. The chirps stop when danger approaches."
+  },
+  {
+   "question": "Do crickets bite?",
+   "answer": "House crickets can nip with their small jaws, but they rarely bite people and cannot break the skin in a harmful way. They are not venomous and do not spread disease, though large indoor numbers can damage fabrics."
+  },
+  {
+   "question": "How do I get rid of crickets in my house?",
+   "answer": "Sealing gaps around doors and foundations, reducing moisture and turning off outdoor lights at night keeps crickets out. Sticky traps work indoors. Crickets that get in usually die once it is cool and dry."
+  }
+ ],
+ "meta": {
+  "title": "House Cricket Facts: Lifespan, Size, Chirping & Diet",
+  "description": "House crickets live 2–3 months as adults, grow 16–21 mm long and weigh under half a gram. Why they chirp, what they eat and cricket vs grasshopper.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/House_cricket"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q27711"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

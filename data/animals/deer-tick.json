@@ -1,0 +1,121 @@
+{
+ "slug": "deer-tick",
+ "commonName": "Deer Tick",
+ "scientificName": "Ixodes scapularis",
+ "alternateNames": [
+  "Blacklegged tick",
+  "Tick"
+ ],
+ "nameSingular": "deer tick",
+ "namePlural": "deer ticks",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Arachnida",
+  "classSlug": "invertebrates",
+  "order": "Ixodida",
+  "family": "Ixodidae",
+  "genus": "Ixodes",
+  "species": "I. scapularis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 3,
+   "unit": "years",
+   "context": "full life cycle, with one blood meal per stage",
+   "display": "2–3 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 1,
+   "max": 3,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "1–3 mm (0.04–0.12 in) unfed; up to 10 mm engorged"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 30,
+   "max": 60,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 1–2 months"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Blood only, one meal per life stage: larvae and nymphs feed mainly on mice, chipmunks and birds, adults mainly on white-tailed deer.",
+  "habitat": [
+   "Deciduous forest",
+   "Leaf litter",
+   "Tall grass",
+   "Forest edges"
+  ],
+  "range": "Eastern and central United States and southeastern Canada, spreading north with warmer winters; a close relative lives on the Pacific coast.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Increasing"
+ },
+ "description": "The deer tick, or blacklegged tick, is the tick that spreads Lyme disease in eastern North America. It is a tiny arachnid with eight legs: unfed adults are about 3 mm long and nymphs are the size of a poppy seed. Ticks do not jump or fly; they climb grass and leaf litter and wait to grab a passing host. Each life stage takes one blood meal over several days. The species has spread widely since the 1970s along with growing deer numbers.",
+ "answers": {
+  "lifespan": "A deer tick's life cycle usually takes 2–3 years, from egg to larva, nymph and adult, with one blood meal at each stage. Adult females die soon after laying eggs. Ticks spend most of their life off the host, waiting in leaf litter.",
+  "weight": null,
+  "size": "Unfed adult deer ticks are about 3 mm (0.12 in) long, nymphs about 1–2 mm and larvae under 1 mm. A blood-filled female can swell to about 10 mm. Adult females are reddish-orange with a black shield; males are all dark.",
+  "speed": null,
+  "gestation": "Deer tick eggs hatch in about 1–2 months. An engorged female drops off her host in spring and lays a single mass of around 1,500–3,000 eggs in leaf litter, then dies. The six-legged larvae hatch in summer.",
+  "diet": "Deer ticks feed only on blood. Larvae and nymphs feed mostly on white-footed mice, chipmunks, shrews and ground birds, and adults mostly on white-tailed deer. They also bite people, dogs, cats and horses.",
+  "habitat": "Deer ticks live in deciduous and mixed forests, especially in leaf litter, shady trail edges and tall grass near woods. They need humid ground conditions and are most active from spring to autumn, with adults also active on mild winter days.",
+  "conservation": "No. The deer tick has not been evaluated by the IUCN and is increasing. It spreads Lyme disease, anaplasmosis, babesiosis and Powassan virus, and its range has grown with deer populations and milder winters."
+ },
+ "funFacts": [
+  "Most Lyme disease cases come from nymph-stage deer ticks, which are barely bigger than a poppy seed.",
+  "Ticks find hosts by questing: climbing plants and waving their front legs to grab passers-by.",
+  "Ticks sense carbon dioxide, heat and movement with organs on their front legs.",
+  "A tick usually needs to be attached for 24–36 hours or more to pass on Lyme disease bacteria.",
+  "Deer ticks are not insects; like spiders and scorpions, adults have eight legs."
+ ],
+ "relatedAnimals": [
+  "cat-flea",
+  "bed-bug",
+  "white-tailed-deer",
+  "house-mouse",
+  "mosquito"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "How do you remove a tick?",
+   "answer": "Use fine-tipped tweezers to grasp the tick as close to the skin as possible and pull straight up with steady pressure. Clean the area afterward. Avoid twisting, burning or coating the tick, which can leave mouthparts behind or make it release more fluid."
+  },
+  {
+   "question": "Do all deer ticks carry Lyme disease?",
+   "answer": "No. The share of infected deer ticks varies widely by region, from a few percent to about half of adults in parts of the Northeast. Prompt removal greatly lowers the risk of infection."
+  },
+  {
+   "question": "What is the difference between a deer tick and a dog tick?",
+   "answer": "Deer ticks are smaller, with a plain black shield and, in females, a reddish body. American dog ticks are larger, about 5 mm, with white or silvery markings on the shield. Dog ticks do not spread Lyme disease."
+  },
+  {
+   "question": "When are deer ticks most active?",
+   "answer": "Nymphs are most active in late spring and early summer, which is the peak Lyme disease season. Adults are active in autumn and on mild days in winter and early spring. Larvae appear in late summer."
+  }
+ ],
+ "meta": {
+  "title": "Deer Tick Facts: Size, Life Cycle, Lyme Disease",
+  "description": "Deer ticks (blacklegged ticks) are 1–3 mm long and live 2–3 years with one blood meal per stage. Life cycle, Lyme disease, removal and deer vs dog tick.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ixodes_scapularis"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Ixodes_scapularis/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

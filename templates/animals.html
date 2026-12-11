@@ -6,6 +6,7 @@
   <nav aria-label="Letters" class="mt-4 flex flex-wrap gap-1.5 text-sm font-semibold">
     {% for letter in letters %}<a href="#{{ letter }}" class="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-300 bg-white hover:border-emerald-600 hover:text-emerald-700">{{ letter }}</a>{% endfor %}
   </nav>
+  <p class="mt-4 text-sm text-slate-600">Looking for a letter? See the <a href="/animals-that-start-with-a/" class="link">animals that start with each letter</a>, with alternative names included.</p>
   {% for letter, items in letters.items() %}
   <h2 class="h2" id="{{ letter }}">{{ letter }}</h2>
   <ul class="grid grid-cols-1 gap-x-6 gap-y-1.5 sm:grid-cols-2 md:grid-cols-3">

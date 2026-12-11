@@ -1,0 +1,127 @@
+{
+ "slug": "fruit-fly",
+ "commonName": "Fruit Fly",
+ "scientificName": "Drosophila melanogaster",
+ "alternateNames": [
+  "Common fruit fly",
+  "Vinegar fly"
+ ],
+ "nameSingular": "fruit fly",
+ "namePlural": "fruit flies",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Diptera",
+  "family": "Drosophilidae",
+  "genus": "Drosophila",
+  "species": "D. melanogaster"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 40,
+   "max": 50,
+   "unit": "days",
+   "context": "as an adult at room temperature",
+   "display": "40–50 days"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 0.2,
+   "max": 0.3,
+   "unit": "mg",
+   "context": "adults",
+   "display": "about 0.2–0.3 mg (0.00001 oz)"
+  },
+  "height": {
+   "min": 2.5,
+   "max": 3,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "2.5–3 mm (0.1 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 1,
+   "max": 1,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 1 day"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Yeast and bacteria growing on ripe and rotting fruit, vinegar, wine and other fermenting sugary foods; larvae feed in the same fermenting material.",
+  "habitat": [
+   "Kitchens",
+   "Orchards",
+   "Compost",
+   "Markets"
+  ],
+  "range": "Probably native to sub-Saharan Africa; now worldwide wherever people store fruit, from homes and markets to orchards.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The common fruit fly is the tiny tan fly with red eyes that hovers around ripe bananas and wine glasses, and one of the most important animals in science. About 3 mm long, it breeds in fermenting fruit and can go from egg to adult in about 10 days at room temperature. Because it is easy to keep and breeds fast, it has been studied for more than a century, leading to discoveries in genetics, development and the body clock that have earned several Nobel Prizes.",
+ "answers": {
+  "lifespan": "Fruit flies live about 40–50 days as adults at room temperature, and the full cycle from egg to adult takes only about 10 days at 25 °C. Cooler temperatures slow development and lengthen life, while heat shortens it.",
+  "weight": "An adult fruit fly weighs about 0.2–0.3 mg (0.00001 oz), with females heavier than males. It would take roughly 4,000 fruit flies to make up a single gram, and well-fed laboratory flies are heavier than wild ones.",
+  "size": "Adult fruit flies are about 2.5–3 mm (0.1 in) long, tan with bright red eyes and dark bands on the abdomen. Males are smaller and have a darker, rounded rear end, while females have a pointed abdomen.",
+  "speed": null,
+  "gestation": "Fruit fly eggs hatch in about 1 day at room temperature. Females lay roughly 400 eggs in their lives, a few dozen a day, on the surface of fermenting fruit. Larvae feed for about four days before pupating.",
+  "diet": "Fruit flies feed on yeast and bacteria growing on ripe or rotting fruit, vinegar, wine, beer, juice and other fermenting sugary foods. Larvae burrow into the same material and eat the yeasts as it ferments.",
+  "habitat": "Fruit flies live wherever fruit ripens and ferments: kitchens, restaurants, markets, orchards, compost heaps and wineries. They can breed in a drain, a mop or a single forgotten piece of fruit.",
+  "conservation": "No. The fruit fly has not been assessed by the IUCN and is common worldwide. It is raised in huge numbers in laboratories, where it remains one of the most widely used animals in biological research."
+ },
+ "funFacts": [
+  "About three-quarters of known human disease genes have a recognizable match in the fruit fly.",
+  "Research on fruit flies has led to at least six Nobel Prizes, including for discoveries about the body clock.",
+  "Fruit flies were among the first animals sent into space, in 1947.",
+  "Fruit flies were used in the 1910s to show that genes are carried on chromosomes.",
+  "A fruit fly beats its wings about 200 times a second."
+ ],
+ "relatedAnimals": [
+  "housefly",
+  "mosquito",
+  "honey-bee",
+  "ladybug",
+  "dragonfly"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Where do fruit flies come from?",
+   "answer": "Fruit flies often come into homes as eggs or larvae on fruit and vegetables bought from shops, or fly in from outside. They then breed in ripe fruit, drains, bins and anything fermenting, so a few flies can become many in days."
+  },
+  {
+   "question": "How do you get rid of fruit flies?",
+   "answer": "Throw away overripe fruit, clean drains and bins and store fruit in the fridge. A trap made from a jar of cider vinegar with a drop of dish soap, or a jar with a paper cone, catches the adults."
+  },
+  {
+   "question": "Do fruit flies bite?",
+   "answer": "No. Fruit flies do not bite people and are not known to spread serious disease. They can carry bacteria from rotting food and drains to fresh food, so infestations are mainly a hygiene and nuisance problem."
+  },
+  {
+   "question": "Why are fruit flies used in research?",
+   "answer": "Fruit flies are cheap, breed every 10 days, have only four pairs of chromosomes and share many genes with people. Scientists can study genetics, development, aging and behavior over many generations quickly."
+  }
+ ],
+ "meta": {
+  "title": "Fruit Fly Facts: Lifespan, Size & Life Cycle",
+  "description": "Fruit flies live 40–50 days as adults, are about 3 mm long and go from egg to adult in 10 days. Where they come from, diet and research facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drosophila_melanogaster"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Drosophila_melanogaster/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

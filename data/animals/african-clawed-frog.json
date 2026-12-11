@@ -1,0 +1,135 @@
+{
+ "slug": "african-clawed-frog",
+ "commonName": "African Clawed Frog",
+ "scientificName": "Xenopus laevis",
+ "alternateNames": [
+  "Xenopus",
+  "Platanna"
+ ],
+ "nameSingular": "African clawed frog",
+ "namePlural": "African clawed frogs",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Amphibia",
+  "classSlug": "amphibians",
+  "order": "Anura",
+  "family": "Pipidae",
+  "genus": "Xenopus",
+  "species": "X. laevis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "in captivity; up to 30",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 60,
+   "max": 200,
+   "unit": "g",
+   "context": "adults; females are larger",
+   "display": "60–200 g (2.1–7 oz)"
+  },
+  "height": {
+   "min": 5,
+   "max": 12,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "5–12 cm (2–5 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 2,
+   "max": 4,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 2–4 days to hatch"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Almost anything it can catch underwater: insects, larvae, worms, crustaceans, small fish, tadpoles and frogs, plus carrion, found by touch and smell.",
+  "habitat": [
+   "Ponds",
+   "Lakes",
+   "Streams",
+   "Wetlands"
+  ],
+  "range": "Sub-Saharan Africa, especially southern and eastern Africa; invasive populations in California, Chile, France, Portugal and elsewhere.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The African clawed frog is a flat, fully aquatic frog from southern Africa with clawed hind toes, no tongue and eyes on top of its head. It rarely leaves the water, feeding by shoving food into its mouth with its hands. It became one of the most important animals in science, first as a pregnancy test in the 1930s to 1950s and later in research on development and genetics. Escaped and released frogs have formed invasive populations on several continents.",
+ "answers": {
+  "lifespan": "African clawed frogs live about 15–20 years in captivity, and some reach 30. Lifespans in the wild are less well known but are probably shorter because of predators such as birds, fish and snakes.",
+  "weight": "Adult African clawed frogs weigh about 60–200 g (2–7 oz). Females are larger and much heavier than males, sometimes nearly twice their weight, with a fleshy flap near the vent.",
+  "size": "African clawed frogs are 5–12 cm (2–5 in) long, with a flattened body, small head and large, fully webbed hind feet with three black claws. They are olive or grey-brown with darker blotches and a pale belly.",
+  "speed": null,
+  "gestation": "African clawed frog eggs hatch in about 2–4 days. A female can lay thousands of eggs, attaching them singly to plants and rocks. Tadpoles filter-feed and turn into froglets in about two months.",
+  "diet": "African clawed frogs eat almost any animal food they can catch underwater, including insects, larvae, worms, crustaceans, small fish, tadpoles and other frogs. They have no tongue and push food into their mouths with their front hands.",
+  "habitat": "African clawed frogs live in still or slow-moving water: ponds, lakes, dams, streams and swamps, even muddy or stagnant ones. In droughts they bury themselves in mud and wait for rain.",
+  "conservation": "No. The African clawed frog is Least Concern on the IUCN Red List and is common. Introduced populations are invasive, and the global trade in these frogs may have helped spread the chytrid fungus that has devastated amphibians."
+ },
+ "funFacts": [
+  "From the 1930s to the 1950s, African clawed frogs were used as pregnancy tests: a woman's urine made the frog lay eggs.",
+  "African clawed frogs have no tongue and no external ears.",
+  "They sense movement in the water with a line of sense organs along their sides, like fish.",
+  "In 1962 British scientist John Gurdon cloned frogs using Xenopus, work that later won a Nobel Prize.",
+  "Males call underwater with clicks produced inside the throat."
+ ],
+ "relatedAnimals": [
+  "american-bullfrog",
+  "axolotl",
+  "cane-toad",
+  "red-eyed-tree-frog",
+  "eastern-newt"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do African clawed frogs make good pets?",
+   "answer": "African clawed frogs are hardy, long-lived and fun to watch, but they need a secure, covered aquarium because they can jump out. They are illegal to own in some US states, including California, because they become invasive."
+  },
+  {
+   "question": "What is the difference between an African clawed frog and an African dwarf frog?",
+   "answer": "African dwarf frogs are tiny, about 3 cm, with webbed front feet, and live peacefully with small fish. African clawed frogs grow up to 12 cm, have unwebbed hands and will eat fish. Young clawed frogs are often mislabeled as dwarf frogs."
+  },
+  {
+   "question": "Why were African clawed frogs used as pregnancy tests?",
+   "answer": "Female clawed frogs lay eggs when injected with urine containing the hormone hCG, which is made in pregnancy. This Hogben test was widely used from the 1930s until modern chemical tests replaced it in the 1960s."
+  },
+  {
+   "question": "Can African clawed frogs live out of water?",
+   "answer": "They are fully aquatic and need water to breathe comfortably and feed, though they breathe air at the surface. During droughts they can survive for months buried in mud, or crawl short distances overland to new ponds."
+  }
+ ],
+ "meta": {
+  "title": "African Clawed Frog Facts: Lifespan, Size & Diet",
+  "description": "African clawed frogs live 15–20 years in captivity, grow 5–12 cm long and have no tongue. Diet, habitat, pregnancy tests, pet care and invasive spread.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/African_clawed_frog"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Xenopus%20laevis&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Xenopus_laevis/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Xenopus_laevis"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

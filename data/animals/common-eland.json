@@ -1,0 +1,142 @@
+{
+ "slug": "common-eland",
+ "commonName": "Common Eland",
+ "scientificName": "Taurotragus oryx",
+ "alternateNames": [
+  "Eland",
+  "Southern eland"
+ ],
+ "nameSingular": "common eland",
+ "namePlural": "common elands",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Artiodactyla",
+  "family": "Bovidae",
+  "genus": "Taurotragus",
+  "species": "T. oryx"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "in the wild; up to about 25 in captivity",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 300,
+   "max": 942,
+   "unit": "kg",
+   "context": "females 300–600 kg, males 400–942 kg",
+   "display": "300–942 kg (660–2,100 lb)"
+  },
+  "height": {
+   "min": 1.25,
+   "max": 1.8,
+   "unit": "m",
+   "label": "Shoulder height",
+   "display": "1.25–1.8 m (4.1–5.9 ft)"
+  },
+  "speed": {
+   "min": 40,
+   "max": 40,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "short bursts; trots for long distances",
+   "display": "about 40 km/h (25 mph)"
+  },
+  "gestationPeriod": {
+   "min": 270,
+   "max": 280,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 9 months"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Leaves, shoots, fruits and flowers of shrubs and trees, plus grasses in the wet season; elands can go long periods without drinking.",
+  "habitat": [
+   "Savanna",
+   "Grassland",
+   "Woodland",
+   "Semi-desert"
+  ],
+  "range": "Eastern and southern Africa, from Ethiopia and Kenya south through Tanzania, Zambia and Zimbabwe to South Africa and Namibia.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The common eland is one of the largest antelopes in the world, an ox-like animal with spiral horns on both sexes, a dewlap hanging from the throat and pale tan coat with thin white stripes. Big bulls can weigh close to a tonne. Despite their size, elands can jump over 2 m from a standing start. They live in herds on savannas and grasslands across eastern and southern Africa, browsing more than grazing, and are tame enough that they have been farmed for meat and milk.",
+ "answers": {
+  "lifespan": "Common elands live about 15–20 years in the wild and up to about 25 years in captivity. Adults have few predators apart from lions, so most deaths come from drought, disease or old age.",
+  "weight": "Male common elands weigh 400–942 kg (880–2,080 lb) and females 300–600 kg (660–1,320 lb). Only the giant eland rivals it as the largest antelope, and old bulls keep growing heavier with age.",
+  "size": "Common elands stand 1.25–1.8 m (4.1–5.9 ft) at the shoulder. Both sexes have tightly spiraled horns up to about 1 m long, and males have a large dewlap and a tuft of dark hair on the forehead.",
+  "speed": "Common elands can run at about 40 km/h (25 mph) for short bursts but tire quickly. They are better at trotting long distances and at jumping, clearing more than 2 m from a standstill.",
+  "gestation": "Common eland pregnancy lasts about 9 months, roughly 270–280 days. A female has a single calf, which hides in grass for its first weeks, then joins a nursery group of young calves within the herd.",
+  "diet": "Common elands mainly browse leaves, shoots, fruits and flowers of trees and shrubs, and eat fresh grass in the wet season. They can survive without drinking for long periods by getting water from food.",
+  "habitat": "Common elands live in savanna, open woodland, grassland, mountain slopes and semi-desert. They avoid dense forest and wander widely, following rain and fresh growth in herds that can number hundreds.",
+  "conservation": "No. The common eland is Least Concern on the IUCN Red List, with over 100,000 animals, many in protected areas and on private land. It has disappeared from parts of its former range because of hunting and farming."
+ },
+ "funFacts": [
+  "Despite weighing up to a tonne, an eland can jump about 2.5 m high from a standstill.",
+  "Walking elands make a loud clicking sound, possibly from their knee joints.",
+  "The eland was one of the most painted animals in San rock art.",
+  "Elands have been farmed for milk and meat in Russia and southern Africa.",
+  "Both male and female elands have spiral horns."
+ ],
+ "relatedAnimals": [
+  "impala",
+  "blue-wildebeest",
+  "african-buffalo",
+  "giraffe",
+  "springbok"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the largest antelope?",
+   "answer": "The giant eland and common eland are the two largest antelopes. Giant eland bulls are a bit taller, while common eland bulls can be slightly heavier, both approaching a tonne. They are much larger than other antelopes."
+  },
+  {
+   "question": "How high can an eland jump?",
+   "answer": "Elands can clear more than 2 m from a standing start, and young elands can jump about 3 m. That is remarkable for an animal that can weigh as much as a small car."
+  },
+  {
+   "question": "What eats an eland?",
+   "answer": "Lions are the main predators of adult elands. Spotted hyenas and African wild dogs take calves and weakened adults, and leopards may kill young calves. Healthy adult bulls are rarely attacked."
+  },
+  {
+   "question": "Are elands aggressive?",
+   "answer": "Elands are usually calm and shy and among the easiest antelopes to tame. Bulls can be dangerous if cornered or during the rut, but elands generally run from people rather than attack."
+  }
+ ],
+ "meta": {
+  "title": "Eland Facts: Size, Weight, Jump Height & Lifespan",
+  "description": "Common elands weigh up to 942 kg, stand 1.25–1.8 m tall and live 15–20 years. They can jump over 2 m. Diet, horns, habitat and largest antelope facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Common_eland"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Taurotragus%20oryx&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Taurotragus_oryx/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Taurotragus_oryx"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

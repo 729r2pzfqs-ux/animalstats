@@ -1,0 +1,120 @@
+{
+ "slug": "differential-grasshopper",
+ "commonName": "Differential Grasshopper",
+ "scientificName": "Melanoplus differentialis",
+ "alternateNames": [
+  "Grasshopper"
+ ],
+ "nameSingular": "differential grasshopper",
+ "namePlural": "differential grasshoppers",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Orthoptera",
+  "family": "Acrididae",
+  "genus": "Melanoplus",
+  "species": "M. differentialis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 3,
+   "unit": "months",
+   "context": "as an adult; the whole life cycle takes about a year",
+   "display": "2–3 months"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 28,
+   "max": 50,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "28–50 mm (1.1–2 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 270,
+   "max": 300,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 9–10 months, overwintering"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Leaves and stems of weeds, grasses and crops including corn, alfalfa, soybeans, cotton and vegetables; adults also scavenge dead insects.",
+  "habitat": [
+   "Grassland",
+   "Farmland",
+   "Roadsides",
+   "Gardens"
+  ],
+  "range": "Most of the United States except the far northeast and northwest, plus northern Mexico; most common in the Great Plains and Midwest.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The differential grasshopper is one of the largest and most familiar grasshoppers in North America, a yellow-green insect with black chevron marks on its hind legs. It is a major crop pest across the Great Plains and Midwest, feeding on corn, alfalfa, soybeans and garden plants. Like other grasshoppers it has short antennae, is active by day and jumps with long back legs. It lives one year: eggs overwinter in soil, hatch in late spring and become adults in summer.",
+ "answers": {
+  "lifespan": "A differential grasshopper lives about a year in total, but only 2–3 months as an adult. Eggs laid in late summer overwinter in the soil, hatch in May or June, and nymphs reach adulthood in about 6–8 weeks. Adults die with the autumn frosts.",
+  "weight": null,
+  "size": "Differential grasshoppers are 28–50 mm (1.1–2 in) long: adult males grow to 28–37 mm and females to 34–50 mm. They are yellowish to olive green, with bold black chevron markings on the outside of the large hind legs.",
+  "speed": null,
+  "gestation": "Differential grasshopper eggs take about 9–10 months to hatch because they pass the winter in the soil. Females lay up to six egg pods in soft, weedy ground in late summer, and the young hatch the following late spring.",
+  "diet": "Differential grasshoppers eat leaves and stems of weeds, grasses and many crops, including corn, alfalfa, soybeans, cotton and vegetables. In outbreak years they can strip fields. Adults also scavenge dead insects for protein.",
+  "habitat": "Differential grasshoppers live in lush, weedy places such as field margins, ditches, roadsides, pastures and gardens, especially where moisture keeps plants green. They are found across most of the United States.",
+  "conservation": "No. The differential grasshopper has not been assessed by the IUCN and is abundant. It is managed as an agricultural pest, and outbreaks in hot, dry years can cause serious crop losses."
+ },
+ "funFacts": [
+  "Grasshoppers hear with ear-like organs on the sides of the abdomen.",
+  "A grasshopper can jump about 20 times its body length using its large back legs.",
+  "When handled, grasshoppers may spit brown fluid, often called tobacco juice, as a defense.",
+  "Locusts are grasshoppers that change color and behavior when crowded and form swarms.",
+  "Grasshoppers are eaten by people in many countries, including Mexico, where they are called chapulines."
+ ],
+ "relatedAnimals": [
+  "house-cricket",
+  "praying-mantis",
+  "monarch-butterfly",
+  "ladybug",
+  "dragonfly"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a grasshopper and a cricket?",
+   "answer": "Grasshoppers have short antennae, are active in daytime, eat mainly plants and sing by rubbing a back leg on a wing. Crickets have antennae longer than their bodies, are active at night, eat a wider diet and sing with their wings."
+  },
+  {
+   "question": "Do grasshoppers bite?",
+   "answer": "Grasshoppers can nip with their chewing mouthparts if handled, but they are not venomous and rarely break the skin. They are harmless to people, although large numbers can badly damage gardens and crops."
+  },
+  {
+   "question": "What eats grasshoppers?",
+   "answer": "Birds, rodents, lizards, snakes, frogs, spiders and many insects such as praying mantises eat grasshoppers. Blister beetle larvae and some flies attack grasshopper eggs, and a fungus can kill large numbers in wet years."
+  },
+  {
+   "question": "Can grasshoppers fly?",
+   "answer": "Yes. Adult differential grasshoppers have full wings and fly short distances, usually after jumping. Nymphs have no working wings and can only hop until their final molt."
+  }
+ ],
+ "meta": {
+  "title": "Grasshopper Facts: Lifespan, Size & Diet (Differential)",
+  "description": "Differential grasshoppers live about a year, including 2–3 months as adults, and grow 28–50 mm long. What they eat, how they jump and vs crickets.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Differential_grasshopper"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Melanoplus_differentialis/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

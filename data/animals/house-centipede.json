@@ -1,0 +1,121 @@
+{
+ "slug": "house-centipede",
+ "commonName": "House Centipede",
+ "scientificName": "Scutigera coleoptrata",
+ "alternateNames": [
+  "Centipede"
+ ],
+ "nameSingular": "house centipede",
+ "namePlural": "house centipedes",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Chilopoda",
+  "classSlug": "invertebrates",
+  "order": "Scutigeromorpha",
+  "family": "Scutigeridae",
+  "genus": "Scutigera",
+  "species": "S. coleoptrata"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 3,
+   "max": 7,
+   "unit": "years",
+   "context": "including several years as a juvenile",
+   "display": "3–7 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 25,
+   "max": 35,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "25–35 mm (1–1.4 in)"
+  },
+  "speed": {
+   "min": 1.4,
+   "max": 1.5,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "about 0.4 m per second",
+   "display": "1.4–1.5 km/h (0.9 mph)"
+  },
+  "gestationPeriod": null
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Small household insects and arachnids such as silverfish, cockroaches, termites, spiders, bed bugs, flies and moths, caught at night and killed with venomous forcipules.",
+  "habitat": [
+   "Houses",
+   "Basements",
+   "Caves",
+   "Leaf litter"
+  ],
+  "range": "Native to the Mediterranean region; now found in homes worldwide, especially across North America, Europe and Asia.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The house centipede is the long-legged, fast-running centipede found in basements and bathrooms around the world. Adults have 15 pairs of very long legs and long antennae, and the body is only about 25–35 mm long. Originally from the Mediterranean, it spread with people and now lives in houses far to the north. House centipedes hunt at night, using speed and venom to catch insects and spiders, and are harmless to people apart from an occasional mild bite.",
+ "answers": {
+  "lifespan": "House centipedes live 3–7 years, which is long for a household arthropod. Young hatch with only four pairs of legs and add more with each molt, taking about three years to reach adulthood. Adults keep molting and growing through the rest of their lives.",
+  "weight": null,
+  "size": "An adult house centipede's body is 25–35 mm (1–1.4 in) long, but its 15 pairs of legs and long antennae make it look 7–10 cm across. The rear legs are the longest and are often mistaken for a second pair of antennae.",
+  "speed": "House centipedes run at about 0.4 m per second, roughly 1.4–1.5 km/h (0.9 mph). That is extremely fast for an animal 3 cm long, and they can dart across a floor or wall in a moment.",
+  "gestation": null,
+  "diet": "House centipedes eat insects and other small arthropods, including silverfish, cockroaches, termites, spiders, bed bugs, flies and moths. They pounce on prey, sometimes lassoing it with their legs, and inject venom through modified front legs called forcipules.",
+  "habitat": "House centipedes prefer damp, dark places: basements, bathrooms, closets, crawl spaces and drains. Outdoors in warm climates they live under stones, bark and leaf litter. They are active at night and hide during the day.",
+  "conservation": "No. The house centipede has not been evaluated by the IUCN and is abundant worldwide. It is a common household species that has spread far beyond its native Mediterranean range with human buildings."
+ },
+ "funFacts": [
+  "Despite the name, centipedes never have 100 legs; adult house centipedes have 30.",
+  "A house centipede can shed a leg to escape a predator and grow it back at the next molt.",
+  "House centipedes have compound eyes, which is unusual among centipedes.",
+  "They sometimes trap prey by wrapping it in their legs, a technique called lassoing.",
+  "In many homes they help control cockroaches, silverfish and other pests."
+ ],
+ "relatedAnimals": [
+  "american-giant-millipede",
+  "american-cockroach",
+  "common-house-spider",
+  "black-widow",
+  "emperor-scorpion"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are house centipedes dangerous?",
+   "answer": "No. House centipedes rarely bite people, and their jaws can barely break human skin. A bite feels like a mild bee sting at worst and fades within hours. They are not known to spread disease or damage homes."
+  },
+  {
+   "question": "Why do I have house centipedes in my house?",
+   "answer": "House centipedes come indoors for moisture and food. A home with damp basements or bathrooms and plenty of insects, such as silverfish or cockroaches, suits them. Reducing humidity and other pests usually reduces centipedes."
+  },
+  {
+   "question": "How many legs does a house centipede have?",
+   "answer": "An adult house centipede has 15 pairs, or 30 legs. Newly hatched young have only four pairs and gain more legs as they molt over their first few years."
+  },
+  {
+   "question": "Should I kill house centipedes?",
+   "answer": "Many people leave them alone because they eat cockroaches, silverfish, bed bugs, termites and spiders. They are harmless to people, pets and furniture, though their speed and many legs can be unsettling."
+  }
+ ],
+ "meta": {
+  "title": "House Centipede Facts: Legs, Lifespan & Are They Dangerous?",
+  "description": "House centipedes live 3–7 years, have 30 legs and run about 0.4 m per second. What they eat, why they come indoors and whether they bite.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scutigera_coleoptrata"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Scutigera_coleoptrata/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

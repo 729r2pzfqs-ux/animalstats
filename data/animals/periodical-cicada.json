@@ -1,0 +1,125 @@
+{
+ "slug": "periodical-cicada",
+ "commonName": "Periodical Cicada",
+ "scientificName": "Magicicada septendecim",
+ "alternateNames": [
+  "17-year cicada",
+  "Cicada"
+ ],
+ "nameSingular": "periodical cicada",
+ "namePlural": "periodical cicadas",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Hemiptera",
+  "family": "Cicadidae",
+  "genus": "Magicicada",
+  "species": "M. septendecim"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 17,
+   "max": 17,
+   "unit": "years",
+   "context": "almost all underground; adults live 4–6 weeks",
+   "display": "17 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 27,
+   "max": 33,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "27–33 mm (1.1–1.3 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 42,
+   "max": 56,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 6–8 weeks"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Xylem sap sucked from tree roots by underground nymphs for 17 years; adults drink sap from twigs and branches but feed little.",
+  "habitat": [
+   "Deciduous forest",
+   "Suburbs",
+   "Parks",
+   "Orchards"
+  ],
+  "range": "Eastern United States, mainly from the Great Plains east to the Atlantic coast and from the Great Lakes south to Tennessee and Virginia.",
+  "conservationStatus": "Near Threatened",
+  "iucnCategory": "NT",
+  "populationTrend": "Unknown"
+ },
+ "description": "The periodical cicada of eastern North America spends 17 years underground as a nymph feeding on tree roots, then emerges by the millions in a few weeks of late spring. Adults have black bodies, red eyes and orange-veined wings, and males sing in deafening choruses. Different broods emerge in different years and regions, and related species follow a 13-year cycle. Emerging in such huge numbers lets enough cicadas survive predators to breed, a strategy called predator satiation.",
+ "answers": {
+  "lifespan": "Periodical cicadas live 17 years, spending almost all of that time underground as nymphs. Adults emerge in spring and live only about 4–6 weeks, long enough to sing, mate and lay eggs. Their southern relatives follow a 13-year cycle.",
+  "weight": null,
+  "size": "Adult periodical cicadas are 27–33 mm (1.1–1.3 in) long, with black bodies, bright red eyes and clear wings with orange veins. They are smaller than the green annual cicadas that sing every summer.",
+  "speed": null,
+  "gestation": "Periodical cicada eggs hatch in about 6–8 weeks. Females cut slits in young twigs and lay about 400–600 eggs in batches. Tiny nymphs drop to the ground, burrow in and attach to roots for the next 17 years.",
+  "diet": "Periodical cicada nymphs drink watery xylem sap from tree roots throughout their 17 years underground. Adults drink sap from twigs but feed little during their short lives. They do not eat leaves and do not attack crops like locusts.",
+  "habitat": "Periodical cicadas live in deciduous forests, suburbs, parks and orchards of the eastern United States, wherever there are hardwood trees whose roots nymphs can feed on. Emergences are densest in old, undisturbed woods.",
+  "conservation": "The periodical cicada is listed as Near Threatened on the IUCN Red List, though that assessment dates from 1996. Most broods remain huge, but a few have disappeared or shrunk as forests were cleared, and two broods, one in New England and one in Florida, are thought to be extinct."
+ },
+ "funFacts": [
+  "Emergences can reach more than a million cicadas per acre.",
+  "Male cicada choruses can top 90 decibels, about as loud as a lawnmower.",
+  "Prime-numbered cycles of 13 and 17 years may help cicadas avoid predators with regular cycles.",
+  "Periodical cicadas emerge when the soil 20 cm down reaches about 18 °C.",
+  "Cicadas are not locusts and do not eat crops, despite the old name 17-year locust."
+ ],
+ "relatedAnimals": [
+  "monarch-butterfly",
+  "praying-mantis",
+  "differential-grasshopper",
+  "dragonfly",
+  "common-eastern-firefly"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "When will the next 17-year cicadas come out?",
+   "answer": "Each brood emerges in a different year and region. Brood XIII emerged in 2024, and Brood XIV emerged in 2025. Brood I, in Virginia and nearby states, is next due in 2029, followed by Brood II on the East Coast in 2030."
+  },
+  {
+   "question": "Do cicadas bite or sting?",
+   "answer": "No. Cicadas cannot bite or sting and are harmless to people and pets. They may mistake an arm for a branch and probe it with their mouthparts, which can tickle. Dogs that eat too many can get an upset stomach."
+  },
+  {
+   "question": "Do cicadas damage trees?",
+   "answer": "Adult cicadas do not eat leaves, but females slit young twigs to lay eggs, which can cause twig tips to die, called flagging. Mature trees recover easily. Young fruit or ornamental trees may need netting during an emergence."
+  },
+  {
+   "question": "Why are cicadas so loud?",
+   "answer": "Male cicadas sing to attract females by vibrating drum-like organs called tymbals on the abdomen. The hollow body amplifies the sound, and thousands of males singing together produce a constant, very loud chorus."
+  }
+ ],
+ "meta": {
+  "title": "17-Year Cicada Facts: Lifespan, Size & Next Emergence",
+  "description": "Periodical cicadas live 17 years underground and just 4–6 weeks as adults. Size, sound, diet, next brood emergences and whether cicadas bite.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Magicicada_septendecim"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Magicicada%20septendecim&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Magicicada_septendecim/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

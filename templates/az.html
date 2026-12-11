@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap">
+  <h1 class="pt-4 text-[1.7rem] font-extrabold leading-tight tracking-tight sm:text-4xl">Animals That Start With {{ letter }}</h1>
+  <p class="prose-p mt-2">{{ items|length }} animal{{ 's' if items|length != 1 }} beginning with the letter {{ letter }}, from {{ items[0].name }}{% if items|length > 1 %} to {{ items[-1].name }}{% endif %}. Every name links to a full profile with lifespan, weight, size, speed, diet and conservation status. Some animals appear under an alternative common name, with their main name shown below it.</p>
+  <nav aria-label="Letters" class="mt-4 flex flex-wrap gap-1.5 text-sm font-semibold">
+    {% for ch in az %}<a href="/animals-that-start-with-{{ ch|lower }}/" class="flex h-9 w-9 items-center justify-center rounded-lg border {% if ch == letter %}border-emerald-700 bg-emerald-700 text-white{% else %}border-slate-300 bg-white hover:border-emerald-600 hover:text-emerald-700{% endif %}"{% if ch == letter %} aria-current="page"{% endif %}>{{ ch }}</a>{% endfor %}
+  </nav>
+  <ul class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+    {% for e in items %}{% set a = e.animal %}
+    <li class="card flex flex-col p-4">
+      <div class="flex items-baseline justify-between gap-2">
+        <a href="{{ a.url }}" class="text-lg font-bold text-slate-900 hover:text-emerald-700">{{ e.name }}</a>
+        <span class="shrink-0 text-xs font-semibold uppercase tracking-wide text-slate-500">{{ a.cls.singular }}</span>
+      </div>
+      {% if e.alt %}<p class="text-sm text-slate-500">also called {{ a.commonName }}</p>{% else %}<p class="text-sm italic text-slate-500">{{ a.scientificName }}</p>{% endif %}
+      <p class="mt-2 text-sm leading-relaxed text-slate-700">{{ a.description.split('. ')[0] }}.</p>
+      <dl class="mt-3 grid grid-cols-2 gap-2 text-sm">
+        <div><dt class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Lifespan</dt><dd class="font-semibold text-slate-900">{{ a.facts.lifespan.display }}</dd></div>
+        {% if a.facts.weight %}<div><dt class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Weight</dt><dd class="font-semibold text-slate-900">{{ a.facts.weight.display.split(' (')[0] }}</dd></div>
+        {% else %}<div><dt class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">{{ a.facts.height.label }}</dt><dd class="font-semibold text-slate-900">{{ a.facts.height.display.split(' (')[0] }}</dd></div>{% endif %}
+      </dl>
+    </li>
+    {% endfor %}
+  </ul>
+  <h2 class="h2">{{ faq[0].question }}</h2>
+  <p class="prose-p">{{ faq[0].answer }}</p>
+  <p class="prose-p mt-4">Browse <a href="/animals/" class="link">all animals A–Z</a> or see the <a href="/lists/" class="link">animal rankings</a>.</p>
+</div>
+{% endblock %}

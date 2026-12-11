@@ -1,0 +1,136 @@
+{
+ "slug": "zebra-finch",
+ "commonName": "Zebra Finch",
+ "scientificName": "Taeniopygia castanotis",
+ "alternateNames": [
+  "Australian zebra finch",
+  "Finch"
+ ],
+ "nameSingular": "zebra finch",
+ "namePlural": "zebra finches",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "classSlug": "birds",
+  "order": "Passeriformes",
+  "family": "Estrildidae",
+  "genus": "Taeniopygia",
+  "species": "T. castanotis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 5,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "2–5 years"
+  },
+  "lifespanCaptivity": {
+   "min": 5,
+   "max": 9,
+   "unit": "years",
+   "context": "as pets; up to about 12",
+   "display": "5–9 years"
+  },
+  "weight": {
+   "min": 12,
+   "max": 15,
+   "unit": "g",
+   "context": "adults",
+   "display": "12–15 g (0.4–0.5 oz)"
+  },
+  "height": {
+   "min": 10,
+   "max": 11,
+   "unit": "cm",
+   "label": "Length",
+   "display": "10–11 cm (4 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 12,
+   "max": 16,
+   "unit": "days",
+   "label": "Incubation",
+   "display": "12–16 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Mainly small grass seeds picked from the ground or seed heads; also some insects, especially when feeding chicks. Pets eat finch seed mixes and greens.",
+  "habitat": [
+   "Grassland",
+   "Arid scrub",
+   "Open woodland"
+  ],
+  "range": "Most of mainland Australia away from the humid coasts, especially the arid and semi-arid interior.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The zebra finch is a small, lively Australian finch and one of the most popular pet birds in the world. Males have orange cheek patches, chestnut flanks with white spots and black-and-white zebra stripes on the throat and tail, while females are greyer. Wild flocks live in dry grassland and scrub, breeding whenever rain brings seeds. Zebra finches are easy to keep and breed, and they are one of the most studied birds in science, especially for how young males learn songs.",
+ "answers": {
+  "lifespan": "Zebra finches usually live 2–5 years in the wild and 5–9 years as pets, with some reaching about 12. Wild birds face predators and droughts, while captive birds benefit from steady food, water and protection.",
+  "weight": "Adult zebra finches weigh about 12–15 g (0.4–0.5 oz), about as much as three or four sheets of paper. Domestic strains bred for show can be a little heavier than wild birds.",
+  "size": "Zebra finches are about 10–11 cm (4 in) long, with a bright orange-red bill. Males have orange cheeks, a striped throat and chestnut flanks with white spots; females are plain grey-brown with black and white tear marks under the eyes.",
+  "speed": null,
+  "gestation": "Zebra finch eggs hatch after about 12–16 days. Females lay three to seven white eggs in a domed grass nest, and both parents incubate. Chicks fledge at about three weeks and can breed at just 2–3 months old.",
+  "diet": "Zebra finches eat mainly small grass seeds, picking them from the ground or straight from seed heads, and add insects when raising chicks. Pets do well on finch seed mixes with greens, egg food and grit.",
+  "habitat": "Wild zebra finches live in dry grassland, scrub and open woodland across most of inland Australia, always within reach of water. They drink by sucking water, like pigeons, and gather in flocks at waterholes.",
+  "conservation": "No. The zebra finch is Least Concern on the IUCN Red List and is one of the most common birds in inland Australia. Millions are bred in captivity, and wild birds are no longer exported."
+ },
+ "funFacts": [
+  "Young male zebra finches learn their song from an adult tutor during a sensitive period of their first months.",
+  "Zebra finches can breed at just two to three months old.",
+  "They drink by sucking water up, unlike most birds, which tip their heads back.",
+  "The zebra finch was the second bird to have its genome sequenced, after the chicken.",
+  "Pairs usually stay together for life and keep close contact with soft calls."
+ ],
+ "relatedAnimals": [
+  "domestic-canary",
+  "budgerigar",
+  "cockatiel",
+  "rosy-faced-lovebird",
+  "american-robin"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do zebra finches make good pets?",
+   "answer": "Yes, for people who want birds to watch rather than handle. Zebra finches are cheerful, active and easy to care for, but they should be kept in pairs or groups in a wide cage or aviary, and most do not enjoy being held."
+  },
+  {
+   "question": "How can you tell a male zebra finch from a female?",
+   "answer": "Adult males have bright orange cheek patches, a black-and-white striped throat, a black breast bar and chestnut flanks with white spots. Females are plain grey with no cheek patches. Both have black and white tear stripes."
+  },
+  {
+   "question": "Do zebra finches sing?",
+   "answer": "Only males sing. Each learns a short, buzzy song from an older male while young and keeps the same song for life. Females call but do not sing, and they choose mates partly by song quality."
+  },
+  {
+   "question": "How many zebra finches should be kept together?",
+   "answer": "Zebra finches are highly social and should never be kept alone. A pair is the minimum, and many owners keep small groups. Keeping only males or only females avoids unwanted breeding."
+  }
+ ],
+ "meta": {
+  "title": "Zebra Finch Facts: Lifespan, Size, Song & Pet Care",
+  "description": "Zebra finches weigh 12–15 g, grow 10–11 cm long and live 5–9 years as pets. Male vs female, song, diet and whether zebra finches make good pets.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Australian_zebra_finch"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Taeniopygia%20castanotis&searchType=species"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q55111699"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

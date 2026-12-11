@@ -1,0 +1,132 @@
+{
+ "slug": "numbat",
+ "commonName": "Numbat",
+ "scientificName": "Myrmecobius fasciatus",
+ "alternateNames": [
+  "Banded anteater",
+  "Walpurti"
+ ],
+ "nameSingular": "numbat",
+ "namePlural": "numbats",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Dasyuromorphia",
+  "family": "Myrmecobiidae",
+  "genus": "Myrmecobius",
+  "species": "M. fasciatus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 4,
+   "max": 6,
+   "unit": "years",
+   "context": "in the wild; up to about 11 in captivity",
+   "display": "4–6 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 300,
+   "max": 715,
+   "unit": "g",
+   "context": "adults",
+   "display": "300–715 g (11–25 oz)"
+  },
+  "height": {
+   "min": 20,
+   "max": 29,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "20–29 cm (8–11 in) plus a 16–21 cm tail"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 14,
+   "max": 14,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 14 days"
+  }
+ },
+ "ecology": {
+  "diet": "Insectivore",
+  "dietDetails": "Almost only termites, up to about 20,000 a day, licked from shallow underground galleries with a tongue about 10 cm long.",
+  "habitat": [
+   "Eucalyptus woodland"
+  ],
+  "range": "A few patches of eucalyptus woodland in southwestern Western Australia, plus fenced reserves and reintroduction sites in South Australia and New South Wales.",
+  "conservationStatus": "Near Threatened",
+  "iucnCategory": "NT",
+  "populationTrend": "Increasing"
+ },
+ "description": "The numbat is a small, striped marsupial of Western Australia that feeds almost entirely on termites. It has a reddish back with white bands, a dark eye stripe, a pointed snout and a long bushy tail. Unlike most marsupials, it is active by day, matching the times termites move in shallow tunnels. Females have no pouch; the four tiny young cling to their nipples. Numbats once ranged across southern Australia but were nearly wiped out by foxes and cats. Conservation work has helped them recover enough for the IUCN to move them from Endangered to Near Threatened in 2026.",
+ "answers": {
+  "lifespan": "Numbats live about 4–6 years in the wild and up to about 11 years in captivity. Predators such as foxes, cats and birds of prey kill many, and young dispersing from their mother's range are especially vulnerable.",
+  "weight": "Adult numbats weigh about 300–715 g (11–25 oz), similar to a large rat. Males are slightly heavier than females. Their bushy tail makes them look bigger than they are, and they are about the size of a squirrel.",
+  "size": "Numbats are 20–29 cm (8–11 in) long, with a bushy tail of 16–21 cm. They have reddish-brown fur, four to eleven white bands across the rump, a black stripe through each eye and a long, pointed snout.",
+  "speed": null,
+  "gestation": "Numbat pregnancy lasts only about 14 days. Females give birth to four tiny young that attach to the nipples and cling there for about six months, protected only by the mother's hair, as numbats have no pouch.",
+  "diet": "Numbats eat almost nothing but termites, around 20,000 a day. They dig into shallow termite galleries with their front claws and lick up termites with a sticky tongue about 10 cm long. They swallow termites mostly whole.",
+  "habitat": "Numbats live in eucalyptus woodland, especially wandoo and jarrah forest with plenty of fallen hollow logs, which they use for shelter and escape. Termite-rich ground and hollow logs are both essential.",
+  "conservation": "The numbat is listed as Near Threatened on the IUCN Red List after being moved from Endangered in 2026, as fox control, fenced reserves and reintroductions helped numbers rise. It is still listed as Endangered under Australian law."
+ },
+ "funFacts": [
+  "The numbat is the state animal of Western Australia.",
+  "A numbat may eat around 20,000 termites a day.",
+  "Numbats are among the few marsupials active only during the day.",
+  "Female numbats have no pouch; the young cling to the nipples among her fur.",
+  "Numbats have up to 50 small teeth, more than almost any other land mammal, but barely chew."
+ ],
+ "relatedAnimals": [
+  "short-beaked-echidna",
+  "giant-anteater",
+  "tasmanian-devil",
+  "koala",
+  "quokka"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Is a numbat an anteater?",
+   "answer": "No. The numbat is sometimes called the banded anteater, but it is a marsupial related to quolls and the Tasmanian devil. True anteaters live in the Americas. The numbat also eats termites rather than ants."
+  },
+  {
+   "question": "How many numbats are left?",
+   "answer": "Only a few thousand numbats are thought to live in the wild, in a few natural populations and fenced or managed reintroduction sites. Numbers have risen enough for the IUCN to downlist the species in 2026, but fox and cat control remain key."
+  },
+  {
+   "question": "Where can you see a numbat?",
+   "answer": "Wild numbats can be seen in Dryandra Woodland and Perup Nature Reserve in Western Australia, and in fenced sanctuaries such as Yookamurra and Scotia. Perth Zoo breeds numbats for release."
+  },
+  {
+   "question": "Why did numbats become endangered?",
+   "answer": "Introduced red foxes and feral cats are the main reason numbats declined. Habitat clearing and changed fire patterns, which destroy hollow logs, also played a role. Numbats now survive mainly where predators are controlled."
+  }
+ ],
+ "meta": {
+  "title": "Numbat Facts: Size, Termite Diet & Conservation",
+  "description": "Numbats weigh 300–715 g, eat about 20,000 termites a day and live 4–6 years in the wild. Why numbats declined, how they recovered and where to see them.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Numbat"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Myrmecobius%20fasciatus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Myrmecobius_fasciatus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Myrmecobius_fasciatus"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

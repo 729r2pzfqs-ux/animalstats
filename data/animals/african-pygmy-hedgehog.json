@@ -1,0 +1,148 @@
+{
+ "slug": "african-pygmy-hedgehog",
+ "commonName": "African Pygmy Hedgehog",
+ "scientificName": "Atelerix albiventris",
+ "alternateNames": [
+  "Four-toed hedgehog",
+  "Pet hedgehog"
+ ],
+ "nameSingular": "African pygmy hedgehog",
+ "namePlural": "African pygmy hedgehogs",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Eulipotyphla",
+  "family": "Erinaceidae",
+  "genus": "Atelerix",
+  "species": "A. albiventris"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 3,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "2–3 years"
+  },
+  "lifespanCaptivity": {
+   "min": 4,
+   "max": 6,
+   "unit": "years",
+   "context": "as pets; up to about 11",
+   "display": "4–6 years"
+  },
+  "weight": {
+   "min": 250,
+   "max": 600,
+   "unit": "g",
+   "context": "adults; pets are often heavier",
+   "display": "250–600 g (9–21 oz)"
+  },
+  "height": {
+   "min": 15,
+   "max": 25,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "15–25 cm (6–10 in)"
+  },
+  "speed": {
+   "min": 6,
+   "max": 6,
+   "unit": "km/h",
+   "verb": "run",
+   "context": "short bursts",
+   "display": "about 6 km/h (4 mph)"
+  },
+  "gestationPeriod": {
+   "min": 35,
+   "max": 37,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 35–37 days"
+  }
+ },
+ "ecology": {
+  "diet": "Insectivore",
+  "dietDetails": "Beetles, termites, grasshoppers, worms, slugs and other invertebrates, plus small vertebrates, eggs, fungi and fruit; pets eat insectivore or cat food with insects.",
+  "habitat": [
+   "Savanna",
+   "Grassland",
+   "Scrub",
+   "Farmland"
+  ],
+  "range": "Central and East Africa, from Senegal and Mauritania across the Sahel to Ethiopia and south to Zambia and Malawi.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The African pygmy hedgehog, or four-toed hedgehog, is the small spiny mammal sold as a pet hedgehog around the world. Wild ones live on the savannas and grasslands of central and East Africa, sleeping in burrows by day and foraging for insects at night. They have about 5,000 spines on their back, a white furry belly and face, and usually only four toes on each hind foot. When threatened they roll into a tight, spiny ball. Most pets are mixes of this and a related North African species.",
+ "answers": {
+  "lifespan": "African pygmy hedgehogs usually live 2–3 years in the wild and about 4–6 years as pets, with a record of about 11 years. Cancer and a nerve disease called wobbly hedgehog syndrome are common causes of death in pets.",
+  "weight": "African pygmy hedgehogs weigh about 250–600 g (9–21 oz). Wild ones are at the lower end, while pets are often heavier, and obesity is a common problem in captivity, so owners are advised to weigh pets regularly and limit treats.",
+  "size": "African pygmy hedgehogs are 15–25 cm (6–10 in) long, with a tiny 2.5 cm tail. The back is covered in roughly 5,000 short spines, and the face, legs and belly have soft white or pale fur.",
+  "speed": "African pygmy hedgehogs can run at about 6 km/h (4 mph) in short bursts, surprisingly fast for their size. Wild ones may travel several kilometers in a night while foraging.",
+  "gestation": "African pygmy hedgehog pregnancy lasts about 35–37 days. Females give birth to two to ten hoglets, born with soft spines under the skin that emerge within hours. The young are weaned at about six weeks.",
+  "diet": "Wild African pygmy hedgehogs eat beetles, termites, grasshoppers, worms, slugs and other invertebrates, plus eggs, small vertebrates, fungi and fruit. Pets eat a high-protein insectivore or cat food diet with live insects.",
+  "habitat": "African pygmy hedgehogs live in savanna, grassland, scrub and farmland, avoiding dense forest and wet areas. They shelter in burrows, rock crevices and termite mounds and may become dormant in cold or very dry spells.",
+  "conservation": "No. The African pygmy hedgehog is Least Concern on the IUCN Red List and is widespread in Africa. Wild-caught animals were once exported for the pet trade, but most pets are now captive-bred."
+ },
+ "funFacts": [
+  "An African pygmy hedgehog has around 5,000 spines.",
+  "Hedgehogs sometimes self-anoint, frothing at the mouth and spreading saliva onto their spines.",
+  "Most African pygmy hedgehogs have only four toes on their hind feet.",
+  "Hedgehogs are partly resistant to snake venom thanks to a protein in their blood.",
+  "Keeping pet hedgehogs is illegal in some places, including California and Hawaii."
+ ],
+ "relatedAnimals": [
+  "hedgehog",
+  "short-beaked-echidna",
+  "guinea-pig",
+  "hamster",
+  "chinchilla"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do hedgehogs make good pets?",
+   "answer": "Pet hedgehogs can be rewarding but are not easy. They are nocturnal, solitary and often shy, need warmth of about 22–27 °C, a large cage with a wheel and a high-protein diet. They are better for patient adults than young children."
+  },
+  {
+   "question": "Are pet hedgehogs legal?",
+   "answer": "African pygmy hedgehogs are legal pets in most US states and many countries, but banned in California, Hawaii, Georgia and Pennsylvania, plus New York City, and restricted elsewhere. Australia bans them entirely."
+  },
+  {
+   "question": "Do hedgehog quills hurt?",
+   "answer": "Hedgehog spines are sharp and prickly but not barbed and are not released like porcupine quills. A relaxed hedgehog lays its spines flat and is easy to hold; a frightened one raises them, which can prick."
+  },
+  {
+   "question": "What is the difference between a pet hedgehog and a European hedgehog?",
+   "answer": "Pet hedgehogs are African pygmy hedgehogs, which are smaller, paler and do not hibernate normally. European hedgehogs are larger, brown and hibernate in winter. Wild European hedgehogs should not be kept as pets."
+  }
+ ],
+ "meta": {
+  "title": "African Pygmy Hedgehog Facts: Pet Lifespan & Size",
+  "description": "African pygmy hedgehogs live 4–6 years as pets (2–3 in the wild), weigh 250–600 g and have about 5,000 spines. Diet, care, legality and more.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Four-toed_hedgehog"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Atelerix%20albiventris&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Atelerix_albiventris/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Atelerix_albiventris"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

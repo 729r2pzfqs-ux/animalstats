@@ -1,0 +1,132 @@
+{
+ "slug": "red-swamp-crayfish",
+ "commonName": "Red Swamp Crayfish",
+ "scientificName": "Procambarus clarkii",
+ "alternateNames": [
+  "Crawfish",
+  "Louisiana crawfish",
+  "Crawdad"
+ ],
+ "nameSingular": "red swamp crayfish",
+ "namePlural": "red swamp crayfish",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Malacostraca",
+  "classSlug": "invertebrates",
+  "order": "Decapoda",
+  "family": "Cambaridae",
+  "genus": "Procambarus",
+  "species": "P. clarkii"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 5,
+   "unit": "years",
+   "context": "rarely more than 5",
+   "display": "2–5 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 20,
+   "max": 50,
+   "unit": "g",
+   "context": "adults",
+   "display": "20–50 g (0.7–1.8 oz)"
+  },
+  "height": {
+   "min": 5.5,
+   "max": 12,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "5.5–12 cm (2–5 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 14,
+   "max": 21,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 2–3 weeks"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Plants, algae, decaying matter, insects, snails, worms, tadpoles and small fish; diet shifts from animal food when young to mostly plant matter as adults.",
+  "habitat": [
+   "Swamps",
+   "Ponds",
+   "Rice fields",
+   "Ditches"
+  ],
+  "range": "Native to the southern US, especially Louisiana, and northeastern Mexico; introduced to Europe, Asia, Africa and western North America.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The red swamp crayfish is the dark red crawfish of Louisiana cooking and one of the most widely introduced freshwater animals in the world. It grows to about 12 cm, with bright red bumps on its claws, and lives in swamps, ponds, ditches and rice fields. It tolerates warm, low-oxygen water and survives dry spells by burrowing. Farmed in Louisiana and China and spread by aquarium and food trades, it has become a damaging invasive species in Europe, Africa and Asia.",
+ "answers": {
+  "lifespan": "Red swamp crayfish usually live 2–5 years, and most in farmed ponds are harvested within a year. They grow quickly in warm water and can mature in as little as three to five months, which helps them spread rapidly where introduced.",
+  "weight": "Adult red swamp crayfish weigh about 20–50 g (0.7–1.8 oz). Males have larger claws than females. Louisiana crawfish sold for boils typically run about 15–25 crawfish per pound, and pond-raised crawfish are usually smaller than wild-caught ones from the Atchafalaya Basin.",
+  "size": "Red swamp crayfish are 5.5–12 cm (2–5 in) long. Adults are dark red with a black wedge-shaped stripe on the tail and bright red bumps on the claws. Young crayfish are greyish brown.",
+  "speed": null,
+  "gestation": "Red swamp crayfish eggs hatch in about 2–3 weeks. The female carries 100–500 or more eggs glued under her tail, often while sheltering in a burrow, and the hatchlings cling to her for a few more weeks.",
+  "diet": "Red swamp crayfish are omnivores. Young ones eat mainly insects, worms and other small animals, while adults eat more plants, algae and decaying matter. They also eat snails, tadpoles, frog eggs and small fish.",
+  "habitat": "Red swamp crayfish live in warm, slow or still freshwater such as swamps, marshes, ponds, ditches and flooded rice fields. They dig burrows up to a meter deep to survive drought and cold.",
+  "conservation": "No. The red swamp crayfish is Least Concern on the IUCN Red List and is abundant. Outside its native range it is a serious invasive species that destroys water plants, eats amphibians and spreads crayfish plague to native crayfish."
+ },
+ "funFacts": [
+  "Louisiana produces more than 100 million pounds of crawfish in a good year, much of it from rice fields.",
+  "China is now the world's largest producer and consumer of red swamp crayfish.",
+  "Red swamp crayfish can walk across land between ponds, especially on rainy nights.",
+  "They carry crayfish plague, which has wiped out many native crayfish in Europe.",
+  "The European Union bans the import, sale and keeping of live red swamp crayfish."
+ ],
+ "relatedAnimals": [
+  "american-lobster",
+  "whiteleg-shrimp",
+  "blue-crab",
+  "american-bullfrog",
+  "largemouth-bass"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between crayfish and lobster?",
+   "answer": "Crayfish live in freshwater and are much smaller, usually under 12 cm, while clawed lobsters live in the sea and can grow to over 60 cm. Both are decapod crustaceans with claws and a muscular tail, and they look very similar."
+  },
+  {
+   "question": "Are crayfish and crawfish the same?",
+   "answer": "Yes. Crayfish, crawfish and crawdad are all names for the same freshwater crustaceans. Crawfish is the usual word in Louisiana and the southern US, and crawdad is common in parts of the Midwest and West."
+  },
+  {
+   "question": "Can you keep a red swamp crayfish as a pet?",
+   "answer": "In some places, yes, but they are banned in the European Union and in several US states because escaped crayfish become invasive. They need a secure tank, will eat plants and small fish, and should never be released."
+  },
+  {
+   "question": "Do crayfish pinch?",
+   "answer": "Yes. Red swamp crayfish will pinch with their claws if handled. A pinch from a large adult hurts but is not dangerous. Picking them up from behind the claws avoids being pinched."
+  }
+ ],
+ "meta": {
+  "title": "Red Swamp Crayfish (Crawfish) Facts: Size & Lifespan",
+  "description": "Red swamp crayfish live 2–5 years, grow 5.5–12 cm and weigh 20–50 g. Louisiana crawfish diet, habitat, invasive spread and crayfish vs lobster.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Procambarus_clarkii"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Procambarus%20clarkii&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Procambarus_clarkii/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

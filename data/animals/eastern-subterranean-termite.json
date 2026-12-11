@@ -1,0 +1,121 @@
+{
+ "slug": "eastern-subterranean-termite",
+ "commonName": "Eastern Subterranean Termite",
+ "scientificName": "Reticulitermes flavipes",
+ "alternateNames": [
+  "Termite",
+  "Subterranean termite"
+ ],
+ "nameSingular": "eastern subterranean termite",
+ "namePlural": "eastern subterranean termites",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Blattodea",
+  "family": "Rhinotermitidae",
+  "genus": "Reticulitermes",
+  "species": "R. flavipes"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 20,
+   "unit": "years",
+   "context": "queens, estimated; workers live 1–2 years",
+   "display": "10–20 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 3,
+   "max": 10,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "3–10 mm (0.1–0.4 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 30,
+   "max": 60,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 1–2 months"
+  }
+ },
+ "ecology": {
+  "diet": "Detritivore",
+  "dietDetails": "Cellulose from wood, roots, paper and other plant fibers, digested with the help of microbes living in the termite's gut.",
+  "habitat": [
+   "Forest",
+   "Soil",
+   "Buildings",
+   "Rotting wood"
+  ],
+  "range": "Eastern and central North America, from southern Ontario to Florida and west to Texas; introduced to Europe and South America.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The eastern subterranean termite is the most widespread termite in North America and the one that causes the most damage to homes. Colonies live underground and can hold from about 20,000 to several million workers, along with soldiers and a king and queen. Workers are soft, pale and blind, travelling through soil and mud tubes to reach wood. Each spring, swarms of dark winged adults leave mature colonies to start new ones, which is when most people first notice termites.",
+ "answers": {
+  "lifespan": "Eastern subterranean termite queens can live 10–20 years or more, and a colony can last decades by adding secondary queens. Workers and soldiers live about 1–2 years. Winged swarmers live only hours to days unless they found a nest.",
+  "weight": null,
+  "size": "Eastern subterranean termite workers are about 3–4 mm (0.1–0.2 in) long, pale and soft-bodied. Winged swarmers are about 10 mm (0.4 in) long including wings, and soldiers have large, brownish heads with jaws.",
+  "speed": null,
+  "gestation": "Eastern subterranean termite eggs hatch in about 1–2 months, depending on temperature. A young queen lays only a few eggs at first, but egg production rises over years, and secondary queens help colonies grow very large.",
+  "diet": "Eastern subterranean termites eat cellulose from wood, roots, paper, cardboard and other plant material. Microbes in their gut break down the cellulose. They usually eat the soft springwood first, leaving damaged timber looking layered.",
+  "habitat": "Eastern subterranean termites nest in moist soil and reach wood through underground tunnels and mud tubes. They need constant moisture and attack wooden structures that touch the ground, as well as stumps, logs and roots.",
+  "conservation": "No. The eastern subterranean termite has not been assessed by the IUCN and is very common. It is an important decomposer in forests but also the leading cause of termite damage to buildings in North America."
+ },
+ "funFacts": [
+  "Termite workers are blind and find their way by smell and vibration.",
+  "Termites are close relatives of cockroaches and are now classified in the same order.",
+  "Mud tubes on foundation walls are a classic sign of subterranean termites.",
+  "Winged termites shed their wings after swarming, and piles of wings indoors signal an infestation.",
+  "Termites recycle huge amounts of dead wood, returning nutrients to forest soil."
+ ],
+ "relatedAnimals": [
+  "black-garden-ant",
+  "leafcutter-ant",
+  "american-cockroach",
+  "honey-bee",
+  "earthworm"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a termite and an ant?",
+   "answer": "Termites have straight antennae, a thick waist and, when winged, four wings of equal length. Ants have elbowed antennae, a pinched waist and front wings longer than the back wings. Termite workers are pale, while most ants are dark."
+  },
+  {
+   "question": "What do termite swarmers look like?",
+   "answer": "Eastern subterranean termite swarmers are dark brown to black, about 10 mm long, with four long, equal, milky wings. They swarm on warm spring days after rain, often from inside a house, then drop their wings."
+  },
+  {
+   "question": "How fast do termites damage a house?",
+   "answer": "A mature colony of eastern subterranean termites may eat only a few grams of wood a day, so serious damage usually takes years. Problems often go unnoticed because termites feed inside wood, which is why regular inspections are recommended."
+  },
+  {
+   "question": "Do termites bite people?",
+   "answer": "No. Termites do not bite or sting people and do not spread disease. Soldiers can nip if handled, but it is harmless. Their risk is to wooden buildings, furniture and paper, not to people or pets."
+  }
+ ],
+ "meta": {
+  "title": "Eastern Subterranean Termite Facts: Lifespan & Size",
+  "description": "Eastern subterranean termite queens live 10–20 years; workers 1–2 years and 3–4 mm long. What they eat, swarmers and termite vs ant differences.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Reticulitermes_flavipes"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Reticulitermes_flavipes/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

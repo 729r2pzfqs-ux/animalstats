@@ -1,0 +1,120 @@
+{
+ "slug": "cat-flea",
+ "commonName": "Cat Flea",
+ "scientificName": "Ctenocephalides felis",
+ "alternateNames": [
+  "Flea"
+ ],
+ "nameSingular": "cat flea",
+ "namePlural": "cat fleas",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Siphonaptera",
+  "family": "Pulicidae",
+  "genus": "Ctenocephalides",
+  "species": "C. felis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 2,
+   "max": 3,
+   "unit": "months",
+   "context": "as an adult on a host; the full cycle is usually 3–8 weeks",
+   "display": "2–3 months"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 1,
+   "max": 3,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "1–3 mm (0.04–0.12 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 2,
+   "max": 12,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 2–12 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Adults feed only on blood, mainly from cats and dogs but also from people and other mammals; larvae eat flea feces, which is dried blood, and debris.",
+  "habitat": [
+   "Homes",
+   "Pet bedding",
+   "Carpets",
+   "Yards"
+  ],
+  "range": "Worldwide wherever cats and dogs live; the most common flea on both pets in North America and Europe.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The cat flea is the most common flea on both cats and dogs and the one behind most household flea problems. Adults are tiny, wingless, flattened side to side and able to jump about 30 cm. Once on a pet they feed on blood and lay eggs that drop into bedding, carpets and furniture. Most of a flea population lives off the animal as eggs, larvae and pupae, which is why infestations are hard to end. Cat fleas also carry tapeworms and some bacteria.",
+ "answers": {
+  "lifespan": "An adult cat flea can live 2–3 months on a host, feeding daily, but rarely survives more than a few days off one. The full egg-to-adult cycle takes about 3–8 weeks in warm homes, and pupae can wait months in their cocoons before hatching.",
+  "weight": null,
+  "size": "Adult cat fleas are 1–3 mm (0.04–0.12 in) long, with females larger than males. They are dark reddish-brown, wingless and flattened sideways, which helps them slip between hairs. Larvae are tiny, pale and worm-like.",
+  "speed": null,
+  "gestation": "Cat flea eggs hatch in about 2–12 days, faster in warm, humid conditions. A female can lay 40–50 eggs a day. The smooth eggs fall off the pet into bedding, carpets and furniture, where larvae develop.",
+  "diet": "Adult cat fleas feed only on blood, mostly from cats and dogs but also from people, rabbits and other mammals. Larvae do not bite; they eat adult flea feces, which is mostly dried blood, plus skin flakes and debris.",
+  "habitat": "Cat fleas live on cats, dogs and other mammals, while their eggs, larvae and pupae live in pet bedding, carpets, furniture and shady outdoor spots. They do best in warm, humid conditions and decline in dry, cold weather.",
+  "conservation": "No. The cat flea has not been evaluated by the IUCN and is found worldwide. It is a pest that can cause itching, allergic skin disease and anemia in pets, and it spreads tapeworms and bacteria such as Bartonella and Rickettsia felis."
+ },
+ "funFacts": [
+  "A cat flea can jump about 30 cm, more than 100 times its own body length.",
+  "Fleas jump using a rubbery protein called resilin that stores energy like a spring.",
+  "Adult fleas usually make up only about 5 percent of a home's flea population.",
+  "Flea pupae can wait months and hatch in seconds when they sense vibration and warmth.",
+  "Despite its name, the cat flea is also the most common flea on dogs."
+ ],
+ "relatedAnimals": [
+  "bed-bug",
+  "deer-tick",
+  "mosquito",
+  "housefly",
+  "cat"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Can cat fleas live on humans?",
+   "answer": "Cat fleas bite people, usually around the ankles, but they cannot breed on humans and will not live on us long-term. People mostly get bitten when a home has an infestation and newly hatched fleas jump onto the nearest warm body."
+  },
+  {
+   "question": "How do you know if your pet has fleas?",
+   "answer": "Signs include scratching, licking, hair loss and tiny black specks in the coat. Put the specks on wet white paper; if they turn reddish-brown, they are flea dirt, which is digested blood."
+  },
+  {
+   "question": "Why do fleas keep coming back?",
+   "answer": "Most fleas in a home are eggs, larvae and pupae hidden in carpets and bedding. Pupae are protected from many sprays and can hatch weeks later. Treating every pet regularly and vacuuming often for several weeks breaks the cycle."
+  },
+  {
+   "question": "What is the difference between a flea and a tick?",
+   "answer": "Fleas are tiny, wingless insects with six legs that jump and move quickly through fur. Ticks are arachnids with eight legs that do not jump, attach to one spot and swell with blood over days."
+  }
+ ],
+ "meta": {
+  "title": "Cat Flea Facts: Lifespan, Life Cycle & Size",
+  "description": "Adult cat fleas live 2–3 months on a pet and are 1–3 mm long. Flea life cycle, eggs, what fleas eat, why they come back and flea vs tick facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cat_flea"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Ctenocephalides_felis/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

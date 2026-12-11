@@ -1,0 +1,121 @@
+{
+ "slug": "common-house-spider",
+ "commonName": "Common House Spider",
+ "scientificName": "Parasteatoda tepidariorum",
+ "alternateNames": [
+  "American house spider",
+  "House spider"
+ ],
+ "nameSingular": "common house spider",
+ "namePlural": "common house spiders",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Arachnida",
+  "classSlug": "invertebrates",
+  "order": "Araneae",
+  "family": "Theridiidae",
+  "genus": "Parasteatoda",
+  "species": "P. tepidariorum"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 1,
+   "max": 2,
+   "unit": "years",
+   "context": "females; males live a few months as adults",
+   "display": "1–2 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 4,
+   "max": 6,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "4–6 mm (0.16–0.24 in) for females"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 7,
+   "max": 14,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 1–2 weeks"
+  }
+ },
+ "ecology": {
+  "diet": "Insectivore",
+  "dietDetails": "Flies, mosquitoes, ants, moths, beetles and other insects caught in a tangled cobweb, plus other spiders and occasionally small lizards.",
+  "habitat": [
+   "Houses",
+   "Garages",
+   "Barns",
+   "Sheds"
+  ],
+  "range": "Worldwide in and around buildings; probably native to the Americas, and now found across North America, Europe and Asia.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The common house spider is the small, brownish cobweb spider found in corners, windows and garages throughout North America and much of the world. Females are about 4–6 mm long with a round, mottled abdomen; males are smaller. It builds messy tangle webs and hangs upside down waiting for insects to get stuck. It is closely related to the black widow but is harmless to people, with a weak bite. It is also widely used in laboratory studies of how embryos develop.",
+ "answers": {
+  "lifespan": "Female common house spiders live about 1–2 years, and can produce many egg sacs during that time. Males usually mature, mate and die within a few months. Spiders indoors may live longer because they are protected from cold and predators.",
+  "weight": null,
+  "size": "Female common house spiders are about 4–6 mm (0.16–0.24 in) long, and males are about 3.5–4.5 mm. They have a round, mottled brown, grey or tan abdomen and banded legs, and look like a small, drab relative of the black widow.",
+  "speed": null,
+  "gestation": "Common house spider eggs hatch in about 1–2 weeks. A female wraps up to 250 or more eggs in a brownish, pear-shaped silk sac hung in her web and may make more than a dozen sacs in her life.",
+  "diet": "Common house spiders eat insects that get caught in their sticky tangle webs, including flies, mosquitoes, ants, moths and beetles. They also catch other spiders, wasps and occasionally tiny lizards, wrapping prey in silk before biting.",
+  "habitat": "Common house spiders live in and around buildings, especially in corners, windows, under furniture, in garages, barns and sheds. Outdoors they build webs under eaves, bridges and rocks in sheltered spots.",
+  "conservation": "No. The common house spider has not been evaluated by the IUCN and is one of the most widespread spiders in the world. It thrives alongside people and is generally helpful as a natural pest controller."
+ },
+ "funFacts": [
+  "The common house spider is closely related to the black widow, in the same cobweb spider family.",
+  "It is a model organism used by scientists to study how bodies develop from embryos.",
+  "Common house spiders can live in the same web site for months if insects keep arriving.",
+  "If a web site yields no prey, the spider will abandon it and build a new web elsewhere.",
+  "Spiderlings disperse by ballooning, floating away on silk threads carried by the wind."
+ ],
+ "relatedAnimals": [
+  "black-widow",
+  "goliath-birdeater",
+  "house-centipede",
+  "emperor-scorpion",
+  "housefly"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are common house spiders poisonous?",
+   "answer": "Common house spiders have venom for subduing insects, but their bites are rare and usually cause only mild redness and itching in people. They are not considered dangerous, unlike their relative the black widow."
+  },
+  {
+   "question": "How do I get rid of house spiders?",
+   "answer": "Removing webs, reducing clutter, sealing gaps around windows and doors and cutting down insects by turning off outside lights all help. Many people leave a few spiders alone because they catch flies and mosquitoes."
+  },
+  {
+   "question": "How many spiders are in an average house?",
+   "answer": "Surveys of North American homes have found spiders in almost every house, often several species. The common house spider is one of the most frequently found. Most indoor spiders are harmless and stay hidden."
+  },
+  {
+   "question": "How can you tell a house spider from a black widow?",
+   "answer": "Black widow females are glossy black with a red hourglass under the abdomen and are larger. Common house spiders are mottled brown or grey, smaller, with banded legs and no bright hourglass marking."
+  }
+ ],
+ "meta": {
+  "title": "Common House Spider Facts: Size, Lifespan & Bite",
+  "description": "Common house spiders live 1–2 years, are 4–6 mm long and lay hundreds of eggs per sac. Are house spiders poisonous? Diet, webs and how to identify them.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Parasteatoda_tepidariorum"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Parasteatoda_tepidariorum/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

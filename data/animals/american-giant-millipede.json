@@ -1,0 +1,114 @@
+{
+ "slug": "american-giant-millipede",
+ "commonName": "American Giant Millipede",
+ "scientificName": "Narceus americanus",
+ "alternateNames": [
+  "Millipede",
+  "Worm millipede"
+ ],
+ "nameSingular": "American giant millipede",
+ "namePlural": "American giant millipedes",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Diplopoda",
+  "classSlug": "invertebrates",
+  "order": "Spirobolida",
+  "family": "Spirobolidae",
+  "genus": "Narceus",
+  "species": "N. americanus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 5,
+   "max": 10,
+   "unit": "years",
+   "context": "estimated",
+   "display": "5–10 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 5,
+   "max": 10,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "5–10 cm (2–4 in)"
+  },
+  "speed": null,
+  "gestationPeriod": null
+ },
+ "ecology": {
+  "diet": "Detritivore",
+  "dietDetails": "Decaying leaves, rotting wood, fungi and other dead plant material on the forest floor, which it breaks down and returns to the soil.",
+  "habitat": [
+   "Deciduous forest",
+   "Leaf litter",
+   "Rotting logs"
+  ],
+  "range": "Eastern North America, from southern Canada through the eastern United States to Florida and west to the Great Plains.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The American giant millipede is one of the largest millipedes in North America, a slow, cylindrical, dark brown animal up to about 10 cm long with a red or orange edge to each segment. It has two pairs of short legs on most body segments, and adults have a few hundred legs in total. It lives in moist forest leaf litter and rotting logs, feeding on decaying plants. When threatened it coils into a spiral and releases an irritating defensive fluid.",
+ "answers": {
+  "lifespan": "American giant millipedes are thought to live 5–10 years, growing slowly through many molts. Large millipedes in this group are known to live several years, and captive giant millipedes commonly survive more than five years.",
+  "weight": null,
+  "size": "American giant millipedes are 5–10 cm (2–4 in) long and about as thick as a pencil. Adults have several dozen body rings and a few hundred legs, two pairs on most segments, giving them a smooth, worm-like look.",
+  "speed": null,
+  "gestation": null,
+  "diet": "American giant millipedes eat decaying plant matter, including dead leaves, rotting wood and fungi. By breaking down leaf litter they help recycle nutrients into forest soil. They are not predators and pose no threat to garden plants in normal numbers.",
+  "habitat": "American giant millipedes live in moist deciduous forests in eastern North America, hiding under leaf litter, logs and stones during the day. They come out at night and after rain, and are often seen crossing paths in spring and summer.",
+  "conservation": "No. The American giant millipede has not been assessed by the IUCN and is common across eastern North America. Like other soil animals, it depends on moist forest floors with plenty of dead wood and leaves."
+ },
+ "funFacts": [
+  "Millipedes never have 1,000 legs except for one Australian species described in 2021 with up to 1,306.",
+  "When disturbed, American giant millipedes curl into a tight coil to protect their soft underside.",
+  "Their defensive fluid can stain skin and irritate eyes, so it is best to wash hands after handling one.",
+  "Millipedes breathe through tiny holes along the sides of the body.",
+  "Two pairs of legs per segment is what separates millipedes from centipedes, which have one."
+ ],
+ "relatedAnimals": [
+  "house-centipede",
+  "earthworm",
+  "garden-snail",
+  "hercules-beetle",
+  "emperor-scorpion"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are millipedes poisonous?",
+   "answer": "Millipedes are not venomous and cannot bite people, but many release a defensive fluid that can irritate skin and eyes or stain skin brown. They are harmless to touch if you wash your hands afterwards. Dogs that mouth them may drool."
+  },
+  {
+   "question": "What is the difference between a centipede and a millipede?",
+   "answer": "Millipedes have two pairs of legs on most body segments, a rounded body and eat dead plants. Centipedes have one pair per segment, a flatter body, venomous claws and hunt other animals. Centipedes are also much faster."
+  },
+  {
+   "question": "Do millipedes make good pets?",
+   "answer": "Large millipedes are popular, easy pets. They need a tank with deep, moist substrate, rotting leaves and wood, plus some vegetables. They are slow, quiet and long-lived, but should be handled gently and not by people with sensitive skin."
+  },
+  {
+   "question": "Why are millipedes coming into my house?",
+   "answer": "Millipedes sometimes wander indoors after heavy rain or in dry spells, seeking moisture. They do not breed or feed inside and usually die within days in dry rooms. Sealing gaps and reducing leaf litter near the walls helps."
+  }
+ ],
+ "meta": {
+  "title": "American Giant Millipede: Size, Legs, Lifespan & Diet",
+  "description": "American giant millipedes grow 5–10 cm long, live an estimated 5–10 years and eat rotting leaves. Legs, defenses, habitat and millipede vs centipede.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Narceus_americanus"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Narceus_americanus/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

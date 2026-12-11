@@ -116,6 +116,22 @@ pygmy-hippopotamus | Pygmy Hippopotamus | Choeropsis liberiensis | pygmy hippo, 
 fin-whale | Fin Whale | Balaenoptera physalus | finback whale, razorback, greyhound of the sea
 gray-whale | Gray Whale | Eschrichtius robustus | grey whale, california gray whale
 dugong | Dugong | Dugong dugon | sea cow, sea pig
+little-brown-bat | Little Brown Bat | Myotis lucifugus | bat, little brown myotis, brown bat
+canada-lynx | Canada Lynx | Lynx canadensis | lynx, canadian lynx
+alpine-ibex | Alpine Ibex | Capra ibex | ibex, steinbock, capricorn
+impala | Impala | Aepyceros melampus | antelope, rooibok
+bald-uakari | Bald Uakari | Cacajao calvus | uakari, red uakari, red-faced monkey
+cape-ground-squirrel | Cape Ground Squirrel | Xerus inauris | xerus, ground squirrel, african ground squirrel
+yak | Yak | Bos grunniens | domestic yak, grunting ox
+short-beaked-echidna | Short-Beaked Echidna | Tachyglossus aculeatus | echidna, spiny anteater
+common-eland | Common Eland | Taurotragus oryx | eland, southern eland, eland antelope
+numbat | Numbat | Myrmecobius fasciatus | banded anteater, walpurti
+vicuna | Vicuña | Vicugna vicugna | vicuna, vicugna
+golden-jackal | Golden Jackal | Canis aureus | jackal, common jackal, asiatic jackal
+kinkajou | Kinkajou | Potos flavus | honey bear, night monkey
+indri | Indri | Indri indri | babakoto, indris
+vervet-monkey | Vervet Monkey | Chlorocebus pygerythrus | vervet, african green monkey
+african-pygmy-hedgehog | African Pygmy Hedgehog | Atelerix albiventris | pygmy hedgehog, four-toed hedgehog, pet hedgehog, white-bellied hedgehog
 [birds]
 chicken | Chicken | Gallus gallus | hen, rooster
 bald-eagle | Bald Eagle | Haliaeetus leucocephalus | eagle
@@ -158,6 +174,14 @@ king-penguin | King Penguin | Aptenodytes patagonicus | penguin
 osprey | Osprey | Pandion haliaetus | fish hawk, sea hawk, fish eagle
 brown-pelican | Brown Pelican | Pelecanus occidentalis | pelican
 blue-jay | Blue Jay | Cyanocitta cristata | jay, bluejay
+resplendent-quetzal | Resplendent Quetzal | Pharomachrus mocinno | quetzal
+japanese-quail | Japanese Quail | Coturnix japonica | quail, coturnix quail, pharaoh quail
+turkey-vulture | Turkey Vulture | Cathartes aura | vulture, buzzard, turkey buzzard
+laughing-kookaburra | Laughing Kookaburra | Dacelo novaeguineae | kookaburra, laughing jackass
+zebra-finch | Zebra Finch | Taeniopygia castanotis | finch, pet finch, australian zebra finch
+common-nightingale | Common Nightingale | Luscinia megarhynchos | nightingale, rufous nightingale
+scarlet-ibis | Scarlet Ibis | Eudocimus ruber | ibis, red ibis
+amazonian-umbrellabird | Amazonian Umbrellabird | Cephalopterus ornatus | umbrellabird, umbrella bird
 [reptiles]
 green-sea-turtle | Green Sea Turtle | Chelonia mydas | turtle, sea turtle
 leatherback-sea-turtle | Leatherback Sea Turtle | Dermochelys coriacea | leatherback, sea turtle
@@ -186,6 +210,9 @@ tuatara | Tuatara | Sphenodon punctatus |
 corn-snake | Corn Snake | Pantherophis guttatus | red rat snake, pet snake
 crested-gecko | Crested Gecko | Correlophus ciliatus | eyelash gecko, crestie
 russian-tortoise | Russian Tortoise | Testudo horsfieldii | horsfield's tortoise, central asian tortoise, steppe tortoise
+blue-tongued-skink | Blue-Tongued Skink | Tiliqua scincoides | blue tongue skink, blue-tongued lizard, bluey
+eastern-box-turtle | Eastern Box Turtle | Terrapene carolina | box turtle, common box turtle
+common-european-adder | Common European Adder | Vipera berus | adder, viper, common viper, european viper
 [amphibians]
 american-bullfrog | American Bullfrog | Lithobates catesbeianus | frog, bullfrog
 red-eyed-tree-frog | Red-Eyed Tree Frog | Agalychnis callidryas | tree frog, frog
@@ -197,6 +224,7 @@ axolotl | Axolotl | Ambystoma mexicanum |
 chinese-giant-salamander | Chinese Giant Salamander | Andrias davidianus | giant salamander
 fire-salamander | Fire Salamander | Salamandra salamandra | salamander
 eastern-newt | Eastern Newt | Notophthalmus viridescens | newt
+african-clawed-frog | African Clawed Frog | Xenopus laevis | xenopus, clawed frog, platanna
 [fish]
 goldfish | Goldfish | Carassius auratus |
 betta | Betta Fish | Betta splendens | siamese fighting fish
@@ -222,6 +250,11 @@ ocean-sunfish | Ocean Sunfish | Mola mola | mola
 beluga-sturgeon | Beluga Sturgeon | Huso huso | sturgeon
 largemouth-bass | Largemouth Bass | Micropterus salmoides | bass
 neon-tetra | Neon Tetra | Paracheirodon innesi | tetra, neon fish
+x-ray-tetra | X-Ray Tetra | Pristella maxillaris | xray tetra, x-ray fish, pristella tetra, golden pristella
+yellowfin-tuna | Yellowfin Tuna | Thunnus albacares | ahi, ahi tuna, yellowfin
+nurse-shark | Nurse Shark | Ginglymostoma cirratum | atlantic nurse shark, shark
+freshwater-angelfish | Freshwater Angelfish | Pterophyllum scalare | angelfish, angel fish, scalare
+zebrafish | Zebrafish | Danio rerio | zebra danio, zebra fish, danio
 [invertebrates]
 monarch-butterfly | Monarch Butterfly | Danaus plexippus | butterfly
 luna-moth | Luna Moth | Actias luna | moth
@@ -252,3 +285,23 @@ common-starfish | Common Starfish | Asterias rubens | starfish, sea star
 box-jellyfish | Box Jellyfish | Chironex fleckeri | sea wasp, australian box jellyfish
 leafcutter-ant | Leafcutter Ant | Atta cephalotes | leaf-cutter ant, leaf cutting ant, atta
 hercules-beetle | Hercules Beetle | Dynastes hercules | rhinoceros beetle, rhino beetle
+european-hornet | European Hornet | Vespa crabro | hornet, giant hornet, brown hornet
+house-centipede | House Centipede | Scutigera coleoptrata | centipede, scutigera
+american-giant-millipede | American Giant Millipede | Narceus americanus | millipede, worm millipede, iron worm
+house-cricket | House Cricket | Acheta domesticus | cricket, feeder cricket, brown cricket
+differential-grasshopper | Differential Grasshopper | Melanoplus differentialis | grasshopper
+eastern-subterranean-termite | Eastern Subterranean Termite | Reticulitermes flavipes | termite, subterranean termite, white ant
+whiteleg-shrimp | Whiteleg Shrimp | Penaeus vannamei | shrimp, pacific white shrimp, king prawn
+giant-tiger-prawn | Giant Tiger Prawn | Penaeus monodon | tiger prawn, black tiger shrimp, tiger shrimp
+red-swamp-crayfish | Red Swamp Crayfish | Procambarus clarkii | crayfish, crawfish, crawdad, louisiana crawfish
+blue-crab | Blue Crab | Callinectes sapidus | atlantic blue crab, chesapeake blue crab, crab
+caribbean-hermit-crab | Caribbean Hermit Crab | Coenobita clypeatus | hermit crab, purple pincher, soldier crab, land hermit crab
+cat-flea | Cat Flea | Ctenocephalides felis | flea, dog flea, pet flea
+bed-bug | Bed Bug | Cimex lectularius | bedbug, common bed bug
+deer-tick | Deer Tick | Ixodes scapularis | blacklegged tick, black-legged tick, tick
+american-cockroach | American Cockroach | Periplaneta americana | cockroach, roach, palmetto bug, water bug
+german-cockroach | German Cockroach | Blattella germanica | cockroach, roach, croton bug
+periodical-cicada | Periodical Cicada | Magicicada septendecim | cicada, 17-year cicada, 17 year locust
+common-eastern-firefly | Common Eastern Firefly | Photinus pyralis | firefly, lightning bug, big dipper firefly
+common-house-spider | Common House Spider | Parasteatoda tepidariorum | house spider, american house spider, spider
+fruit-fly | Fruit Fly | Drosophila melanogaster | common fruit fly, vinegar fly, drosophila

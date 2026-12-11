@@ -1,0 +1,130 @@
+{
+ "slug": "vervet-monkey",
+ "commonName": "Vervet Monkey",
+ "scientificName": "Chlorocebus pygerythrus",
+ "alternateNames": [
+  "Vervet"
+ ],
+ "nameSingular": "vervet monkey",
+ "namePlural": "vervet monkeys",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Primates",
+  "family": "Cercopithecidae",
+  "genus": "Chlorocebus",
+  "species": "C. pygerythrus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 12,
+   "max": 15,
+   "unit": "years",
+   "context": "in the wild; up to about 30 in captivity",
+   "display": "12–15 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 3.4,
+   "max": 8,
+   "unit": "kg",
+   "context": "females 3.4–5.3 kg, males 3.9–8 kg",
+   "display": "3.4–8 kg (7–18 lb)"
+  },
+  "height": {
+   "min": 40,
+   "max": 60,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "40–60 cm (16–24 in) plus a 50–75 cm tail"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 165,
+   "max": 165,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 165 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Fruit, leaves, flowers, seeds, gum and pods, plus insects, eggs, nestlings and lizards; around towns and farms they raid crops and bins.",
+  "habitat": [
+   "Savanna",
+   "Riverine woodland",
+   "Farmland",
+   "Suburbs"
+  ],
+  "range": "Eastern and southern Africa, from Ethiopia and Somalia south through Kenya, Tanzania and Zambia to South Africa.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The vervet monkey is a small, grey-green monkey with a black face framed by white fur, found in savannas and woodlands of eastern and southern Africa. It lives in troops of 10 to 70 and is famous among scientists for having different alarm calls for leopards, eagles and snakes, each prompting a different escape. Adult males have bright blue scrotums. Highly adaptable, vervets thrive near people, raiding crops and gardens, and are common around lodges and towns.",
+ "answers": {
+  "lifespan": "Vervet monkeys live about 12–15 years in the wild and up to about 30 years in captivity. Leopards, eagles, pythons and baboons prey on them, and many die young, especially in droughts.",
+  "weight": "Male vervet monkeys weigh about 3.9–8 kg (8.6–17.6 lb) and females about 3.4–5.3 kg (7.5–11.7 lb). Males are noticeably larger, with longer canine teeth, and vervets in the south of the range tend to be larger than those near the equator.",
+  "size": "Vervet monkeys are 40–60 cm (16–24 in) long, with a tail of 50–75 cm that is longer than the body. They have grizzled grey-green fur, a black face with a white brow band and white cheek tufts.",
+  "speed": null,
+  "gestation": "Vervet monkey pregnancy lasts about 165 days, roughly five and a half months. A female has a single baby, usually timed to the start of the rainy season. Other females in the troop often help carry and care for it.",
+  "diet": "Vervet monkeys are omnivores. They eat fruit, leaves, flowers, seeds, gum and pods, and add insects, eggs, nestling birds and lizards. Near people they raid crops, gardens and bins and can become bold.",
+  "habitat": "Vervet monkeys live in savanna, open woodland, riverine forest and farmland, usually near water and trees for sleeping. They adapt well to suburbs and tourist areas, where food is easy to find.",
+  "conservation": "No. The vervet monkey is Least Concern on the IUCN Red List and is common across its range. In some areas it is persecuted as a crop pest or captured for the pet trade and research."
+ },
+ "funFacts": [
+  "Vervets give different alarm calls for leopards, eagles and snakes, and troop members respond to each differently.",
+  "Adult male vervets have bright blue scrotums, which may signal status.",
+  "Vervets were among the first monkeys studied for meaning in animal calls.",
+  "Introduced vervets live wild on Caribbean islands such as Barbados and St Kitts.",
+  "Females stay in their birth troop for life, while males move between troops."
+ ],
+ "relatedAnimals": [
+  "mandrill",
+  "japanese-macaque",
+  "chimpanzee",
+  "leopard",
+  "bald-uakari"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are vervet monkeys dangerous?",
+   "answer": "Vervets are not normally dangerous, but monkeys used to people can grab food, enter houses and bite if cornered or fed. Feeding them makes them bolder, so wildlife authorities advise never to feed vervets."
+  },
+  {
+   "question": "Do vervet monkeys make good pets?",
+   "answer": "No. Vervets are wild, social animals that need a troop. As adults they become strong, unpredictable and prone to biting. Keeping them is illegal or restricted in many countries, and rescue centers care for many ex-pets."
+  },
+  {
+   "question": "What is the difference between a vervet monkey and a baboon?",
+   "answer": "Vervets are much smaller, at 3–8 kg, with grey-green fur and a black face. Baboons are large, heavy monkeys of 15–40 kg with long dog-like muzzles. Baboons sometimes prey on vervets."
+  },
+  {
+   "question": "What do vervet monkey alarm calls mean?",
+   "answer": "Vervets give a bark for leopards, which sends monkeys up trees; a cough for eagles, which sends them under bushes; and a chutter for snakes, which makes them stand and look down. This showed animal calls can refer to specific threats."
+  }
+ ],
+ "meta": {
+  "title": "Vervet Monkey Facts: Size, Lifespan, Diet & Calls",
+  "description": "Vervet monkeys weigh 3.4–8 kg, live 12–15 years in the wild and give different alarm calls for leopards, eagles and snakes. Diet, troops and habitat.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vervet_monkey"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Chlorocebus%20pygerythrus&searchType=species"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q8985570"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

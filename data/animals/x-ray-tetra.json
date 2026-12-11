@@ -1,0 +1,124 @@
+{
+ "slug": "x-ray-tetra",
+ "commonName": "X-Ray Tetra",
+ "scientificName": "Pristella maxillaris",
+ "alternateNames": [
+  "X-ray fish",
+  "Pristella tetra"
+ ],
+ "nameSingular": "X-ray tetra",
+ "namePlural": "X-ray tetras",
+ "article": "an",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Actinopterygii",
+  "classSlug": "fish",
+  "order": "Characiformes",
+  "family": "Characidae",
+  "genus": "Pristella",
+  "species": "P. maxillaris"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 4,
+   "max": 5,
+   "unit": "years",
+   "context": "in aquariums",
+   "display": "4–5 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 4,
+   "max": 5,
+   "unit": "cm",
+   "label": "Length",
+   "display": "4–5 cm (1.6–2 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 1,
+   "max": 2,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 1–2 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Small insects, worms, crustaceans and plant matter in the wild; flakes, micro-pellets and live or frozen foods such as brine shrimp in aquariums.",
+  "habitat": [
+   "Rivers",
+   "Floodplains",
+   "Coastal streams"
+  ],
+  "range": "Northern South America: the Amazon and Orinoco basins and coastal rivers of the Guianas, in fresh and slightly brackish water.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Unknown"
+ },
+ "description": "The X-ray tetra is a small, peaceful schooling fish from northern South America named for its almost see-through body, which shows the spine and swim bladder. It has yellow, black and white markings on its fins and grows to about 5 cm. It lives in rivers, floodplain pools and coastal streams, even in slightly salty water. Hardy and easy to keep, it is a popular community aquarium fish. Its hearing is especially good thanks to bones linking the swim bladder to the inner ear.",
+ "answers": {
+  "lifespan": "X-ray tetras live about 4–5 years in aquariums with good water quality and a varied diet. Wild fish probably live shorter lives because of predators and the seasonal drying of floodplain pools.",
+  "weight": null,
+  "size": "X-ray tetras grow about 4–5 cm (1.6–2 in) long. The body is semi-transparent and silvery, revealing the spine and swim bladder, with yellow, black and white bands on the dorsal and anal fins and a reddish tail.",
+  "speed": null,
+  "gestation": "X-ray tetra eggs hatch in about 1–2 days. A pair scatters up to about 300–400 eggs among fine-leaved plants, then may eat them. Fry start swimming freely a few days after hatching.",
+  "diet": "X-ray tetras eat small insects, worms, crustaceans and some plant matter in the wild. In aquariums they accept flake food, micro-pellets and live or frozen foods such as brine shrimp and daphnia.",
+  "habitat": "X-ray tetras live in rivers, streams, floodplain pools and coastal waters, often among plants. Unusually for a tetra, they tolerate slightly brackish water and both soft and moderately hard water.",
+  "conservation": "No. The X-ray tetra is Least Concern on the IUCN Red List and is widespread in northern South America. Most fish in the aquarium trade are now farm-bred, reducing pressure on wild populations."
+ },
+ "funFacts": [
+  "The X-ray tetra's see-through body lets you see its spine and swim bladder.",
+  "It is one of the few tetras that can live in slightly salty water.",
+  "Bones called the Weberian apparatus connect its swim bladder to its ears, giving it sharp hearing.",
+  "X-ray tetras feel safest in schools of six or more.",
+  "The X-ray tetra is a popular answer to the puzzle of an animal starting with X."
+ ],
+ "relatedAnimals": [
+  "neon-tetra",
+  "guppy",
+  "betta",
+  "freshwater-angelfish",
+  "zebrafish"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "How many X-ray tetras should be kept together?",
+   "answer": "X-ray tetras are schooling fish and should be kept in groups of at least six. In larger groups they are more confident, show better color and spend less time hiding."
+  },
+  {
+   "question": "Are X-ray tetras good for beginners?",
+   "answer": "Yes. X-ray tetras are hardy, peaceful and tolerate a wide range of water conditions, making them a good choice for beginners. They do well in a planted community tank of at least about 60 liters."
+  },
+  {
+   "question": "Can X-ray tetras live with bettas?",
+   "answer": "Often yes. X-ray tetras are peaceful and rarely nip fins, so they can share a tank with a betta in a suitably large aquarium. Each fish's temperament varies, so watch them closely at first."
+  },
+  {
+   "question": "Why is it called an X-ray tetra?",
+   "answer": "Its body is so transparent that the spine and internal organs can be seen, like an X-ray image. The name became popular among aquarium keepers in the mid-20th century."
+  }
+ ],
+ "meta": {
+  "title": "X-Ray Tetra Facts: Size, Lifespan, Care & Habitat",
+  "description": "X-ray tetras grow 4–5 cm long and live about 4–5 years with a see-through body. Diet, tank mates, school size and why it is called an X-ray tetra.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pristella_maxillaris"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Pristella%20maxillaris&searchType=species"
+   },
+   {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Q540539"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

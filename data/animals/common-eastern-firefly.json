@@ -1,0 +1,126 @@
+{
+ "slug": "common-eastern-firefly",
+ "commonName": "Common Eastern Firefly",
+ "scientificName": "Photinus pyralis",
+ "alternateNames": [
+  "Lightning bug",
+  "Big dipper firefly",
+  "Firefly"
+ ],
+ "nameSingular": "common eastern firefly",
+ "namePlural": "common eastern fireflies",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Coleoptera",
+  "family": "Lampyridae",
+  "genus": "Photinus",
+  "species": "P. pyralis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 1,
+   "max": 2,
+   "unit": "years",
+   "context": "mostly as a larva; adults live about 2–4 weeks",
+   "display": "1–2 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 10,
+   "max": 14,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "10–14 mm (0.4–0.6 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 14,
+   "max": 28,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 2–4 weeks"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Larvae hunt earthworms, snails, slugs and soft insects in soil and leaf litter, injecting digestive fluid; adults eat little or nothing.",
+  "habitat": [
+   "Meadows",
+   "Lawns",
+   "Forest edges",
+   "Wetlands"
+  ],
+  "range": "Eastern and central North America, from southern Canada through the eastern United States to Texas and northern Mexico.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Unknown"
+ },
+ "description": "The common eastern firefly is the lightning bug of summer evenings across eastern North America. Males fly low over lawns and meadows at dusk, flashing a yellow-green light in a rising J shape, often called the big dipper flash, and females answer from the grass. Fireflies are beetles, not flies, and make light with a chemical reaction in their abdomen. Most of their one- to two-year life is spent as glowing larvae that hunt worms and snails in the soil.",
+ "answers": {
+  "lifespan": "Common eastern fireflies live about 1–2 years, almost all of it as larvae living in soil and leaf litter. Adults live only about 2–4 weeks in early to mid summer, long enough to find mates and lay eggs.",
+  "weight": null,
+  "size": "Adult common eastern fireflies are 10–14 mm (0.4–0.6 in) long. They are dark brown with a pinkish shield behind the head marked with a dark spot, yellow edges on the wing covers and pale light organs under the tail.",
+  "speed": null,
+  "gestation": "Common eastern firefly eggs hatch in about 2–4 weeks. Females lay eggs singly or in small groups on or just below damp soil. The eggs themselves glow faintly, as do the larvae that hatch from them.",
+  "diet": "Common eastern firefly larvae are predators that eat earthworms, snails, slugs and soft-bodied insects, paralyzing them with a digestive injection. Adults feed little, if at all, though some drink nectar or dew.",
+  "habitat": "Common eastern fireflies live in moist meadows, lawns, gardens, forest edges, fields and wetland margins. Larvae need damp soil and leaf litter, and adults need darkness at night to see each other's flashes.",
+  "conservation": "No. The common eastern firefly is Least Concern on the IUCN Red List and is widespread. Light pollution, pesticides and habitat loss are linked to declines in many firefly species, so dark, unsprayed lawns help."
+ },
+ "funFacts": [
+  "Fireflies are beetles; their light comes from a reaction between luciferin, the enzyme luciferase and oxygen.",
+  "Firefly light is almost 100 percent efficient and produces very little heat.",
+  "Males of this species flash in a rising J shape, which is why it is called the big dipper firefly.",
+  "Females of some Photuris fireflies mimic Photinus flashes to lure and eat the males.",
+  "Firefly luciferase is used in medical and biological research to detect ATP."
+ ],
+ "relatedAnimals": [
+  "ladybug",
+  "hercules-beetle",
+  "luna-moth",
+  "monarch-butterfly",
+  "periodical-cicada"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why do fireflies light up?",
+   "answer": "Fireflies flash to find mates. Each species has its own pattern of flash length, timing and color. Males fly and flash, and females answer from the ground. The glow also warns predators that fireflies taste bad."
+  },
+  {
+   "question": "Are fireflies disappearing?",
+   "answer": "Many people report fewer fireflies, and studies link declines to light pollution, pesticides and loss of damp habitat. The common eastern firefly is still widespread, but some specialist species in North America are at risk."
+  },
+  {
+   "question": "Are fireflies poisonous?",
+   "answer": "Fireflies contain bitter defensive chemicals called lucibufagins that make them distasteful and can be toxic to some animals, including lizards such as bearded dragons. They are harmless to touch and do not bite or sting."
+  },
+  {
+   "question": "What is the difference between a firefly and a lightning bug?",
+   "answer": "There is no difference. Firefly and lightning bug are two names for the same beetles. Lightning bug is common in the southern and midwestern US, while firefly is more common elsewhere."
+  }
+ ],
+ "meta": {
+  "title": "Firefly Facts: Lifespan, Size & Why They Light Up",
+  "description": "Common eastern fireflies live 1–2 years, mostly as larvae; adults live 2–4 weeks and are 10–14 mm long. Why they glow, diet and firefly decline.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Photinus_pyralis"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Photinus%20pyralis&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Photinus_pyralis/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

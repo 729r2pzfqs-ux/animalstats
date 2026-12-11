@@ -1,0 +1,132 @@
+{
+ "slug": "kinkajou",
+ "commonName": "Kinkajou",
+ "scientificName": "Potos flavus",
+ "alternateNames": [
+  "Honey bear"
+ ],
+ "nameSingular": "kinkajou",
+ "namePlural": "kinkajous",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Procyonidae",
+  "genus": "Potos",
+  "species": "P. flavus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 20,
+   "max": 25,
+   "unit": "years",
+   "context": "in captivity; the record is nearly 40 years",
+   "display": "20–25 years in captivity"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 1.4,
+   "max": 4.6,
+   "unit": "kg",
+   "context": "adults",
+   "display": "1.4–4.6 kg (3.1–10 lb)"
+  },
+  "height": {
+   "min": 40,
+   "max": 76,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "40–76 cm (16–30 in) plus a 39–57 cm tail"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 98,
+   "max": 120,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 98–120 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Mostly ripe fruit, especially figs, plus nectar, flowers, leaves and some insects; its long tongue reaches into flowers and fruit.",
+  "habitat": [
+   "Tropical rainforest",
+   "Dry forest"
+  ],
+  "range": "Forests of southern Mexico, Central America and South America east of the Andes to Bolivia and southern Brazil.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The kinkajou is a nocturnal rainforest mammal from Central and South America, related to raccoons and coatis despite looking like a monkey. It has soft golden-brown fur, large eyes, small round ears and a long prehensile tail that it uses as a fifth limb in the treetops. Kinkajous eat mainly fruit and nectar, using a tongue up to 13 cm long, and pollinate some flowers as they feed. They are kept as exotic pets, though their night-time habits and sharp bites make them difficult.",
+ "answers": {
+  "lifespan": "Kinkajous live about 20–25 years in captivity, and one zoo animal lived nearly 40 years. Wild lifespans are less known but are thought to be shorter because of predators such as jaguars, ocelots, eagles and snakes.",
+  "weight": "Adult kinkajous weigh about 1.4–4.6 kg (3–10 lb), with males slightly larger than females. Most adults are around 2–3 kg, similar to a small house cat, and their long tail adds to their apparent size.",
+  "size": "Kinkajous are 40–76 cm (16–30 in) long, with a prehensile tail almost as long again at 39–57 cm. They have short, woolly golden-brown fur, large dark eyes and short legs with sharp claws.",
+  "speed": null,
+  "gestation": "Kinkajou pregnancy lasts about 98–120 days. Females usually give birth to one baby, rarely two, in a tree hollow. The young cling to the mother and can hang by the tail at about two months old.",
+  "diet": "Kinkajous eat mainly ripe fruit, especially figs, and also drink nectar and eat flowers, leaves and some insects. They lap nectar with a narrow tongue up to 13 cm long and help pollinate some trees.",
+  "habitat": "Kinkajous live in the canopy of tropical rainforests and dry forests, from southern Mexico to Brazil. They sleep by day in tree hollows and travel through the treetops at night, rarely coming to the ground.",
+  "conservation": "No. The kinkajou is Least Concern on the IUCN Red List, but its numbers are thought to be decreasing because of deforestation and capture for the pet trade and for meat and fur."
+ },
+ "funFacts": [
+  "Kinkajous can turn their hind feet backward to run down trees headfirst.",
+  "They are the only member of the raccoon family with a prehensile tail.",
+  "The nickname honey bear comes from raiding beehives, though they mostly eat fruit.",
+  "Paris Hilton's pet kinkajou made the species famous in the mid-2000s.",
+  "Kinkajous help pollinate balsa and other trees while drinking nectar."
+ ],
+ "relatedAnimals": [
+  "raccoon",
+  "red-panda",
+  "sloth",
+  "ocelot",
+  "ring-tailed-lemur"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Is a kinkajou a monkey?",
+   "answer": "No. Kinkajous look a little like monkeys because of their faces and grasping tails, but they are carnivorans in the raccoon family, related to raccoons, coatis and olingos."
+  },
+  {
+   "question": "Do kinkajous make good pets?",
+   "answer": "Kinkajous are legal in some places but are difficult pets. They are active at night, need large climbing spaces and fruit-based diets, and can give deep bites when startled. They can also carry raccoon roundworm."
+  },
+  {
+   "question": "Are kinkajous dangerous?",
+   "answer": "Wild kinkajous are not dangerous to people. Pet kinkajous can scratch and bite hard, especially if woken during the day, and bites can become infected. They should not be kept around young children."
+  },
+  {
+   "question": "What does a kinkajou eat?",
+   "answer": "Kinkajous eat mostly ripe fruit, especially figs, along with nectar, flowers and leaves. Insects make up a small part of the diet. In captivity they need a fruit-based diet with added protein."
+  }
+ ],
+ "meta": {
+  "title": "Kinkajou Facts: Lifespan, Size, Diet & Pets",
+  "description": "Kinkajous weigh 1.4–4.6 kg, live 20–25 years in captivity and eat mostly fruit. Prehensile tail, habitat, whether kinkajous make good pets and more.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kinkajou"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Potos%20flavus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Potos_flavus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Potos_flavus"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

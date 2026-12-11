@@ -1,0 +1,134 @@
+{
+ "slug": "canada-lynx",
+ "commonName": "Canada Lynx",
+ "scientificName": "Lynx canadensis",
+ "alternateNames": [
+  "Canadian lynx",
+  "Lynx"
+ ],
+ "nameSingular": "Canada lynx",
+ "namePlural": "Canada lynx",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "genus": "Lynx",
+  "species": "L. canadensis"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 10,
+   "max": 15,
+   "unit": "years",
+   "context": "in the wild; up to about 27 in captivity",
+   "display": "10–15 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 8,
+   "max": 14,
+   "unit": "kg",
+   "context": "adults; males are larger",
+   "display": "8–14 kg (18–31 lb)"
+  },
+  "height": {
+   "min": 48,
+   "max": 56,
+   "unit": "cm",
+   "label": "Shoulder height",
+   "display": "48–56 cm (19–22 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 63,
+   "max": 70,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "63–70 days"
+  }
+ },
+ "ecology": {
+  "diet": "Carnivore",
+  "dietDetails": "Mainly snowshoe hares, often 60–97 percent of the diet; also squirrels, grouse, voles and occasionally young deer or carrion when hares are scarce.",
+  "habitat": [
+   "Boreal forest",
+   "Taiga",
+   "Mountain forest"
+  ],
+  "range": "Alaska, Canada and the northern United States, including Maine, Minnesota, Montana, Washington and Colorado.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The Canada lynx is a medium-sized wild cat of the northern forests, with long legs, huge furry paws, black ear tufts and a short, black-tipped tail. Its paws act like snowshoes, letting it hunt in deep snow where other predators sink. The lynx depends heavily on the snowshoe hare, and lynx numbers rise and fall with hare numbers in a famous cycle of about 10 years. It is smaller than the Eurasian lynx and similar in size to the bobcat.",
+ "answers": {
+  "lifespan": "Canada lynx usually live 10–15 years in the wild, and up to about 27 years in captivity. Many young lynx starve when snowshoe hare numbers crash, so survival varies greatly with the hare cycle.",
+  "weight": "Adult Canada lynx weigh 8–14 kg (18–31 lb), with males heavier than females. Despite looking large because of thick fur and long legs, they weigh about the same as a bobcat.",
+  "size": "Canada lynx stand 48–56 cm (19–22 in) at the shoulder and are about 80–100 cm long. They have very long hind legs, broad furry paws up to 10 cm across, long ear tufts and a short tail with a fully black tip.",
+  "speed": null,
+  "gestation": "Canada lynx pregnancy lasts about 63–70 days. Females give birth to one to six kittens in May or June in a den under fallen trees or rock ledges. In years when hares are scarce, many females do not breed.",
+  "diet": "Canada lynx eat mainly snowshoe hares, which can make up 60–97 percent of their diet. When hares are scarce they hunt squirrels, grouse, voles and mice, and sometimes kill young deer or scavenge carcasses.",
+  "habitat": "Canada lynx live in boreal and subalpine forests with deep, soft snow and dense young trees where snowshoe hares thrive. They are found across Alaska and Canada and in a few northern US states.",
+  "conservation": "No. The Canada lynx is Least Concern on the IUCN Red List and common in Canada and Alaska. In the lower 48 US states it is listed as Threatened, with small populations affected by habitat loss and warmer winters."
+ },
+ "funFacts": [
+  "A Canada lynx's paws can spread to about 10 cm wide, working like snowshoes.",
+  "Lynx and snowshoe hare populations rise and fall together in a cycle of roughly 10 years.",
+  "Lynx have been reintroduced to Colorado, where a population now breeds.",
+  "The black ear tufts may help lynx hear better and signal to other lynx.",
+  "Canada lynx sometimes hunt cooperatively, with family groups fanning out to flush hares."
+ ],
+ "relatedAnimals": [
+  "bobcat",
+  "eurasian-lynx",
+  "cougar",
+  "caracal",
+  "gray-wolf"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is the difference between a Canada lynx and a bobcat?",
+   "answer": "Canada lynx have longer legs, bigger furry paws, longer ear tufts and a short tail with an all-black tip. Bobcats have shorter legs, smaller feet, spotted coats and a tail tip that is black on top but white below."
+  },
+  {
+   "question": "Are Canada lynx dangerous to humans?",
+   "answer": "No. Canada lynx are shy and avoid people, and attacks on humans are almost unknown. They rarely prey on pets or livestock, focusing almost entirely on snowshoe hares and other small animals."
+  },
+  {
+   "question": "Where do Canada lynx live in the US?",
+   "answer": "Canada lynx are found in Alaska and in small numbers in northern Maine, Minnesota, Montana, Idaho, Washington and Colorado. In the lower 48 states they are federally protected as a Threatened species."
+  },
+  {
+   "question": "What is the difference between a Canada lynx and a Eurasian lynx?",
+   "answer": "The Eurasian lynx is about twice as heavy and often hunts deer, while the Canada lynx is smaller and specializes in snowshoe hares. Both have ear tufts, short tails and big paws."
+  }
+ ],
+ "meta": {
+  "title": "Canada Lynx Facts: Size, Weight, Lifespan & Diet",
+  "description": "Canada lynx weigh 8–14 kg, stand 48–56 cm tall and live 10–15 years in the wild. Snowshoe hare diet, paws, habitat and lynx vs bobcat facts.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Canada_lynx"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Lynx%20canadensis&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Lynx_canadensis/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Lynx_canadensis"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

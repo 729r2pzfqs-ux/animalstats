@@ -1,0 +1,135 @@
+{
+ "slug": "little-brown-bat",
+ "commonName": "Little Brown Bat",
+ "scientificName": "Myotis lucifugus",
+ "alternateNames": [
+  "Little brown myotis",
+  "Bat"
+ ],
+ "nameSingular": "little brown bat",
+ "namePlural": "little brown bats",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Chiroptera",
+  "family": "Vespertilionidae",
+  "genus": "Myotis",
+  "species": "M. lucifugus"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 6,
+   "max": 7,
+   "unit": "years",
+   "context": "average; the record is 34 years",
+   "display": "6–7 years on average"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 5,
+   "max": 14,
+   "unit": "g",
+   "context": "adults; heaviest before hibernation",
+   "display": "5–14 g (0.2–0.5 oz)"
+  },
+  "height": {
+   "min": 22,
+   "max": 27,
+   "unit": "cm",
+   "label": "Wingspan",
+   "display": "22–27 cm (8.7–10.6 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 50,
+   "max": 60,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "50–60 days"
+  }
+ },
+ "ecology": {
+  "diet": "Insectivore",
+  "dietDetails": "Flying insects caught at night by echolocation, especially midges, mosquitoes, caddisflies, mayflies and moths, often over water.",
+  "habitat": [
+   "Forest",
+   "Wetlands",
+   "Caves",
+   "Buildings"
+  ],
+  "range": "Most of North America, from Alaska and Canada through the United States to the northern edge of Mexico.",
+  "conservationStatus": "Endangered",
+  "iucnCategory": "EN",
+  "populationTrend": "Decreasing"
+ },
+ "description": "The little brown bat was once the most common bat in North America, a tiny insect-eater weighing about as much as three pennies. It hunts flying insects over water at night using echolocation, roosts in buildings and trees in summer and hibernates in caves and mines in winter. Since 2006 the fungal disease white-nose syndrome has killed millions of hibernating little brown bats in the eastern US and Canada, and the IUCN now lists the species as Endangered.",
+ "answers": {
+  "lifespan": "Little brown bats live about 6–7 years on average, which is remarkably long for a mammal their size. One banded male lived at least 34 years, among the longest lifespans known for any bat. Hibernation and slow reproduction help explain their long lives.",
+  "weight": "Little brown bats weigh 5–14 g (0.2–0.5 oz). They are heaviest in autumn, when they build up fat for hibernation, and lose about a quarter of their weight over winter. Females are slightly larger than males.",
+  "size": "Little brown bats have a wingspan of 22–27 cm (9–11 in) and a body only about 6–10 cm long. The fur is glossy brown on the back and paler below, and the ears are short compared with many bats.",
+  "speed": null,
+  "gestation": "Little brown bat pregnancy lasts about 50–60 days. Mating happens in autumn, but females store sperm over winter and become pregnant in spring. Each female gives birth to a single pup in early summer in a nursery colony.",
+  "diet": "Little brown bats eat flying insects such as midges, mosquitoes, caddisflies, mayflies, beetles and moths. A nursing female can eat close to her body weight in insects each night. They locate prey by echolocation.",
+  "habitat": "Little brown bats roost in buildings, attics, tree cavities and bat boxes in summer, usually near water where they feed. In winter they hibernate in caves and old mines with stable, humid, cool air.",
+  "conservation": "Yes. The IUCN lists the little brown bat as Endangered because white-nose syndrome has killed over 90 percent of bats in many eastern hibernation sites since 2006. The fungus continues to spread west across North America."
+ },
+ "funFacts": [
+  "A little brown bat can catch hundreds of small insects in an hour.",
+  "In hibernation its heart rate can drop from over 200 beats a minute to about 20.",
+  "Females gather in nursery colonies of hundreds or thousands, often in attics or barns.",
+  "White-nose syndrome is caused by a fungus that probably arrived from Europe.",
+  "A newborn pup can weigh up to a third of its mother's weight."
+ ],
+ "relatedAnimals": [
+  "vampire-bat",
+  "house-mouse",
+  "eastern-chipmunk",
+  "gray-squirrel",
+  "hedgehog"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Are little brown bats dangerous?",
+   "answer": "Little brown bats are not aggressive, but like all bats they can carry rabies, so they should never be handled bare-handed. If a bat is found in a bedroom or bites someone, contact a doctor or health department."
+  },
+  {
+   "question": "What is white-nose syndrome?",
+   "answer": "White-nose syndrome is a disease caused by the fungus Pseudogymnoascus destructans, which grows on bats' skin during hibernation. It wakes them too often, burning fat reserves, and has killed millions of North American bats since 2006."
+  },
+  {
+   "question": "How many mosquitoes does a bat eat?",
+   "answer": "Little brown bats eat many small insects, including mosquitoes, but studies show mosquitoes are a small part of the diet. They mainly eat midges, caddisflies, moths and beetles, which still makes them valuable pest controllers."
+  },
+  {
+   "question": "How do you get a bat out of your house?",
+   "answer": "Close interior doors, open a window and turn off the lights so the bat can find its way out. For a colony in an attic, use one-way exclusion devices outside the nursing season and seal gaps afterward."
+  }
+ ],
+ "meta": {
+  "title": "Little Brown Bat Facts: Lifespan, Size & White-Nose",
+  "description": "Little brown bats weigh 5–14 g, have a 22–27 cm wingspan and live 6–7 years on average (record 34). Diet, hibernation and endangered status.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Little_brown_bat"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Myotis%20lucifugus&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Myotis_lucifugus/"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Myotis_lucifugus"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

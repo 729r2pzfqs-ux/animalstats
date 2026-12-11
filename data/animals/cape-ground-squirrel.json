@@ -1,0 +1,130 @@
+{
+ "slug": "cape-ground-squirrel",
+ "commonName": "Cape Ground Squirrel",
+ "scientificName": "Xerus inauris",
+ "alternateNames": [
+  "Xerus",
+  "South African ground squirrel"
+ ],
+ "nameSingular": "Cape ground squirrel",
+ "namePlural": "Cape ground squirrels",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "classSlug": "mammals",
+  "order": "Rodentia",
+  "family": "Sciuridae",
+  "genus": "Xerus",
+  "species": "X. inauris"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 6,
+   "max": 11,
+   "unit": "years",
+   "context": "estimated; up to about 11 in captivity",
+   "display": "6–11 years"
+  },
+  "lifespanCaptivity": null,
+  "weight": {
+   "min": 420,
+   "max": 650,
+   "unit": "g",
+   "context": "adults; males are slightly heavier",
+   "display": "420–650 g (15–23 oz)"
+  },
+  "height": {
+   "min": 20,
+   "max": 30,
+   "unit": "cm",
+   "label": "Body length",
+   "display": "20–30 cm (8–12 in) plus a 20–25 cm tail"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 48,
+   "max": 48,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 48 days"
+  }
+ },
+ "ecology": {
+  "diet": "Herbivore",
+  "dietDetails": "Bulbs, roots, grasses, seeds and leaves dug or nibbled near the burrow, plus some insects; it rarely needs to drink.",
+  "habitat": [
+   "Savanna",
+   "Semi-desert",
+   "Grassland"
+  ],
+  "range": "Dry regions of southern Africa: South Africa, Namibia, Botswana and Lesotho.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The Cape ground squirrel, or xerus, is a social burrowing squirrel of the dry plains of southern Africa. It has short, stiff, cinnamon fur with a white stripe along each side and a bushy tail it holds over its back like a sunshade. Colonies dig extensive burrow systems, often shared with meerkats and yellow mongooses. Females live in groups with their young, while males roam in separate bands. Cape ground squirrels hardly ever drink, getting water from food.",
+ "answers": {
+  "lifespan": "Cape ground squirrels are estimated to live about 6 years in the wild, though few studies have tracked them for life. In captivity they have lived about 11 years. Predators such as jackals, eagles and snakes take many young.",
+  "weight": "Adult Cape ground squirrels weigh about 420–650 g (15–23 oz). Males are about 8–12 percent heavier than females. Their sparse, bristly fur makes them look slimmer than tree squirrels of similar weight.",
+  "size": "Cape ground squirrels are 20–30 cm (8–12 in) long, with a bushy tail of 20–25 cm. They have cinnamon-brown fur, a white stripe on each side and white rings around the eyes.",
+  "speed": null,
+  "gestation": "Cape ground squirrel pregnancy lasts about 48 days. Females give birth to one to three blind, hairless young in a burrow, and the pups first come above ground at about six weeks old.",
+  "diet": "Cape ground squirrels eat bulbs, roots, grasses, seeds, leaves and some insects. They dig for underground plant parts with strong claws and get almost all the water they need from their food, rarely drinking.",
+  "habitat": "Cape ground squirrels live in dry, open country with hard ground: semi-desert, dry savanna, grassland and farmland in southern Africa. They dig burrow systems with many entrances and often share them with meerkats.",
+  "conservation": "No. The Cape ground squirrel is Least Concern on the IUCN Red List and is widespread across southern Africa. It is sometimes treated as a pest on farms, but its population is considered stable."
+ },
+ "funFacts": [
+  "Cape ground squirrels use their bushy tails as parasols to shade themselves from the sun.",
+  "They often share burrows with meerkats and yellow mongooses.",
+  "The genus name Xerus comes from the Greek word for dry.",
+  "Males do not defend territories and live in roaming bachelor bands.",
+  "When they spot a snake, groups mob it with tail-flagging and alarm calls."
+ ],
+ "relatedAnimals": [
+  "meerkat",
+  "gray-squirrel",
+  "eastern-chipmunk",
+  "groundhog",
+  "honey-badger"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "What is a xerus?",
+   "answer": "Xerus is the genus name of four African ground squirrels, including the Cape ground squirrel. The word is also used as a common name, which makes it a popular answer for animals starting with X."
+  },
+  {
+   "question": "Do Cape ground squirrels live with meerkats?",
+   "answer": "Yes. Cape ground squirrels often share burrow systems with meerkats and yellow mongooses. The three species generally tolerate each other and may benefit from shared alarm calls about predators."
+  },
+  {
+   "question": "Why do ground squirrels hold their tail over their head?",
+   "answer": "Cape ground squirrels hold their bushy tails over their backs and heads as sunshades, which can lower their body temperature by several degrees. This lets them feed longer in the hot midday sun."
+  },
+  {
+   "question": "Can you keep a Cape ground squirrel as a pet?",
+   "answer": "They are wild animals that need space to dig and live in groups, and they are not common pets. In many countries keeping them is restricted. They are best seen in the wild or in zoos."
+  }
+ ],
+ "meta": {
+  "title": "Cape Ground Squirrel (Xerus) Facts: Size & Lifespan",
+  "description": "Cape ground squirrels, or xerus, weigh 420–650 g, live about 6 years in the wild and use their tails as sunshades. Diet, burrows and habitat.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cape_ground_squirrel"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Xerus%20inauris&searchType=species"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Xerus_inauris/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

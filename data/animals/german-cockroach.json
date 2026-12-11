@@ -1,0 +1,121 @@
+{
+ "slug": "german-cockroach",
+ "commonName": "German Cockroach",
+ "scientificName": "Blattella germanica",
+ "alternateNames": [
+  "Croton bug",
+  "Cockroach"
+ ],
+ "nameSingular": "German cockroach",
+ "namePlural": "German cockroaches",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Insecta",
+  "classSlug": "invertebrates",
+  "order": "Blattodea",
+  "family": "Ectobiidae",
+  "genus": "Blattella",
+  "species": "B. germanica"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 100,
+   "max": 200,
+   "unit": "days",
+   "context": "as an adult",
+   "display": "100–200 days"
+  },
+  "lifespanCaptivity": null,
+  "weight": null,
+  "height": {
+   "min": 10,
+   "max": 16,
+   "unit": "mm",
+   "label": "Body length",
+   "display": "10–16 mm (0.4–0.6 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 28,
+   "max": 28,
+   "unit": "days",
+   "label": "Egg development",
+   "display": "about 28 days"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Any human food, especially starches, sugars and grease, plus crumbs, soap, glue, toothpaste and dead cockroaches.",
+  "habitat": [
+   "Kitchens",
+   "Bathrooms",
+   "Restaurants",
+   "Apartments"
+  ],
+  "range": "Probably originated in Southeast Asia; now found in buildings worldwide wherever people live, and almost never outdoors.",
+  "conservationStatus": "Not Evaluated",
+  "iucnCategory": "NE",
+  "populationTrend": "Unknown"
+ },
+ "description": "The German cockroach is the small, light brown cockroach that infests kitchens, bathrooms and restaurants around the world. Adults are only about 1.3 cm long, with two dark stripes behind the head. It lives almost entirely indoors, depending on people for warmth, food and water. Females carry their egg case until just before it hatches, which helps the species breed very fast, and populations have evolved resistance to many insecticides. It is the most common and hardest-to-control cockroach in homes.",
+ "answers": {
+  "lifespan": "German cockroaches live about 100–200 days as adults. Females can produce four to eight egg cases in that time, each with 30–40 eggs, so one female can lead to hundreds of descendants within months.",
+  "weight": null,
+  "size": "Adult German cockroaches are 10–16 mm (0.4–0.6 in) long, light tan to brown, with two dark parallel stripes on the shield behind the head. They have wings but rarely fly. Nymphs are darker with a pale stripe down the back.",
+  "speed": null,
+  "gestation": "German cockroach eggs develop for about 28 days in a case the female carries attached to her abdomen until a day or two before hatching. Each case holds about 30–40 eggs, and nymphs mature in about 6–8 weeks.",
+  "diet": "German cockroaches eat almost any human food, preferring starches, sugars and fatty foods. They also eat crumbs, soap, glue, toothpaste and dead cockroaches. Some populations have evolved to avoid the glucose used in many baits.",
+  "habitat": "German cockroaches live almost exclusively in buildings: kitchens, bathrooms, restaurants, hospitals and apartments. They hide in warm, tight cracks near food and water, such as behind fridges, under sinks and inside appliances.",
+  "conservation": "No. The German cockroach has not been evaluated by the IUCN and is abundant worldwide. It is a major pest that spreads bacteria, triggers allergies and asthma, and resists many insecticides."
+ },
+ "funFacts": [
+  "German cockroaches can squeeze into cracks about 1.6 mm wide as nymphs.",
+  "Some German cockroach populations taste glucose as bitter, an adaptation that makes sugary baits fail.",
+  "The species almost never survives outdoors without people.",
+  "Despite the name, genetic studies suggest it originated in South or Southeast Asia.",
+  "A female carries her egg case until just before the eggs hatch, protecting them from danger."
+ ],
+ "relatedAnimals": [
+  "american-cockroach",
+  "house-centipede",
+  "housefly",
+  "house-mouse",
+  "eastern-subterranean-termite"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Why are German cockroaches so hard to get rid of?",
+   "answer": "They breed very fast, hide in tiny cracks and have developed resistance to many insecticides. Some even avoid sugary baits. Combining gel baits, insect growth regulators, sealing cracks and strict cleaning works best."
+  },
+  {
+   "question": "Do German cockroaches fly?",
+   "answer": "German cockroaches have wings but almost never fly. They may glide a short way when dropping from a height. They spread through buildings mostly by running through wall voids and pipes and by hitchhiking in boxes and bags."
+  },
+  {
+   "question": "Are German cockroaches dangerous?",
+   "answer": "They do not bite in normal circumstances, but they carry bacteria such as Salmonella and E. coli on their bodies and their allergens are a leading cause of asthma in children living in infested homes."
+  },
+  {
+   "question": "What attracts German cockroaches?",
+   "answer": "Food residue, grease, crumbs, open garbage, pet food, damp areas and warm appliances attract them. They are usually brought in on grocery bags, cardboard boxes, used appliances or furniture."
+  }
+ ],
+ "meta": {
+  "title": "German Cockroach Facts: Size, Lifespan & Breeding",
+  "description": "German cockroaches are 10–16 mm long and live 100–200 days as adults, laying 30–40 eggs per case. Diet, habitat and why they are so hard to kill.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/German_cockroach"
+   },
+   {
+    "name": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Blattella_germanica/"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}

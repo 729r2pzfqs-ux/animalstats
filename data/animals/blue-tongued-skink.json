@@ -1,0 +1,137 @@
+{
+ "slug": "blue-tongued-skink",
+ "commonName": "Blue-Tongued Skink",
+ "scientificName": "Tiliqua scincoides",
+ "alternateNames": [
+  "Blue-tongued lizard",
+  "Eastern blue-tongued lizard"
+ ],
+ "nameSingular": "blue-tongued skink",
+ "namePlural": "blue-tongued skinks",
+ "article": "a",
+ "taxonomy": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Reptilia",
+  "classSlug": "reptiles",
+  "order": "Squamata",
+  "family": "Scincidae",
+  "genus": "Tiliqua",
+  "species": "T. scincoides"
+ },
+ "facts": {
+  "lifespan": {
+   "min": 15,
+   "max": 20,
+   "unit": "years",
+   "context": "in the wild",
+   "display": "15–20 years"
+  },
+  "lifespanCaptivity": {
+   "min": 15,
+   "max": 30,
+   "unit": "years",
+   "context": "as pets, with good care",
+   "display": "15–30 years"
+  },
+  "weight": {
+   "min": 300,
+   "max": 500,
+   "unit": "g",
+   "context": "adults",
+   "display": "300–500 g (11–18 oz)"
+  },
+  "height": {
+   "min": 45,
+   "max": 60,
+   "unit": "cm",
+   "label": "Length",
+   "display": "45–60 cm (18–24 in)"
+  },
+  "speed": null,
+  "gestationPeriod": {
+   "min": 100,
+   "max": 100,
+   "unit": "days",
+   "label": "Gestation",
+   "display": "about 100 days (live birth)"
+  }
+ },
+ "ecology": {
+  "diet": "Omnivore",
+  "dietDetails": "Snails, insects, worms, carrion, flowers, fruit and leafy plants; slow-moving prey is crushed with strong jaws.",
+  "habitat": [
+   "Grassland",
+   "Woodland",
+   "Suburbs",
+   "Scrub"
+  ],
+  "range": "Eastern and northern Australia, including suburban gardens of Sydney, Brisbane and Melbourne, and nearby islands of Indonesia.",
+  "conservationStatus": "Least Concern",
+  "iucnCategory": "LC",
+  "populationTrend": "Stable"
+ },
+ "description": "The blue-tongued skink is a large, slow, stout-bodied lizard from Australia, named for the bright blue tongue it flashes to scare off predators. It has a broad head, short legs and smooth, banded scales, and grows up to about 60 cm long. Blue-tongued skinks are common in gardens across eastern Australia, where they eat snails and insects. They give birth to live young rather than laying eggs. Calm, hardy and long-lived, they have become popular pet reptiles around the world.",
+ "answers": {
+  "lifespan": "Blue-tongued skinks live about 15–20 years in the wild, and pets kept well can reach 20 to 30 years. They are slow to mature, usually breeding at three to four years old, so they are a long commitment as pets.",
+  "weight": "Adult blue-tongued skinks weigh about 300–500 g (11–18 oz), with heavy individuals reaching around 1 kg in captivity. They have a thick, sausage-shaped body and store fat in the tail.",
+  "size": "Blue-tongued skinks grow 45–60 cm (18–24 in) long, making them among the largest skinks. They have a large head, a short tail and short legs, with grey to brown scales crossed by dark bands.",
+  "speed": null,
+  "gestation": "Blue-tongued skinks give birth to live young after a pregnancy of about 100 days. A female usually has about 10 to 15 babies, sometimes up to 20, each about 10–14 cm long and independent from birth.",
+  "diet": "Blue-tongued skinks are omnivores that eat snails, slugs, insects, worms, carrion, flowers, fruit and leafy plants. They move slowly and eat slow prey, crushing snail shells with strong jaws and broad teeth.",
+  "habitat": "Blue-tongued skinks live in grassland, open woodland, scrub, farmland and suburban gardens. They shelter under logs, rocks, leaf litter and garden debris, and come out to bask and forage in warm weather.",
+  "conservation": "No. The eastern blue-tongued skink is Least Concern on the IUCN Red List and is common, even in cities. Dogs, cats, cars, lawnmowers and snail baits are the main threats to garden skinks."
+ },
+ "funFacts": [
+  "Blue-tongued skinks open their mouths, hiss and flash a bright blue tongue to startle predators.",
+  "The blue tongue also reflects ultraviolet light, which may make it look even brighter to predators.",
+  "They give birth to live young instead of laying eggs.",
+  "Australian gardeners value bluetongues because they eat snails and slugs.",
+  "Like many lizards, they can drop their tail, but it regrows shorter and duller."
+ ],
+ "relatedAnimals": [
+  "bearded-dragon",
+  "leopard-gecko",
+  "crested-gecko",
+  "komodo-dragon",
+  "gila-monster"
+ ],
+ "appearsInLists": [],
+ "faq": [
+  {
+   "question": "Do blue-tongued skinks make good pets?",
+   "answer": "Yes. Blue-tongued skinks are calm, tolerate handling and are hardy, making them among the best pet lizards for beginners. They need a large enclosure with a heat lamp, UVB light and a varied omnivorous diet."
+  },
+  {
+   "question": "Do blue-tongued skinks bite?",
+   "answer": "They can bite hard if frightened and may hold on, but they are not venomous. A bite can bruise rather than seriously injure. Most bites happen when people grab them suddenly or try to pick them up from above."
+  },
+  {
+   "question": "Why do skinks have blue tongues?",
+   "answer": "The blue tongue is a defense. When threatened, the skink faces the danger, puffs up, hisses and suddenly shows its tongue. The sudden flash of color startles predators, giving the slow lizard time to escape."
+  },
+  {
+   "question": "Are blue-tongued skinks poisonous?",
+   "answer": "No. Blue-tongued skinks are not venomous or poisonous and are harmless to people. Despite their dramatic hissing and blue tongue display, they are gentle animals that would rather hide than fight."
+  }
+ ],
+ "meta": {
+  "title": "Blue-Tongued Skink Facts: Lifespan, Size & Pet Care",
+  "description": "Blue-tongued skinks grow 45–60 cm long, weigh 300–500 g and live 15–20 years, longer as pets. Diet, live birth, why their tongue is blue and care.",
+  "sources": [
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tiliqua_scincoides"
+   },
+   {
+    "name": "IUCN Red List",
+    "url": "https://www.iucnredlist.org/search?query=Tiliqua%20scincoides&searchType=species"
+   },
+   {
+    "name": "AnAge",
+    "url": "https://genomics.senescence.info/species/entry.php?species=Tiliqua_scincoides"
+   }
+  ],
+  "reviewed": "2026-12-11"
+ }
+}
