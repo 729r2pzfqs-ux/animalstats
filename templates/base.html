@@ -72,19 +72,51 @@ gtag('consent', 'default', {
 {% endfor %}
 </head>
 <body class="flex min-h-screen flex-col">
-<header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
-  <div class="wrap flex h-14 items-center gap-3">
+{% set nav = [("Rankings", "/lists/"), ("Comparisons", "/compare/"), ("Fact charts", "/facts/")] %}
+{% set in_animals = path.startswith("/animals/") or classes|selectattr("url", "equalto", path)|list %}
+<header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur" data-nav>
+  <div class="wrap flex h-14 items-center gap-2 sm:gap-3">
     <a href="/" class="flex shrink-0 items-center gap-2 font-extrabold tracking-tight text-slate-900">
       <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-700 text-white">{{ icon('paw-print', 'w-5 h-5') }}</span>
-      <span class="text-lg">Animal<span class="text-emerald-700">Stats</span></span>
+      <span class="hidden text-lg min-[380px]:inline">Animal<span class="text-emerald-700">Stats</span></span>
     </a>
-    <div class="relative ml-auto w-full max-w-xs" data-search>
+    <nav aria-label="Main" class="ml-2 hidden items-center gap-0.5 text-sm font-semibold text-slate-700 lg:flex">
+      <details class="relative" data-dropdown>
+        <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg px-2.5 py-2 hover:bg-slate-100 hover:text-emerald-700{% if in_animals %} text-emerald-700{% endif %}">Animals<span class="text-slate-400">{{ icon('chevron-down', 'w-4 h-4') }}</span></summary>
+        <div class="absolute left-0 top-full z-50 mt-1 w-52 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg">
+          <a href="/animals/" class="block rounded-lg px-3 py-2 hover:bg-emerald-50 hover:text-emerald-700">All animals A–Z</a>
+          <div class="my-1 border-t border-slate-100"></div>
+          {% for c in classes %}<a href="{{ c.url }}" class="block rounded-lg px-3 py-2 font-medium hover:bg-emerald-50 hover:text-emerald-700{% if c.url == path %} text-emerald-700{% endif %}">{{ c.name }}</a>
+          {% endfor %}
+        </div>
+      </details>
+      {% for name, href in nav %}<a href="{{ href }}" class="rounded-lg px-2.5 py-2 hover:bg-slate-100 hover:text-emerald-700{% if path.startswith(href) %} text-emerald-700{% endif %}"{% if path == href %} aria-current="page"{% endif %}>{{ name }}</a>
+      {% endfor %}
+    </nav>
+    <div class="relative ml-auto w-full max-w-xs lg:max-w-[13rem]" data-search>
       <label class="sr-only" for="q-top">Search animals</label>
       <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">{{ icon('search', 'w-4 h-4') }}</span>
       <input id="q-top" type="search" autocomplete="off" placeholder="Search an animal…" class="h-10 w-full rounded-full border border-slate-300 bg-slate-50 pl-9 pr-3 text-base outline-none focus:border-emerald-600 focus:bg-white focus:ring-2 focus:ring-emerald-100">
       <div class="absolute left-0 right-0 top-full z-50 mt-1 hidden max-h-[70vh] overflow-auto rounded-xl border border-slate-200 bg-white shadow-lg" data-results role="listbox"></div>
     </div>
+    <button type="button" class="-mr-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-slate-700 hover:bg-slate-100 lg:hidden" aria-controls="mobile-nav" aria-expanded="false" aria-label="Open menu" data-menu-toggle>
+      <span data-menu-open>{{ icon('menu', 'w-6 h-6') }}</span><span class="hidden" data-menu-close>{{ icon('x', 'w-6 h-6') }}</span>
+    </button>
   </div>
+  <nav id="mobile-nav" aria-label="Main" class="hidden max-h-[calc(100vh-3.5rem)] overflow-auto border-t border-slate-200 bg-white lg:hidden" data-menu>
+    <div class="wrap py-3 text-base font-semibold text-slate-800">
+      <a href="/animals/" class="flex items-center justify-between rounded-lg px-3 py-2.5 hover:bg-emerald-50 hover:text-emerald-700{% if path == '/animals/' %} text-emerald-700{% endif %}">All animals A–Z{{ icon('chevron-right', 'w-4 h-4 text-slate-400') }}</a>
+      <div class="grid grid-cols-2 gap-1 px-1 pb-2 pt-1 text-sm font-medium text-slate-600">
+        {% for c in classes %}<a href="{{ c.url }}" class="rounded-lg px-2 py-2 hover:bg-emerald-50 hover:text-emerald-700{% if c.url == path %} text-emerald-700{% endif %}">{{ c.name }}</a>
+        {% endfor %}
+      </div>
+      <div class="border-t border-slate-100 pt-2">
+      {% for name, href in nav %}<a href="{{ href }}" class="flex items-center justify-between rounded-lg px-3 py-2.5 hover:bg-emerald-50 hover:text-emerald-700{% if path.startswith(href) %} text-emerald-700{% endif %}">{{ name }}{{ icon('chevron-right', 'w-4 h-4 text-slate-400') }}</a>
+      {% endfor %}
+      <a href="/about/" class="flex items-center justify-between rounded-lg px-3 py-2.5 hover:bg-emerald-50 hover:text-emerald-700{% if path == '/about/' %} text-emerald-700{% endif %}">About &amp; sources{{ icon('chevron-right', 'w-4 h-4 text-slate-400') }}</a>
+      </div>
+    </div>
+  </nav>
 </header>
 
 {% if crumbs and crumbs|length > 1 %}
@@ -123,5 +155,6 @@ gtag('consent', 'default', {
   </div>
 </footer>
 <script src="/js/search.js" defer></script>
+<script src="/js/nav.js" defer></script>
 </body>
 </html>
